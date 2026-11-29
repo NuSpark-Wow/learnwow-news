@@ -1,7 +1,33 @@
 {
- "updated": "2026-11-28T18:05:01.709Z",
+ "updated": "2026-11-29T18:39:10.257Z",
  "categories": {
   "science": [
+   {
+    "id": "science-1795970401000-1",
+    "headline": "Bumblebee workers living alone outlast nestmates, lasting about three times as long",
+    "summary": [
+     "Earlier experiments found that ant and honeybee workers die sooner when they are separated from their nestmates. A new laboratory study found that buff-tailed bumblebees do the opposite. Workers given a box of their own typically lived about three times as long as workers that stayed in the nest.",
+     "Researchers at the University of East Anglia, led by Liliana Fischer, tagged newly emerged workers in four colonies. They gave every other bee a private box and returned the rest to the nest. All of the bees had plenty of pollen and artificial nectar. The median life span was about 130 days for the bees in boxes and just over 40 days for the nestmates whose deaths the team could date."
+    ],
+    "bigPicture": "The researchers suggest that buff-tailed workers have more chances than ant and honeybee workers to raise young of their own, sometimes away from the home nest. Over many generations, that may have favored bumblebees able to survive alone. They also note that living apart might spare a worker from aggressive interactions over egg-laying in older colonies. These are possible explanations rather than settled facts. The study shows that how social isolation affects an insect can differ a lot from one species to another.",
+    "source": "Phys.org",
+    "date": "2026-11-29T16:40:01.000Z",
+    "link": "https://phys.org/news/2026-11-bumblebee-workers-housed-longer-nestmates.html",
+    "originalTitle": "Bumblebee workers housed alone lived three times longer than their nestmates"
+   },
+   {
+    "id": "science-1795959424000-4",
+    "headline": "Ancient Souvenirs: Early Humans May Have Kept Special Objects to Hold Memories",
+    "summary": [
+     "Researchers at Tel Aviv University propose that people living around 500,000 years ago collected unusual objects as personal keepsakes. Sites in Israel have yielded colorful pebbles, fossils and old flint tools that seem to have had no practical use. The team suggests these items served as reminders of experiences or places. The work was published in the journal Evolutionary Anthropology.",
+     "At Qesem Cave, small colorful pebbles had been carried in from other locations. In the Sakhnin Valley, handaxes were made from flint containing fossils or distinctive features, and some were shaped so those features stayed visible and touchable at the center. Other flint tools, found at Revadim, Jaljulia and Qesem Cave, had been picked up after age had already changed their surfaces. The researchers think those signs of age may have made them valuable."
+    ],
+    "bigPicture": "The authors stress that this is a hypothesis, and the finds do not prove that every odd pebble, fossil or tool was kept as a souvenir. If the idea holds up, it could mean that simple keepsakes helped shape autobiographical memory, the ability to link life events into a personal story. That would suggest that everyday habits, like bringing home a shell from the beach, may connect to very old parts of how humans form identity and trust. Further research across archaeology, psychology and neuroscience could test whether this link is real.",
+    "source": "ScienceDaily",
+    "date": "2026-11-29T13:37:04.000Z",
+    "link": "https://www.sciencedaily.com/releases/2026/11/261128014244.htm",
+    "originalTitle": "Early humans collected strange stones 500,000 years ago. Scientists may know why"
+   },
    {
     "id": "science-1795874402000-4",
     "headline": "Siberian Tomb Seeds and Hair May Show Cannabis Use 2,800 Years Ago",
@@ -196,22 +222,35 @@
     "date": "2026-11-23T03:54:27.000Z",
     "link": "https://www.sciencedaily.com/releases/2026/11/261122060343.htm",
     "originalTitle": "This tiny spider named after Stephen Colbert has a genome 50% larger than a human’s"
-   },
-   {
-    "id": "science-1795347074000-44",
-    "headline": "Why DNA's thymine may have helped early life withstand harsh sunlight",
-    "summary": [
-     "Researchers at Texas A&M University have studied a long-standing puzzle in the history of life. DNA uses a building block called thymine, while RNA uses uracil instead. Thymine is more prone to certain kinds of damage from ultraviolet (UV) light, so its adoption has looked like a disadvantage, especially before Earth had a protective ozone layer.",
-     "The team, led by Dr. Peter Rentzepis with research assistants Keyvan Khosh Abady and Negar Karpourazar, exposed thymine and uracil to controlled UV radiation meant to mimic early Earth. They then examined the molecules using light-based methods, including absorption, fluorescence and Raman spectroscopy. Their results, published in PNAS, suggest thymine tends to steer UV damage toward forms that are easier to reverse."
-    ],
-    "bigPicture": "The findings offer a possible explanation for why thymine became part of DNA despite its apparent weakness, and they hint that managing damage may have mattered as much as resisting it for early life. The team also produced reference measurements of how these molecules respond to light, which could eventually help with detecting harmful microorganisms and checking whether UV disinfection, such as in water treatment, has worked. The researchers next hope to explore whether life's chemical building blocks formed entirely on Earth or were partly delivered by meteorites. These remain open questions and possible directions rather than settled results.",
-    "source": "ScienceDaily",
-    "date": "2026-11-22T11:31:14.000Z",
-    "link": "https://www.sciencedaily.com/releases/2026/11/261121221128.htm",
-    "originalTitle": "DNA’s secret sunscreen may have helped life survive on early Earth"
    }
   ],
   "medical": [
+   {
+    "id": "medical-1795958817000-0",
+    "headline": "Injectable gel could lubricate arthritic joints and release medicine for weeks",
+    "summary": [
+     "Researchers at the University at Buffalo have developed a gel that is injected as a liquid and turns into a slippery, semisolid gel once it reaches body temperature. Inside the joint, it acts as a reservoir that slowly releases medication over several weeks instead of all at once. The gel also works as a viscosupplement, meaning it may help improve lubrication in joints damaged by osteoarthritis.",
+     "Osteoarthritis is a leading cause of chronic pain and disability worldwide. It involves the gradual breakdown of cartilage and other joint tissues. Current injections, such as pain relievers, corticosteroids and viscosupplements, usually give only temporary benefits and do little to slow the disease. Many drugs are cleared quickly from the joint's natural fluid, and some dissolve poorly in water. The new gel holds tiny drug carriers called nanocarriers, which can carry large amounts of such hard-to-dissolve medicines. The team tested the platform with a compound that activates SIRT6, a protein involved in inflammation, cellular aging, DNA repair and metabolism."
+    ],
+    "bigPicture": "Osteoarthritis treatments that go directly into the joint tend to wear off, so a gel that stays in place and releases medicine over weeks could, in principle, mean fewer injections and fewer side effects from drugs spreading through the body. Because the gel can carry different poorly soluble drugs, it might be used with medicines aimed at slowing the disease, such as those targeting inflammation and aging cells. The developers also suggest it could be adapted for other conditions, including injury-related osteoarthritis, spinal disc degeneration and rotator cuff problems. For now, these are possibilities that depend on future studies in people.",
+    "source": "ScienceDaily",
+    "date": "2026-11-29T13:26:57.000Z",
+    "link": "https://www.sciencedaily.com/releases/2026/11/261128010154.htm",
+    "originalTitle": "A single injection could lubricate joints and fight osteoarthritis for weeks"
+   },
+   {
+    "id": "medical-1795870463000-11",
+    "headline": "Experimental drug breaks down tumor barriers and boosts immune attack in mice",
+    "summary": [
+     "Many solid tumors, including pancreatic, breast, colon and lung cancers, wrap themselves in dense, scar-like tissue that keeps T cells out. This helps explain why immunotherapy works for only a minority of people with these cancers. Researchers led by Dr. Seong-Jin Kim at MedPacto in Seoul have now tested an experimental drug, called FEBP-sTβRII, that is designed to take this barrier apart. The results were published in Cancer Cell.",
+     "The drug blocks TGF-β, a molecule that tumors release to build the barrier and to suppress immune cells. Earlier drugs that blocked TGF-β throughout the body disappointed in clinical trials. This one carries a tag that sticks to a form of fibronectin, a protein found in high amounts in tumors but rarely in healthy adult tissue. In mice, it eliminated aggressive pancreatic tumors, prevented breast cancer from spreading, and created lasting immune memory. Some animals even resisted different types of tumors. A version without the tag had little effect on tumor growth, and it changed the activity of 693 genes in the blood, compared with 25 for the targeted drug."
+    ],
+    "bigPicture": "The work suggests that where a TGF-β blocker acts may matter as much as whether it is used. If the approach holds up, it could eventually help people whose solid tumors do not respond to current immunotherapies, either alone or alongside them. Testing tumors for the fibronectin target might also help doctors pick who is most likely to benefit. These are only possibilities for now, since the results come from mice and effectiveness in people has not been shown. A version for humans has entered safety testing, and clinical trials are planned for 2027.",
+    "source": "ScienceDaily",
+    "date": "2026-11-28T12:54:23.000Z",
+    "link": "https://www.sciencedaily.com/releases/2026/11/261126063318.htm",
+    "originalTitle": "New cancer drug tears down tumors’ walls and unleashes the immune system"
+   },
    {
     "id": "medical-1795858678000-6",
     "headline": "First Cholesterol-Lowering PCSK9 Pill, Enlicitide, Gains FDA Approval as Alternative to Injections",
@@ -449,6 +488,19 @@
   ],
   "technology": [
    {
+    "id": "technology-1795957201000-0",
+    "headline": "Robot dog uses new AI system to hike Swiss Alps trails mostly on its own",
+    "summary": [
+     "A four-legged robot called ANYmal D has walked a 6.3-mile (10.1-kilometer) trail in the Swiss Alps with very little human help. It chose its own path and handled several kinds of terrain. The key was a new AI navigation system built by researchers at ETH Zurich and Apple, called ROAM.",
+     "The researchers say that legged robots already move well over rough ground, so the harder problem is deciding where to go. ROAM tackles this by pairing a vision-language model, which reads images and text, with two control systems. One picks the route and the other manages the robot's steps. Both were trained in computer simulations. The model looks at camera images, spots things like gravel, grass and water, and scores each for danger, safety and suitability as a path."
+    ],
+    "bigPicture": "The researchers suggest that the main obstacle for walking robots is no longer movement but decision-making. If that gap keeps closing, robots might one day work in unfamiliar or risky places with less constant human guidance. For now, the system still depends on an internet connection for its high-level reasoning and on a preplanned route for long trips. Humans also still had to step in during both hikes, so fully independent navigation remains a goal rather than a reality.",
+    "source": "Tech Xplore",
+    "date": "2026-11-29T13:00:01.000Z",
+    "link": "https://techxplore.com/news/2026-11-ai-robot-dog-solo-hike.html",
+    "originalTitle": "AI helps a robot dog go on a solo hike in the Swiss Alps"
+   },
+   {
     "id": "technology-1795880401000-0",
     "headline": "Solar-powered device collects drinking water from very dry Saudi desert air",
     "summary": [
@@ -460,6 +512,19 @@
     "date": "2026-11-28T15:40:01.000Z",
     "link": "https://techxplore.com/news/2026-11-grid-harvester-tablespoons-day-saudi.html",
     "originalTitle": "Off-grid harvester draws three tablespoons of water a day from Saudi desert air"
+   },
+   {
+    "id": "technology-1795825201000-9",
+    "headline": "Study of China's Metro Systems Offers Urban Planning Lessons for Britain",
+    "summary": [
+     "Researchers at The University of Manchester worked with academics from several Chinese universities to study 37 Chinese cities and more than 4,000 metro stations. They used population figures from China's 2020 national census. They looked at how metro systems relate to population density, both across whole cities and in the areas right around individual stations.",
+     "Cities with larger rail networks tended to have people spread more evenly, with less crowding in the centre. Around stations, the boost to nearby population density was generally stronger the farther the station was from the city centre. The effect was not automatic, though. A station's place in the wider network, how long it has operated and its surroundings all played a part. The findings were published in the journal Landscape and Urban Planning."
+    ],
+    "bigPicture": "The researchers say rail planning works best when it is linked to decisions about housing, jobs, shops and local services. That could matter for U.K. planners thinking about how cities grow beyond their centres. The team notes that priorities would depend on each city, such as easing a crowded centre by linking existing communities or extending lines outward to guide new suburban growth. Well-connected suburbs might help balance where people live, but the study suggests a station alone is not enough.",
+    "source": "Tech Xplore",
+    "date": "2026-11-28T00:20:01.000Z",
+    "link": "https://techxplore.com/news/2026-11-britain-china-metro-revolution.html",
+    "originalTitle": "What can Britain learn from China's metro revolution?"
    },
    {
     "id": "technology-1795810802000-3",
@@ -672,6 +737,32 @@
   ],
   "ai": [
    {
+    "id": "ai-1795897201000-1",
+    "headline": "AI Teaches a Five-Ton Construction Loader to Balance and Maneuver on Two Wheels",
+    "summary": [
+     "Researchers from ETH Zurich, Blue River Technology, Gravis Robotics and Intel's Intelligent Systems Lab have developed AI control policies that let a five-metric-ton (11,000-pound) construction loader perform acrobatic moves on its own. Machines like this are usually run by people. Their complicated hydraulics and heavy loads make mistakes risky, which has made many of their tasks hard to automate.",
+     "The team trained the policies in a simulated environment using reinforcement learning, a method where a computer system learns by trying a task over and over and earning rewards for good results. They then moved the trained controls onto a real John Deere 332G skid-steer loader. The study appears in the journal Science Robotics."
+    ],
+    "bigPicture": "This work suggests that training in simulation and then transferring the results to a real machine could be a safer way to teach heavy equipment complex skills, since experiments on machines this large can be dangerous. The researchers say further tests are needed before these controllers could be used on loaders doing routine work at construction sites. If that goes well, the approach could possibly help automate some tasks in construction and mining. That might reduce hazards for workers and could speed up operations, though that remains a possibility rather than a certainty.",
+    "source": "Tech Xplore",
+    "date": "2026-11-28T20:20:01.000Z",
+    "link": "https://techxplore.com/news/2026-11-ai-metric-ton-loader-acrobatics.html",
+    "originalTitle": "AI teaches a 5-metric-ton construction loader to perform acrobatics"
+   },
+   {
+    "id": "ai-1795804802000-2",
+    "headline": "New Lightweight Method Predicts Materials Properties With About 95% Less Training Time",
+    "summary": [
+     "Researchers at the Institute of Science Tokyo have developed ZEBRA-Prop, a tool that predicts the properties of materials from text descriptions. Scientists often try to estimate properties such as band gap and formation energy before spending time making and testing a material in the lab. Some earlier language-model methods, such as LLM-Prop, need a lot of computing power and specialized expertise because they fine-tune the model for each task.",
+     "ZEBRA-Prop avoids that step. It turns a material's structure and composition into several text descriptions, and a language model called MatBERT, which was pretrained on materials-science literature, converts them into numerical embeddings. MatBERT stays frozen, so only the weights that combine the embeddings and a small neural network are trained. According to the lead researcher, Akira Takahashi, this cuts training time by about 95% compared with LLM-Prop, and the approach can run on a regular PC."
+    ],
+    "bigPicture": "Lowering the computing demands of language-model-based prediction could make these tools easier for research groups without powerful hardware to use. That might help speed up the search for new materials. Because the method takes text as input, the researchers suggest it could potentially be extended to information such as synthesis conditions and experimental records. That remains a possibility, not something shown in this work.",
+    "source": "Tech Xplore",
+    "date": "2026-11-27T18:40:02.000Z",
+    "link": "https://techxplore.com/news/2026-11-frozen-language-materials-properties-roughly.html",
+    "originalTitle": "Frozen language model helps predict materials properties with roughly 95% less training time"
+   },
+   {
     "id": "ai-1795798801000-1",
     "headline": "Survey: Three in four Australians have mistaken AI-made content for real",
     "summary": [
@@ -813,19 +904,6 @@
     "date": "2026-11-23T21:15:00.000Z",
     "link": "https://news.mit.edu/2026/many-languages-one-common-neural-code-1123",
     "originalTitle": "Many languages, one common neural code"
-   },
-   {
-    "id": "ai-1795318998000-14",
-    "headline": "AI tool spots possible bladder cancer warning signs in health records years early",
-    "summary": [
-     "Researchers at the University of Plymouth have built an AI system that searches electronic health records for patterns that could point to bladder cancer before a diagnosis is made. In some patients, it picked up subtle signals dating back as far as five years. The team studied records from nearly 70,000 patients covering 1995 through 2020. The model, called PRECISE-AGZ, looked at 48,261 possible health indicators and narrowed them to 38 that were most useful for predicting risk.",
-     "The model correctly identified 85% of patients who had bladder cancer and correctly classified 91% of those who did not. It also did better than existing NHS referral guidelines, and it worked effectively as early as 12 months before diagnosis. It confirmed known risk factors such as smoking and blood in the urine, and it also found unexpected links. Parkinson's disease or dementia appeared linked to lower risk, while long-term use of the breast cancer drug tamoxifen was linked to higher risk. The researchers stress this does not mean one condition protects against bladder cancer or that tamoxifen causes it. The tool can also sort patients into low-risk, uncertain and high-risk groups."
-    ],
-    "bigPicture": "Bladder cancer has no routine screening program for the general population, and confirming it currently means an invasive camera examination called cystoscopy. A tool like this could, if further research confirms it works, help doctors decide who needs urgent testing and who might be monitored first. That might mean earlier detection and fewer unnecessary procedures. For now the technology is not ready for widespread clinical use, because all the data came from one database in Wales and the model must be tested on other patient groups and record systems.",
-    "source": "ScienceDaily",
-    "date": "2026-11-22T03:43:18.000Z",
-    "link": "https://www.sciencedaily.com/releases/2026/11/261120075604.htm",
-    "originalTitle": "AI uncovers hidden bladder cancer warning signs years before diagnosis"
    }
   ],
   "ourworld": [
@@ -843,6 +921,19 @@
     "originalTitle": "Facing extinction, the world’s largest sea turtle is making a surprising move"
    },
    {
+    "id": "ourworld-1795829416000-10",
+    "headline": "James Webb Telescope Finds Remarkably Primitive Galaxy From 13 Billion Years Ago",
+    "summary": [
+     "Astronomers using the James Webb Space Telescope have identified a tiny, very faint galaxy called LAP1-B. We see it as it was about 800 million years after the Big Bang. An international team led by Associate Professor Kimihiko Nakajima of Kanazawa University carried out the work. A massive galaxy cluster in the foreground acted as a natural magnifying glass, boosting the galaxy's light by a factor of 100.",
+     "After watching the galaxy for more than 30 hours, the team split its light into separate wavelengths to find out what it contains. Its oxygen level is only about 1/240th of the Sun's, which makes it the most chemically primitive star-forming galaxy found so far. It also has a lot of carbon compared with its oxygen, and its intense ionizing radiation fits what is expected from stars made of gas with almost no heavy elements. The team says this suggests the galaxy may carry the chemical legacy of the universe's first generation of stars."
+    ],
+    "bigPicture": "Until now, much of what scientists knew about the earliest stars came from studying old stars near our own neighborhood. Looking directly at the gas of a very young galaxy could give a more direct view of how galaxies first formed. It may also help explain how elements such as carbon and oxygen, which are important for life, first spread through space. The team also suggests LAP1-B could be an ancestor of some ancient, faint galaxies found near the Milky Way today, which could help answer a long-standing question.",
+    "source": "ScienceDaily",
+    "date": "2026-11-28T01:30:16.000Z",
+    "link": "https://www.sciencedaily.com/releases/2026/11/261126063322.htm",
+    "originalTitle": "James Webb discovers a nearly pristine galaxy from 13 billion years ago"
+   },
+   {
     "id": "ourworld-1795810806000-12",
     "headline": "Hera's first images show a stadium-sized crater on asteroid Dimorphos",
     "summary": [
@@ -854,6 +945,19 @@
     "date": "2026-11-27T20:20:06.000Z",
     "link": "https://phys.org/news/2026-11-hera-reveals-stadium-sized-asteroid.html",
     "originalTitle": "Hera reveals stadium-sized asteroid crater from spacecraft impact"
+   },
+   {
+    "id": "ourworld-1795808406000-18",
+    "headline": "Antarctic sea ice falls to record daily lows for October 2026",
+    "summary": [
+     "Satellite observations show that sea ice around Antarctica reached record daily lows in October 2026. The totals were lower than in October 2023, when poor ice conditions were linked to the deaths of thousands of emperor penguin chicks. Sea ice peaked for the year on Sept. 11, 2026, at 17.72 million square kilometers, the third-lowest peak since satellite records began in 1979. Over the next four weeks it dropped by about 1.3 million square kilometers.",
+     "By mid-October, total coverage was about 2.3 million square kilometers, or 12%, below the long-term average for that time of year. Scientists from the Australian Antarctic Division say the four lowest winter peaks on record have all happened in the last four years. Low ice used to be seen mainly in certain regions, such as west of the Antarctic Peninsula, but now occurs all around the continent. In many areas the ice season has also shortened by up to three to four months, with later growth and earlier retreat. The decline since 2015 has been broadly linked to more heat in the upper ocean, along with changing wind and air temperature patterns."
+    ],
+    "bigPicture": "Sea ice reflects sunlight, helps moderate global temperatures, and shields Antarctica's coast and ice shelves from waves. It is also a home and food source for life ranging from krill to penguins. In late 2023, ice loss caused breeding failure in about 20% of emperor penguin colonies, and less winter ice could reduce the food available to krill. Scientists say there is emerging evidence of a possible \"regime shift\" in the region's ocean, ice and atmosphere system, though they note there is still much they do not understand about how and why the ice is changing.",
+    "source": "Phys.org",
+    "date": "2026-11-27T19:40:06.000Z",
+    "link": "https://phys.org/news/2026-11-antarctic-sea-ice-extent.html",
+    "originalTitle": "Antarctic sea ice extent hits new low"
    },
    {
     "id": "ourworld-1795803605000-4",
@@ -1091,6 +1195,19 @@
    }
   ],
   "wellbeing": [
+   {
+    "id": "wellbeing-1795873452000-5",
+    "headline": "Yale study links an immune protein to the anti-aging effects of eating less",
+    "summary": [
+     "Yale researchers have identified an immune protein called complement component 3, or C3, that may help explain some benefits of eating fewer calories. C3 helps the body fight infections, but it may also add to chronic inflammation as people age. The team studied blood plasma from 42 people in CALERIE, a two-year trial funded by the National Institutes of Health. Participants cut their calories by 11% to 14% without feeling deprived, and their C3 levels fell significantly.",
+     "The scientists traced the change mainly to white adipose tissue, a type of body fat. In mice, C3 rose with age and came from visceral fat, specifically from certain aging-related macrophages, which are immune cells. Most participants lost about 18 pounds, but weight loss did not track with the drop in C3, so the effect seems independent of weight loss. When the researchers blocked C3 activation with a drug in mice, age-related inflammation went down."
+    ],
+    "bigPicture": "Eating much less has extended lifespan in several animal species, but extreme restriction can bring costs such as weaker defense against infection. Targeting C3 might one day offer some of the benefits of eating less without those downsides. The study did not show that blocking C3 extends lifespan or slows aging in humans, so this remains a possibility that needs more research. The work also supports the idea that aging can be influenced by targeting specific biological processes.",
+    "source": "ScienceDaily",
+    "date": "2026-11-28T13:44:12.000Z",
+    "link": "https://www.sciencedaily.com/releases/2026/11/261128010416.htm",
+    "originalTitle": "Yale scientists may have found a shortcut to the anti-aging benefits of eating less"
+   },
    {
     "id": "wellbeing-1795867461000-4",
     "headline": "Disrupted sleep or sleeping 9+ hours after 50 linked to shorter working lives",
