@@ -1,7 +1,33 @@
 {
- "updated": "2026-11-29T18:39:10.257Z",
+ "updated": "2026-11-30T23:16:17.554Z",
  "categories": {
   "science": [
+   {
+    "id": "science-1796004181000-32",
+    "headline": "Deep-Sea Mollusk Has Newly Found Cell Structure That Houses Its Bacterial Partners",
+    "summary": [
+     "Researchers at The Hong Kong University of Science and Technology have identified a previously unknown organelle inside a deep-sea mollusk from the South China Sea. The animal, Chaetoderma shenloong (the Divine Dragon Glistenworm), looks like a worm but is a mollusk. It can grow longer than 150 mm, or about six inches. It lives buried in cold-seep sediment that holds almost no oxygen but plenty of hydrogen sulfide.",
+     "The team named the structure the dracosphera, Latin for \"dragon ball.\" Each sphere measures roughly 10 to 15 micrometers across and is wrapped in more than 20 layers of membrane. It can hold hundreds to thousands of sulfur-oxidizing bacteria, and a single host cell averages over 1,600 of them. These bacteria supply the animal with most of its energy and nutrients. The animal's own digestive system is much reduced: its feeding structure is greatly shrunk, and much of its intestine and its anus have nearly disappeared."
+    ],
+    "bigPicture": "Other deep-sea animals, such as mussels, tubeworms and clams, are already known to shelter helpful bacteria inside their cells. This is the first evidence that an animal may have evolved an organelle specifically to sustain such partners. That gives researchers a new way to study how animals adapt to extreme places and how the deep-ocean ecosystem works. It may also shed light on how complex cells evolved, since partnerships between organisms are thought to have driven major steps in the history of life. Mitochondria, for example, are believed to descend from ancient bacteria that formed lasting partnerships with their hosts.",
+    "source": "ScienceDaily",
+    "date": "2026-11-30T02:03:01.000Z",
+    "link": "https://www.sciencedaily.com/releases/2026/11/261128014301.htm",
+    "originalTitle": "Scientists discover a microscopic “dragon ball” inside a mysterious deep-sea creature"
+   },
+   {
+    "id": "science-1796000544000-33",
+    "headline": "Ancient DNA from medieval Chinese melon seeds shows a less sweet fruit with South Asian roots",
+    "summary": [
+     "Researchers at Washington University in St. Louis studied ancient DNA from melon seeds found at an archaeological site in southeastern China dating to the Song dynasty, roughly 960 to 1279. The results, published in Proceedings of the National Academy of Sciences, place these melons in the East Asian 'agrestis' lineage. Their ancestors most likely came from South Asia, although the team has not ruled out that melons were also domesticated independently in China.",
+     "The genes also offer clues about how the fruit looked and tasted. The melons probably had light-green flesh and yellow peel, traits linked to melons eaten as vegetables, as pickles, as mildly sweet fruit, or for their seeds, rather than as sugary dessert melons. Lead archaeology researcher Xinyi Liu notes that pickled and vegetable melon dishes are still part of cooking in the lower Yangtze region today."
+    ],
+    "bigPicture": "The study shows that ancient DNA can help answer questions that artifacts and visible plant remains cannot. Few crops have had their traits traced this way so far, and the researchers name barley, certain wheat varieties, cotton, corn and beans as examples. Liu suggests the melons' jade-like green may have matched the Song dynasty's taste for celadon ceramics, many of them made in melon shapes, so cultural preferences might have helped steer which melon traits people chose. This remains a possibility rather than a settled finding, and further evidence could clarify both how melons reached China and whether they were also domesticated there.",
+    "source": "ScienceDaily",
+    "date": "2026-11-30T01:02:24.000Z",
+    "link": "https://www.sciencedaily.com/releases/2026/11/261128014306.htm",
+    "originalTitle": "Scientists discover something unexpected in 1,000-year-old melon seeds"
+   },
    {
     "id": "science-1795970401000-1",
     "headline": "Bumblebee workers living alone outlast nestmates, lasting about three times as long",
@@ -183,48 +209,35 @@
     "date": "2026-11-24T11:09:06.000Z",
     "link": "https://www.sciencedaily.com/releases/2026/11/261123232342.htm",
     "originalTitle": "2,200-year-old Roman shipwreck reveals an ingenious waterproofing trick"
-   },
-   {
-    "id": "science-1795430753000-37",
-    "headline": "Newly found viruses hint at how viruses and cell compartments evolved together",
-    "summary": [
-     "Researchers at the University of Miami have identified a previously unknown group of viruses. These viruses may help fill a gap in the evolutionary story of encapsulins, which are tiny protein compartments found inside cells. The work was published in Nature Communications. Scientists had long thought encapsulins evolved from viruses, but the new evidence points to a more tangled history in which the two may have evolved from each other repeatedly over millions of years.",
-     "Both viruses and encapsulins use proteins with a particular three-dimensional shape called the HK97-fold, which can assemble into protective shells. The new viruses have smaller, simpler genomes than other viruses with these shells. They also show traits of both viruses and encapsulins, so they could be evolutionary in-between forms. The team did not grow the viruses in a lab. Instead, they searched huge genetic databases holding billions of DNA sequences from soil, seawater, wastewater, the human gut and other places. They used AI tools, including protein language models and AlphaFold, along with bioinformatics and models of protein behavior."
-    ],
-    "bigPicture": "The findings suggest that the shells of viruses might sometimes do more than carry and protect genetic material. They could possibly also support chemical reactions, though the researchers say more work is needed to confirm this. If so, scientists may need to pay more attention to the non-infective forms of viruses. The search methods could also be used to study other poorly understood viruses, and the researchers say they might help in understanding newly emerging viruses and pathogens. The work may also offer clues about how early life developed, since life involves both enclosing chemical reactions and storing information that can be inherited.",
-    "source": "ScienceDaily",
-    "date": "2026-11-23T10:45:53.000Z",
-    "link": "https://www.sciencedaily.com/releases/2026/11/261122060334.htm",
-    "originalTitle": "Mysterious new viruses reveal a missing link in evolution"
-   },
-   {
-    "id": "science-1795411823000-39",
-    "headline": "Researcher argues Iron Age ruler Verica, linked to Rome's invasion of Britain, was a woman",
-    "summary": [
-     "Dr. Miles Russell of Bournemouth University argues that Verica, an Iron Age British ruler long assumed to be male, was a woman. Verica ruled the Atrebates, a tribe whose lands covered much of present-day Hampshire and West Sussex. Around AD 40, Verica was forced from power and fled to Rome to ask Emperor Claudius for help. The Roman historian Cassius Dio said this appeal was why Claudius chose to invade Britain in AD 43.",
-     "Russell offers several clues. The name ends in \"a,\" as did the names of other female rulers of the era, such as Cartimandua and Boudica. Coins from Verica's reign carry the Latin title \"rex,\" usually translated as \"king,\" but Russell says it was not limited to men and notes that Cleopatra held it too. The coins also show a slender, feminine figure on horseback, unlike the male warriors on other British rulers' coins. Russell suggests that earlier historians assumed Verica was male because of 19th-century attitudes."
-    ],
-    "bigPicture": "If Russell's interpretation holds, it could change how Verica is remembered, as an early and significant female leader whose exile may have set the Roman invasion in motion. He also argues that Verica was a useful ally who gave Rome tactical information, rather than merely someone who whispered in an emperor's ear. The work builds on earlier Bournemouth research suggesting women held a central place in Iron Age British society. Together, these studies may encourage researchers to look again at the role women played in the politics of the time.",
-    "source": "ScienceDaily",
-    "date": "2026-11-23T05:30:23.000Z",
-    "link": "https://www.sciencedaily.com/releases/2026/11/261122060338.htm",
-    "originalTitle": "Archaeologists reveal a powerful Iron Age king may have been a woman"
-   },
-   {
-    "id": "science-1795406067000-40",
-    "headline": "Colbert-Named Trapdoor Spider Has a Genome Much Larger Than Ours",
-    "summary": [
-     "A small trapdoor spider from California's coastal dunes, Aptostichus stephencolberti, has a genome about 50% larger than the human genome, even though the spider is only about the size of a quarter. Its genome has 4.6 billion DNA base pairs and 52 chromosomes, compared with 46 in human cells. Researchers at UC Davis say this is the first genome sequenced from a spider in this family, and the results appeared in the Journal of Heredity.",
-     "A bigger genome does not necessarily mean more genes. About 77% of this spider's genome is repetitive DNA that shows up many times. The team also noted that spiders lack the usual repeating DNA sequences found in telomeres, the protective caps on chromosome ends. This may help explain why spider chromosomes seem to evolve faster than those of vertebrates. The spider got its name after Stephen Colbert learned in 2008 that researcher Jason Bond had named a spider after Neil Young, and Colbert asked for one of his own on his show."
-    ],
-    "bigPicture": "The genome work is part of the California Conservation Genomics project, which aims to build genetic information that can guide conservation choices. This spider lives only along a limited stretch of Central California coast and rarely travels far from its burrow, so the data could help researchers identify separate populations that may need special protection. Rising sea levels and invasive species are listed as threats, and the team wants to learn how climate change, fire and urbanization affect genetic diversity. Understanding spider genetics might also help scientists explore spider venom compounds, some of which have shown promise as possible painkillers or as tools for controlling agricultural pests.",
-    "source": "ScienceDaily",
-    "date": "2026-11-23T03:54:27.000Z",
-    "link": "https://www.sciencedaily.com/releases/2026/11/261122060343.htm",
-    "originalTitle": "This tiny spider named after Stephen Colbert has a genome 50% larger than a human’s"
    }
   ],
   "medical": [
+   {
+    "id": "medical-1796065201000-22",
+    "headline": "Breast cancer survivors with obesity on GLP-1 drugs had lower recurrence and death rates",
+    "summary": [
+     "A new study from NYU Langone Health and its Perlmutter Cancer Center looked at women with obesity who had surgery for early-stage breast cancer that had not spread. Those who took a GLP-1 medication, the drug class that includes Ozempic, Wegovy and Mounjaro, had a 27% lower risk of their cancer returning. Their risk of dying from any cause was 23% lower than for women who did not take one. The drug users also lost more weight.",
+     "The team analyzed records from more than 350,000 patients, about 1,500 of whom were prescribed a GLP-1 shortly after surgery. There was no meaningful difference in serious heart problems between the groups, and no increase in bone fractures. Researchers had worried that these drugs might worsen the muscle loss and bone weakness that can follow cancer treatment. The findings appeared online on Nov. 30 in JACC CardioOncology."
+    ],
+    "bigPicture": "Obesity is known to raise the risk of breast cancer and of its return after surgery, but the effects of GLP-1 drugs in survivors were unclear until now. The study is observational, so it cannot show that the drugs caused the better outcomes. The authors say the results could help shape future clinical trials that test whether these drugs benefit people with obesity-linked breast cancers. The team also plans to keep following participants and to look at other obesity-related cancers, such as endometrial cancer.",
+    "source": "Medical Xpress",
+    "date": "2026-11-30T19:00:01.000Z",
+    "link": "https://medicalxpress.com/news/2026-11-weight-loss-drugs-linked-death.html",
+    "originalTitle": "Weight-loss drugs linked to reduced risk of death and cancer recurrence in breast cancer survivors with obesity"
+   },
+   {
+    "id": "medical-1796036350000-32",
+    "headline": "Experimental pill baxdrostat lowers stubborn blood pressure and cuts a kidney damage marker",
+    "summary": [
+     "An experimental medication called baxdrostat was tested in people who had chronic kidney disease and high blood pressure that stayed elevated despite treatment with an ACE inhibitor or an ARB. Of 195 people initially enrolled, 192 were randomly assigned to take a low dose, a high dose, or a placebo alongside their usual medicine. At the start, participants averaged a top blood pressure number of 151 mm Hg and showed clear signs of reduced kidney function. The results were published in the Journal of the American Society of Nephrology.",
+     "After 26 weeks, urine albumin levels were 55% lower in people taking baxdrostat than in those given a placebo. Albumin is a protein that leaks into urine when the kidneys are damaged, and higher levels predict heart disease and worsening kidney disease. The drug works by suppressing aldosterone, a hormone that makes the body hold on to sodium and water and can contribute to scarring in the kidneys. The researchers noted that the study did not show whether the drug can prevent kidney failure or slow long-term decline in kidney function."
+    ],
+    "bigPicture": "High blood pressure and chronic kidney disease can worsen each other, and both raise the risk of heart attack, stroke, heart failure and kidney failure. Baxdrostat belongs to an emerging group of drugs that reduce aldosterone, and researchers are exploring whether they could help with several linked conditions. Two large Phase 3 trials are now testing whether the drop in urine albumin leads to a slower progression of kidney disease. An outside expert, Jordana Cohen, called the drug class potentially a game changer for this patient group. For now, baxdrostat had not been approved by the U.S. Food and Drug Administration for any use at the time of the study report.",
+    "source": "ScienceDaily",
+    "date": "2026-11-30T10:59:10.000Z",
+    "link": "https://www.sciencedaily.com/releases/2026/11/261130004232.htm",
+    "originalTitle": "New pill lowers stubborn high blood pressure and may protect the kidneys"
+   },
    {
     "id": "medical-1795958817000-0",
     "headline": "Injectable gel could lubricate arthritic joints and release medicine for weeks",
@@ -458,35 +471,35 @@
     "date": "2026-11-24T00:31:03.000Z",
     "link": "https://www.sciencedaily.com/releases/2026/11/261121221134.htm",
     "originalTitle": "Depression may be an early warning sign of Alzheimer's disease"
-   },
-   {
-    "id": "medical-1795429567000-40",
-    "headline": "Study finds acute myeloid leukemia can start taking shape decades before diagnosis",
-    "summary": [
-     "Researchers from the University of Cambridge and University College London have reconstructed how acute myeloid leukemia (AML), an aggressive blood cancer, develops over a lifetime. Their study, published in Nature, found that in two-thirds of the cases examined, the first cancer-driving mutation likely arose before the person turned 20. The disease can therefore be building for more than 50 years before it is diagnosed.",
-     "The team used stored yearly blood samples from a large ovarian cancer screening trial. They studied 47 women who later developed AML, whose average age at diagnosis was 72, and compared them with 46 similar women who stayed free of blood cancer. Using sensitive DNA sequencing and mathematical models, they worked backward to estimate when mutations appeared and how fast the affected cells grew."
-    ],
-    "bigPicture": "AML often seems to appear with little warning, and survival is poor: only about one in six patients lives at least five years after diagnosis. If growth rates can be measured from a few blood samples, doctors might one day be able to estimate who is at greatest risk years ahead of time. The researchers also suggest that slowing the growth of a high-risk clone over a decade or more could lower the chance it becomes leukemia, though this is still a possibility rather than a proven treatment. Most people with these blood-cell mutations never develop AML, so better ways to tell who is at risk could matter a great deal.",
-    "source": "ScienceDaily",
-    "date": "2026-11-23T10:26:07.000Z",
-    "link": "https://www.sciencedaily.com/releases/2026/11/261121221122.htm",
-    "originalTitle": "Scientists discover that leukemia can begin developing 50 years before diagnosis"
-   },
-   {
-    "id": "medical-1795396577000-42",
-    "headline": "U.S. Loses Measles Elimination Status as Survey Finds Widespread Confusion About Vaccines",
-    "summary": [
-     "The Pan American Health Organization confirmed on Nov. 17, 2026, that the United States no longer qualifies as having eliminated measles. The country first earned that status in 2000, which meant no strain of the virus had spread continuously for 12 months or longer. The change comes during the nation's worst measles resurgence in decades. The CDC counted 5,412 confirmed cases in 2026 as of Nov. 12, more than double the 2,290 reported in all of 2025.",
-     "A new Annenberg Public Policy Center survey of 1,028 U.S. adults, taken Nov. 6-8, 2026, found many people are unsure about measles and its vaccine. About 64% correctly rejected the claim that childhood vaccines cause autism, while 17% believed it and 19% did not know. Research has found no evidence of a link, and the World Health Organization's vaccine safety committee reaffirmed this in 2025. Only 9% knew that about 1 in 1,000 infected children die from measles, and just 34% knew two vaccine doses are recommended. The CDC says one dose gives 93% protection and two doses give 97%."
-    ],
-    "bigPicture": "Losing elimination status shows how falling vaccination rates can have national consequences, according to the survey's lead researcher, Kathleen Hall Jamieson. Earlier Annenberg research found that people who accept false vaccine claims are less likely to recommend the MMR vaccine to others, so confusion may influence real decisions. Clearer public information about the risks of measles and the recommended two-dose schedule could help families make informed choices. Whether case numbers fall and the status is regained will depend on future vaccination levels and how the disease spreads.",
-    "source": "ScienceDaily",
-    "date": "2026-11-23T01:16:17.000Z",
-    "link": "https://www.sciencedaily.com/releases/2026/11/261122060323.htm",
-    "originalTitle": "U.S. loses measles elimination status after 25 years as vaccine myths persist"
    }
   ],
   "technology": [
+   {
+    "id": "technology-1796072412000-4",
+    "headline": "Antioxidant taurine helps experimental solar cells last over five times longer in tests",
+    "summary": [
+     "Researchers in South Korea have used taurine, a natural antioxidant found in fatigue-relief supplements, to make next-generation perovskite solar cells last longer. The work was led by Professor Jongmin Choi of DGIST's Department of Energy Engineering, together with a team led by Dr. Byung Joon Moon at the Korea Institute of Science and Technology. Their results were published as a cover article in Advanced Energy Materials.",
+     "Perovskite solar cells are seen as efficient candidates to replace conventional silicon cells, but they break down when exposed to light or heat. The team found that a tin oxide layer inside the cell produces superoxide, a reactive form of oxygen that damages the perovskite. They placed a thin taurine coating between the tin oxide and the perovskite, where it clears away the superoxide. It also helps bridge the two layers, fixes tiny defects at the boundary, and lets electrons move more smoothly."
+    ],
+    "bigPicture": "Short lifespan has been a major obstacle to bringing perovskite solar cells to market, so understanding why they degrade is a useful step. The study points to superoxide from the metal oxide layer as a cause and shows that an antioxidant coating can address it. The researchers say the approach could become a foundation for improving stability and speeding up commercialization. These are still lab results, and 130 hours is a long way from a working lifespan, so it remains to be seen how well the approach holds up beyond the lab.",
+    "source": "Tech Xplore",
+    "date": "2026-11-30T21:00:12.000Z",
+    "link": "https://techxplore.com/news/2026-11-taurine-perovskite-solar-cells-lab.html",
+    "originalTitle": "Taurine helps perovskite solar cells last more than five times as long in lab tests"
+   },
+   {
+    "id": "technology-1796065178000-7",
+    "headline": "Robots Could Move With Less Effort by Copying Nature's Built-In Motions",
+    "summary": [
+     "Researchers at the Technical University of Munich (TUM) report that the lightness seen in a trotting wolf is not unique to wolves. They say it can be found in every living body. A wolf's legs swing forward like pendulums, which saves a lot of energy. The team believes future robots could use the same idea.",
+     "In a recent paper in Nature Machine Intelligence, the team shows that a body can supply up to 80% of the energy needed for a movement. To tap into this, they first studied the design and mechanical properties of Bert, a four-legged robot, and built a software environment for simulating and controlling it. The newest version, called eBert, can walk, gallop, turn, nod and trot, and the researchers found six natural modes of motion in the robot. Dr. Annika Schmidt says the trick is to give the robot a push in the direction of its natural movements at just the right moment, after which much of the movement happens on its own. The team is now applying the approach to a gymnast simulation and a humanoid robot."
+    ],
+    "bigPicture": "Robots that use their own mechanics could, in principle, need less energy to move and be easier to control. The researchers also say the approach could cut down the huge amount of data involved in designing robots, because it narrows the range of options to search. Alin Albu-Schäffer describes this as a defined route for AI to follow, which might reduce the computing effort needed. How well this works for other kinds of robots remains to be seen as the research continues.",
+    "source": "Tech Xplore",
+    "date": "2026-11-30T18:59:38.000Z",
+    "link": "https://techxplore.com/news/2026-11-wolf-robot-natural-motions-reveal.html",
+    "originalTitle": "Bringing out the wolf in a robot: Natural motions reveal how to move with less effort"
+   },
    {
     "id": "technology-1795957201000-0",
     "headline": "Robot dog uses new AI system to hike Swiss Alps trails mostly on its own",
@@ -694,48 +707,35 @@
     "date": "2026-11-24T00:05:29.000Z",
     "link": "https://www.sciencedaily.com/releases/2026/11/261121221137.htm",
     "originalTitle": "Strange new materials can crawl, walk, and dig like living creatures"
-   },
-   {
-    "id": "technology-1795467006000-24",
-    "headline": "Laser 'printing' of steel could help repair aging bridges instead of replacing them",
-    "summary": [
-     "The U.K. has about 300 million metric tons of iron and steel in its buildings and transport infrastructure, and many structures are older than people realize. A report from the Royal Academy of Engineering warned that action is urgent. Repairs and replacements need more steel, and making or recycling steel carries a climate cost, even with lower-carbon methods.",
-     "One option is additive manufacturing, which builds objects layer by layer. In a method called wire-fed laser-directed energy deposition, a thin metal wire is fed into a laser beam. The beam melts the wire and a small patch of the old steel, so new metal bonds directly to the original and is added only where it is needed. Siemens and Fastech already offer additive manufacturing for onsite repairs of other equipment, such as steam turbine rotors."
-    ],
-    "bigPicture": "If repairs like this prove reliable, they could help keep older bridges and buildings in use longer. The article says that keeping just 1% of the U.K.'s steel stock in service could avoid 3 million metric tons of new steel production. It also says focused renovation can produce 84%–93% lower emissions than replacement and can let bridges stay open. Before that can happen, engineers need to learn how old and new steel behave together, so they can judge how much extra safe life a repair really adds.",
-    "source": "Tech Xplore",
-    "date": "2026-11-23T20:50:06.000Z",
-    "link": "https://techxplore.com/news/2026-11-technology-steel-life-aging-bridges.html",
-    "originalTitle": "Technology for 'printing' steel could help extend the life of aging bridges and buildings"
-   },
-   {
-    "id": "technology-1795461627000-28",
-    "headline": "Rice University Team Makes Fast-Charging Battery Graphite in Just 0.2 Seconds",
-    "summary": [
-     "Many lithium-ion batteries, including those in cars, phones and cameras, use graphite in one of their electrodes, called the anode. When a battery charges, lithium ions move into this graphite, and how fast they can travel through it is a key limit on charging speed. A research group led by James Tour at Rice University has now made a synthetic graphite that supports much faster charging.",
-     "The method starts with petroleum coke, a low-cost carbon leftover from oil refining, mixed with a small amount of a nickel compound. One short, powerful electrical pulse heats the mixture to about 2,500°C, and the carbon quickly arranges itself into orderly graphite layers. The whole process takes two-tenths of a second, whereas making graphite normally takes long periods of very high heat."
-    ],
-    "bigPicture": "Charging speed and the cost of making battery materials are both big concerns for electric vehicles, and this work tackles them together. If the approach holds up beyond the lab, it could possibly lead to batteries that charge faster and are cheaper and cleaner to produce. The researchers also found that the nickel's main job is helping build the graphite structure, since the benefits stayed even after more than 99% of the leftover nickel was removed. That finding may guide future work on making materials with less energy, though the material's real-world performance still needs to be shown.",
-    "source": "Tech Xplore",
-    "date": "2026-11-23T19:20:27.000Z",
-    "link": "https://techxplore.com/news/2026-11-synthetic-graphite-paves-rapid-ev.html",
-    "originalTitle": "New synthetic graphite paves way for rapid EV charging"
-   },
-   {
-    "id": "technology-1795458007000-35",
-    "headline": "Prototype drone folds its arms to squeeze through gaps about half its width",
-    "summary": [
-     "A team of researchers in Europe has built a prototype drone whose side arms fold when they touch the edges of a narrow opening. The drone shrinks from 12.3 inches (31.3 cm) wide to 5.6 inches (14.1 cm), a 55% reduction. Earlier folding drones had managed up to 29%. Unlike many past designs, it has no dedicated motors for folding, which keeps it simpler.",
-     "The team found the design using an automated search. Computer simulations tested candidate shapes and joint stiffness, including how the arms touch edges, fold, pass through an opening and recover. The best candidate at each step guided the next round. The finished drone uses 3D-printed parts and spring-loaded joints that stay rigid in normal flight but bend on contact. In flight tests it crossed a 5.9-inch (15 cm) gap at roughly 4.5 mph (2 m/s) and passed through a 15.7-inch-long tube. It also handled angled approaches to a 7.9-inch gap without problems up to 20°, though an arm slipped out of place once at 30° and several times at 35°."
-    ],
-    "bigPicture": "Drones are often sent into places that are hard for people to reach, and those places can include tight or oddly shaped openings. A simple passive design that folds on contact, without extra motors, could be one way to help drones fit through such spaces. The researchers suggest that more accurate simulations might lead to designs that perform even better in the real world. This is still an early prototype, though, and the rough crossings and arm slips at steeper angles show there is more work to do.",
-    "source": "Tech Xplore",
-    "date": "2026-11-23T18:20:07.000Z",
-    "link": "https://techxplore.com/news/2026-11-drone-prototype-gaps-width-flight.html",
-    "originalTitle": "New drone prototype folds itself through gaps half its width during flight"
    }
   ],
   "ai": [
+   {
+    "id": "ai-1796062804000-4",
+    "headline": "AI System Finds Ways Around Government Internet Censorship Faster and More Cheaply",
+    "summary": [
+     "Researchers at the University of Massachusetts Amherst have built an automated system called CircumVolve. It uses large language model AI agents to work out how governments block internet traffic and to develop ways around those blocks. According to the team, it does this faster and at lower cost than traditional methods. The work was presented at the 2026 ACM SIGSAC Conference on Computer and Communications Security.",
+     "Amir Houmansadr, a professor who leads the university's SPIN research group, explained that finding gaps in a censorship filter has usually meant an expert working by hand for weeks or months. CircumVolve instead writes many small programs, each packaging internet traffic in a different way, and tests them against real filters. It keeps the ones that get through and asks the AI to improve on them, round after round. The researchers tested it on several network protocols in simulations and against real censors in China, Iran, Pakistan and Kazakhstan. It found effective techniques, including variants of known methods and brand-new strategies, and in some cases a workaround took only minutes. The team is now working with VPN providers to automate these approaches."
+    ],
+    "bigPicture": "Many people rely on tools like VPNs to read the news and speak freely online where governments filter the internet. The researchers say AI could give the small community building these tools more speed and scale than it has had before, and that this could help many millions of users regain access faster and more cheaply. The team's stated goal is a fully autonomous system covering the whole process of measuring censorship and getting around it. That is still a goal rather than a finished product, and how well it works outside these tests remains to be seen.",
+    "source": "Tech Xplore",
+    "date": "2026-11-30T18:20:04.000Z",
+    "link": "https://techxplore.com/news/2026-11-ai-outsmart-nation-state-internet.html",
+    "originalTitle": "AI used to outsmart nation-state internet censorship"
+   },
+   {
+    "id": "ai-1796056806000-5",
+    "headline": "Study finds AI models judge people differently based on the English dialect they write in",
+    "summary": [
+     "Researchers at Dalhousie University asked whether large language models (LLMs) form judgments about a person's identity and status based only on how they write. Their paper, by master's student Chowdhury Mohammad Abdullah and supervisor Dr. Rita Orji, was named best paper at the 2026 AAAI/ACM Conference on AI, Ethics, and Society. They looked at a housing scenario, using four varieties of English: Standard American English, African American Vernacular English, Nigerian Standard English and Nigerian Pidgin.",
+     "The team built 260 groups of sentences that had different wording but the same meaning, and tested 10 open-weight LLMs on them. The tests covered tenant screening, neighbor acceptance and roommate selection, and produced over half a million scored observations. Because the meaning was identical, any difference in the models' responses had to come from the dialect itself."
+    ],
+    "bigPicture": "LLMs are increasingly used in areas such as job screening, housing and health clinic triage, so hidden bias could affect who gets priority. The researchers say this kind of bias can go unnoticed in standard audits that only look at an AI's written answers. They suggest developers could test for it before release, publish what they find, and include a wider range of language in training data. They also say organizations using these systems should be able to explain how they are used, so a person who is turned down could ask whether their writing played a part.",
+    "source": "Tech Xplore",
+    "date": "2026-11-30T16:40:06.000Z",
+    "link": "https://techxplore.com/news/2026-11-affect-ai-hidden-biases.html",
+    "originalTitle": "Could the way you write affect how AI judges you? Study finds hidden biases"
+   },
    {
     "id": "ai-1795897201000-1",
     "headline": "AI Teaches a Five-Ton Construction Loader to Balance and Maneuver on Two Wheels",
@@ -891,22 +891,35 @@
     "date": "2026-11-24T13:40:01.000Z",
     "link": "https://techxplore.com/news/2026-11-chatbots-leapfrog-web-saharan-africa.html",
     "originalTitle": "Chatbots may leapfrog web search in sub-Saharan Africa"
-   },
-   {
-    "id": "ai-1795468500000-5",
-    "headline": "MIT Study Suggests Brains May Process Many Languages in a Similar Way",
-    "summary": [
-     "Researchers at MIT studied people who speak 21 different languages and found signs that the brain may handle language in a shared, universal way. Languages vary a lot. Vietnamese uses pitch to change meaning, for example, and Russian allows more flexible word order than English. Even so, the team reports something fundamentally similar in how the brain communicates. The work was published in Nature Neuroscience, and Evelina Fedorenko of MIT's McGovern Institute for Brain Research is the senior author.",
-     "The team used multilingual AI models, which turn words and phrases into numbers that represent their meaning. They combined those numbers with brain scans to build tools that predict how a brain will respond to a given piece of language. The lab already had scan data from speakers of 12 languages and recruited speakers of nine more. Those volunteers listened to stories from \"Alice in Wonderland\" in their native language while their brain activity was recorded. The resulting prediction tools worked accurately in all of the languages studied. The researchers say this is the first study to use multilingual models to predict brain responses across many languages."
-    ],
-    "bigPicture": "Most earlier tools of this kind existed for only a handful of languages, such as English, French and Chinese. This study suggests they can be extended to many more, including understudied ones. The researchers note that AI language tools are being developed to help diagnose brain disorders, and this work could let speakers of more languages benefit from them. They also say it may one day help keep endangered languages from vanishing. These outcomes are possibilities rather than results, and they would need further research.",
-    "source": "MIT News",
-    "date": "2026-11-23T21:15:00.000Z",
-    "link": "https://news.mit.edu/2026/many-languages-one-common-neural-code-1123",
-    "originalTitle": "Many languages, one common neural code"
    }
   ],
   "ourworld": [
+   {
+    "id": "ourworld-1796052006000-9",
+    "headline": "Webb telescope data hint Uranus's rings and small moons may come from Kuiper Belt material",
+    "summary": [
+     "Astronomers have found signs that some of Uranus's rings and small moons may be made of material like that of icy objects in the Kuiper Belt, the region of frozen bodies beyond Neptune. A team led by Matthew Belyakov of the California Institute of Technology used the James Webb Space Telescope to study light from the rings and from four small moons: Puck, Perdita, Portia and Juliet. The results appear in The Astrophysical Journal Letters.",
+     "All four moons and the rings showed a strong feature in near-infrared light at 3.0 microns, which the team says matches what is seen on water-rich Kuiper Belt objects. The pattern points to water ice, or possibly minerals containing water. The moons' spectra also showed a signal consistent with carbon dioxide trapped in water ice. The rings looked weaker in some other water-ice features, which could mean less ice or smaller grains. The researchers suggest two possible explanations. A large impact on Uranus may have created a disk of Kuiper Belt-like material, or a water-rich Kuiper Belt object several hundred kilometers across may have been pulled apart by Uranus's gravity."
+    ],
+    "bigPicture": "Uranus is an odd planet. It spins on its side, and earlier research suggests a large impact long ago may have caused that. If these new results hold up, they could add to our picture of how the planet's rings and small moons came to be. They may also show that objects from the distant Kuiper Belt can end up shaping planetary systems closer to the Sun. Further observations could help test which of the two explanations fits better.",
+    "source": "Phys.org",
+    "date": "2026-11-30T15:20:06.000Z",
+    "link": "https://phys.org/news/2026-11-uranus-small-moons-early-collision.html",
+    "originalTitle": "Uranus's rings and small moons suggest a possible early collision with a Kuiper Belt object"
+   },
+   {
+    "id": "ourworld-1796048402000-11",
+    "headline": "Strong Alaska earthquake near remote Rat Islands brings no tsunami",
+    "summary": [
+     "A magnitude 7.4 earthquake shook Alaska's Rat Islands on Sunday evening, at about 6 p.m. According to the U.S. Geological Survey, it struck southwest of Kiska, an uninhabited island more than 700 miles (1,120 kilometers) from mainland Alaska. The quake was shallow, at a depth of about 6 miles (10 kilometers).",
+     "A tsunami warning was first issued for the Aleutian Islands and the Pribilof Islands, then downgraded to an advisory. By 8 p.m. it was canceled completely, and the National Tsunami Warning Center in Palmer, Alaska, said no tsunami had been observed. The rest of Alaska, the U.S. Pacific coast and British Columbia in Canada were never in danger."
+    ],
+    "bigPicture": "Events like this show how warning systems work in practice. Alerts can go out quickly, be adjusted as information comes in, and be lifted once no wave is seen. Because the quake struck far from mainland Alaska, it may be a useful reminder for people in coastal areas to know how to find official alerts. Whether any further analysis or follow-up comes from this quake is not something the report says.",
+    "source": "Phys.org",
+    "date": "2026-11-30T14:20:02.000Z",
+    "link": "https://phys.org/news/2026-11-magnitude-earthquake-islands-southwestern-alaska.html",
+    "originalTitle": "A magnitude 7.4 earthquake shakes islands in southwestern Alaska but doesn't cause a tsunami"
+   },
    {
     "id": "ourworld-1795838597000-1",
     "headline": "Endangered Leatherback Turtles Are Nesting in New Places Along Ecuador's Coast",
@@ -1166,35 +1179,35 @@
     "date": "2026-11-24T09:29:15.000Z",
     "link": "https://www.sciencedaily.com/releases/2026/11/261123005350.htm",
     "originalTitle": "Earth's next ice age may have already begun. Global warming stopped it"
-   },
-   {
-    "id": "ourworld-1795472401000-31",
-    "headline": "Webb's dust map of Cassiopeia A hints at a star's layers mixing before it exploded",
-    "summary": [
-     "NASA's James Webb Space Telescope has produced a detailed mid-infrared view of Cassiopeia A, a well-known supernova remnant. A remnant is the cloud of gas and dust left behind when a massive star explodes. The new data suggests that the inside of the star changed dramatically, possibly only hours before it died. The findings were published in The Astrophysical Journal Letters.",
-     "Stars build up layers of different elements as they age, with heavier elements fusing deeper inside. When a star explodes, those elements are scattered and some turn into dust grains. By mapping the makeup of solar-system-sized dust clumps, researchers found signs of a \"shell merger,\" in which layers inside the star mix before the explosion. The team used earlier data from the Spitzer Space Telescope to choose three regions to study. Two lay in a region where an inward-moving shock wave meets debris thrown outward by the blast. One was mostly silica dust and the other mostly carbon dust. The third, called the Green Monster, is rich in magnesium silicates and came from material the star shed before exploding."
-    ],
-    "bigPicture": "Reading a star's final hours from dust that has been drifting for hundreds of years gives astronomers a new way to study how massive stars are built. One of the researchers said this understanding is essential for explaining which elements a supernova releases into the galaxy and how they enrich future stars and planets. The study also offers a method that other astronomers could use on different supernova remnants. If it works elsewhere, it might help show how common these late-stage mixing events are, though that remains to be seen.",
-    "source": "Phys.org",
-    "date": "2026-11-23T22:20:01.000Z",
-    "link": "https://phys.org/news/2026-11-webb-evidence-star-layers-merged.html",
-    "originalTitle": "Webb finds evidence star's layers may have merged just hours before Cas A supernova"
-   },
-   {
-    "id": "ourworld-1795467001000-38",
-    "headline": "Strong El Niño expected to worsen heat and drought in parts of Africa",
-    "summary": [
-     "A strong El Niño is developing in the Pacific. It is expected to grow stronger toward the end of 2026 and last into early 2027. In parts of Africa, it is expected to make dangerous heat worse and bring severe drought. That could mean more heat-related illness and deaths, tighter water supplies, and more disruption to electricity, food and essential services.",
-     "The article was written by a researcher who studies heat waves and health. She explains that heat danger depends on more than air temperature. Humidity, sunlight and wind also affect how well the body can cool itself. Older people, infants, pregnant women, people with chronic illnesses and outdoor workers are especially vulnerable. Poorly ventilated homes and limited access to electricity or cooling can keep people dangerously hot, even at night. Where health records are weak, some heat-related deaths may go uncounted."
-    ],
-    "bigPicture": "El Niño affects weather around the world, but the risks may be greatest where extreme heat meets limited access to water, electricity and health care. Because El Niño can be tracked months in advance, early warnings could give governments a chance to act sooner. The author says that with the right preparations, many heat-related illnesses and deaths could be prevented. How much harm actually occurs may depend on how quickly warnings are turned into practical steps and funding.",
-    "source": "Phys.org",
-    "date": "2026-11-23T20:50:01.000Z",
-    "link": "https://phys.org/news/2026-11-super-el-nio-africa-crisis.html",
-    "originalTitle": "Super El Niño will add to Africa's heat crisis—how governments can protect people before it peaks"
    }
   ],
   "wellbeing": [
+   {
+    "id": "wellbeing-1796041506000-1",
+    "headline": "Veteran happiness researchers say close relationships may matter most for a good life",
+    "summary": [
+     "Thirteen leading well-being scientists met over Zoom earlier this year. Together they bring about 600 years of experience studying happiness. They talked about what their research and their own lives have taught them, and where the field should head next. Their conclusions appeared in the Journal of Happiness Studies.",
+     "Lara Aknin, a social psychology professor at Simon Fraser University, says that if she had to name one secret, it might be relationships with other people. She says that having even one person you can count on matters a great deal, and that belonging to more communities adds to well-being. The group also described happiness as an ongoing process rather than a permanent state, so even generally satisfied people go through hard times. Some influential models suggest about 10 percent of happiness comes from life circumstances and up to 40 percent from activities people choose, such as meditation or practicing gratitude. These figures are theoretical estimates and do not apply the same way to everyone."
+    ],
+    "bigPicture": "The findings suggest that everyday choices, like making time for loved ones, may help shape how people feel, even when their circumstances are hard to change. Aknin also points out that people who are doing well tend to have more motivation to help others and look after their communities. She describes a possible cycle in which kindness received is passed on and returned, which could strengthen well-being for everyone involved. The researchers say they want future happiness findings to be tested rigorously and turned into practical strategies, though the field is also seen by some pioneers as having become fractured.",
+    "source": "ScienceDaily",
+    "date": "2026-11-30T12:25:06.000Z",
+    "link": "https://www.sciencedaily.com/releases/2026/11/261130004241.htm",
+    "originalTitle": "600 years of collective happiness research points to one surprisingly simple secret"
+   },
+   {
+    "id": "wellbeing-1796007272000-4",
+    "headline": "Finnish study links being a night owl to higher chance of disability retirement",
+    "summary": [
+     "A study published in Occupational & Environmental Medicine followed people in Finland for 12 years and looked at whether their natural sleep-wake preference was linked to later receiving a disability pension. At age 46, participants answered questions about how easily they woke up, how tired they felt soon after waking, when they preferred to work, and whether they saw themselves as morning or evening people. Those who were evening types were 70% more likely to receive a disability pension than morning types, for both men and women.",
+     "The work drew on a long-running population study that began in 1966 and covered 96% of people born that year in two northern Finnish provinces. The starting group had 5679 people, and researchers linked their answers to national employment and pension records. The higher risk held even after the team took education and occupation into account."
+    ],
+    "bigPicture": "In Finland, disability pensions are granted only after a long and serious decline in health, so the researchers suspect that night owls' generally poorer health is the main reason for the difference. They point to unhealthy lifestyle habits and disrupted body clocks that can lead to sleep problems as possible explanations. Because this was an observational study, it cannot show that being a night owl causes poorer health or early retirement, and later changes in people's health and circumstances were not measured. Still, the findings could prompt more discussion about how to support people with evening body clocks in staying healthy and working for longer, which the researchers describe as a challenge for sustainable economies.",
+    "source": "ScienceDaily",
+    "date": "2026-11-30T02:54:32.000Z",
+    "link": "https://www.sciencedaily.com/releases/2026/11/261128014308.htm",
+    "originalTitle": "Night owls face a 70% higher risk of early retirement due to poor health"
+   },
    {
     "id": "wellbeing-1795873452000-5",
     "headline": "Yale study links an immune protein to the anti-aging effects of eating less",
@@ -1311,45 +1324,6 @@
     "date": "2026-11-25T04:11:59.000Z",
     "link": "https://www.sciencedaily.com/releases/2026/11/261124055713.htm",
     "originalTitle": "Stanford scientists discover 3 hidden brain types behind ADHD and anxiety"
-   },
-   {
-    "id": "wellbeing-1795434917000-2",
-    "headline": "Japanese team tests light-activated egg antibodies to target gum disease bacteria",
-    "summary": [
-     "Researchers at Nagoya University in Japan have developed an experimental gum disease treatment that aims at one harmful bacterium, Porphyromonas gingivalis, and leaves helpful mouth microbes alone. The method pairs antibodies from the egg yolks of hens immunized against the bacterium with a light-sensitive dye. When near-infrared light is shone on the area, the dye activates and damages the bacteria it has attached to. The work was published in the Journal of Translational Medicine.",
-     "In lab tests, the treatment attached only to P. gingivalis and did not affect other bacteria or healthy human gum cells. Standard antimicrobial light therapy, by comparison, damaged gum cells and slowed healing. In mice with periodontitis, the new approach significantly reduced loss of the jawbone that supports teeth. It also lowered P. gingivalis while preserving helpful Streptococcus bacteria, whereas antibiotics and standard light therapy removed both good and bad bacteria."
-    ],
-    "bigPicture": "Periodontitis can loosen teeth and eventually cause tooth loss, so gentler, more precise treatments are of real interest. These results come only from human cell cultures and mice, and the researchers note that gum disease involves several bacterial species, so targeting one may not be enough for every case. The team plans to use artificial intelligence to look for other bacteria that could be targeted. Because gum disease has been linked to conditions such as rheumatoid arthritis and diabetes, they suggest this research could eventually help identify which patients might benefit from particular treatments.",
-    "source": "ScienceDaily",
-    "date": "2026-11-23T11:55:17.000Z",
-    "link": "https://www.sciencedaily.com/releases/2026/11/261123005356.htm",
-    "originalTitle": "New gum disease treatment kills bad bacteria while sparing the good"
-   },
-   {
-    "id": "wellbeing-1795399330000-2",
-    "headline": "Researchers find brain cells in mice that build the urge to sleep",
-    "summary": [
-     "Scientists at the University of Basel in Switzerland have found two groups of brain cells in mice that grow more active the longer the animals stay awake. The cells are in the brainstem and are known as GABAergic and serotonergic neurons. Their activity drops once the mice fall asleep. The team, led by Professor Alex Schier, worked with colleagues from Beth Israel Deaconess Medical Center and Auburn University.",
-     "The researchers then tested whether these cells only keep track of time awake or actually help create the need for sleep. When both groups were switched on artificially, the mice slept longer and more deeply, much like recovery sleep after a long stretch awake. When the cells were held back, the mice slept much less and stayed alert. Suppressing both groups for an extended period cut sleep by about 70%. Many of those mice also avoided some of the serious behavioral problems usually linked to long-term sleep loss, which surprised the team."
-    ],
-    "bigPicture": "Scientists have long wondered how the brain turns time spent awake into a growing need for sleep, and this work points to specific brain circuits that help produce it. The researchers hope to learn how these cells communicate with other parts of the brain and what happens at the molecular level. Over time, the findings could improve understanding of sleep disorders and of how the body adapts to long periods without sleep. The authors suggest it may eventually lead to new treatments or ways to build resilience to sleep deprivation, but that is a possibility, and this research was done in mice.",
-    "source": "ScienceDaily",
-    "date": "2026-11-23T02:02:10.000Z",
-    "link": "https://www.sciencedaily.com/releases/2026/11/261122060336.htm",
-    "originalTitle": "Mice slept 70% less after scientists switched off these brain cells"
-   },
-   {
-    "id": "wellbeing-1795394742000-3",
-    "headline": "Lower spinal bone density linked to faster brain aging in Johns Hopkins study",
-    "summary": [
-     "Researchers at Johns Hopkins University found that people with lower bone density in the spine tended to show faster cognitive decline as they aged. They also saw quicker changes in the brain's white matter, the tissue that helps brain regions communicate. The work was published in the journal Radiology.",
-     "The team used an AI tool to measure spinal bone density from chest CT scans that participants in an existing health study, MESA, had already had. After applying the study's requirements, 715 people had the bone, brain MRI and thinking-test data needed. Lower bone density was tied to more white matter changes in the corpus callosum, which supports attention and working memory. It was also tied to a sharper drop in white matter integrity in a region called the anterior limb of the internal capsule."
-    ],
-    "bigPicture": "Chest CT scans are often done for other reasons, such as lung cancer screening. If bone density can be measured from them, doctors might gain extra information about who could be at higher risk of brain decline. That could possibly allow earlier screening and better management of risk factors that affect both bones and the brain. The researchers say more work is needed to understand the biology involved, and the approach may also help scientists study why age-related conditions often appear together.",
-    "source": "ScienceDaily",
-    "date": "2026-11-23T00:45:42.000Z",
-    "link": "https://www.sciencedaily.com/releases/2026/11/261121221132.htm",
-    "originalTitle": "Scientists discover a surprising link between weak bones and faster brain aging"
    }
   ]
  }
