@@ -1,7 +1,33 @@
 {
- "updated": "2026-11-30T23:16:17.554Z",
+ "updated": "2026-12-02T07:48:21.215Z",
  "categories": {
   "science": [
+   {
+    "id": "science-1796128935000-32",
+    "headline": "Plant Crystals and an Engineered Protein Turn Ice Into a Concrete-Strength Material",
+    "summary": [
+     "Researchers at Hebrew University have made a tougher kind of ice called BioPykrete. Ordinary ice is cheap and can bear a lot of pressure, but it is brittle, so a small crack can spread fast and split a big piece apart. The new material withstands about 10 times more compressive stress than pure ice, which puts it close to conventional concrete. It can also absorb about 70 times more energy before breaking, and it tends to deform gradually instead of shattering suddenly.",
+     "The work, led by Professor Ido Braslavsky, revisits Pykrete, a World War II material that mixed ice with wood pulp. The team added cellulose nanocrystals, tiny rigid particles from plant cellulose, which formed a three-dimensional network as the ice froze. They also engineered a protein with two ends, one that grabs ice and one that grabs cellulose, so it works like molecular glue. In lab tests, this protein made the material twice as strong and twice as good at absorbing energy compared with an ice and cellulose mix without it. Cracks meeting the network can be stopped or pushed off course, which keeps damage in smaller areas."
+    ],
+    "bigPicture": "The researchers see possible uses in the Arctic and Antarctic, where shipping steel and concrete is difficult and costly. Because BioPykrete is mostly ice and plant-derived cellulose, it could offer a biodegradable option with a smaller carbon footprint for some structures in extremely cold places. It is still a proof of concept and is not ready for building homes or other structures. More research is needed on its long-term durability, how it handles repeated freezing and thawing, and whether steady pressure slowly changes its shape. The team also plans to study how cracks move through it and to test other proteins and freezing methods in hopes of making stronger versions.",
+    "source": "ScienceDaily",
+    "date": "2026-12-01T12:42:15.000Z",
+    "link": "https://www.sciencedaily.com/releases/2026/11/261129014726.htm",
+    "originalTitle": "A forgotten World War II invention inspires “super ice” that rivals concrete in strength"
+   },
+   {
+    "id": "science-1796088732000-33",
+    "headline": "Ancient Skull Study Questions Old Explanation for Bigger Brains and Smaller Faces",
+    "summary": [
+     "A new study in Nature Communications takes another look at two well-known trends in human evolution: brains getting larger and faces and jaws getting smaller. Researchers from the University of Tennessee-Knoxville and the University of Tübingen's Senckenberg Centre for Human Evolution and Palaeoenvironment examined 3D skull measurements from 87 fossils in the genus Homo. The fossils came from many species, including Homo habilis, Homo erectus, Neanderthals and early and modern Homo sapiens. The team compared the data with six evolutionary models to see which best explained the changes.",
+     "For decades, the common explanation was that natural selection steadily favored these changes. The study confirms the trends themselves, but finds that neutral evolutionary processes and long periods with little change explain the differences better. Natural selection was not ruled out as unimportant. The researchers suggest that big jumps, such as brain expansion in Homo heidelbergensis, may have happened when existing limits temporarily loosened. They see cultural innovation as an especially important factor, since culture can ease pressure on the body to match the environment."
+    ],
+    "bigPicture": "The work suggests that the question scientists ask may need to change, from why humans kept evolving bigger brains and smaller faces to when populations were able to break free from existing constraints. That could lead researchers to look more closely at particular periods when limits eased, and at roles for development, metabolism, energy supply and culture. It may also help explain why modern human faces differ from those of Neanderthals. These are ideas for future study rather than settled conclusions.",
+    "source": "ScienceDaily",
+    "date": "2026-12-01T01:32:12.000Z",
+    "link": "https://www.sciencedaily.com/releases/2026/11/261129014721.htm",
+    "originalTitle": "Ancient skulls challenge decades of thinking about human evolution"
+   },
    {
     "id": "science-1796004181000-32",
     "headline": "Deep-Sea Mollusk Has Newly Found Cell Structure That Houses Its Bacterial Partners",
@@ -144,74 +170,35 @@
     "date": "2026-11-25T10:06:22.000Z",
     "link": "https://www.sciencedaily.com/releases/2026/11/261124055849.htm",
     "originalTitle": "Physicists trap antimatter in a breakthrough that could explain why the universe exists"
-   },
-   {
-    "id": "science-1795570504000-12",
-    "headline": "Physicists find Einstein's Brownian motion model falls short for near-light-speed particles in early-universe plasma",
-    "summary": [
-     "Physicists at MIT and UC Santa Barbara have found that a well-known idea from Einstein misses something when particles move close to the speed of light. In 1905, Einstein explained that a particle in a fluid is slowed by drag while also being jostled by countless random pushes from surrounding atoms and molecules. The new work looked at heavy quarks moving through quark-gluon plasma, the extremely hot mixture of particles that filled the universe just after the Big Bang.",
-     "The researchers calculated the forces on a heavy quark in a simple model: a gas of quarks and gluons that interact only weakly. For small changes in motion, the results matched the familiar bell-shaped pattern. For larger changes, though, the pattern was lopsided. Big jolts happened more often than the traditional model predicts, and large slowdowns were more likely than equally large speed-ups. The study was published in Physical Review Letters."
-    ],
-    "bigPicture": "Scientists can briefly create tiny droplets of quark-gluon plasma in particle accelerators, and heavy quarks moving through them can reveal details about the plasma's inner structure. The new calculations suggest that how often rare, large jolts occur may depend on the plasma's microscopic nature, which could offer a new kind of clue. If the predictions are compared with accelerator results, physicists may learn more about this ancient state of matter and the conditions soon after the Big Bang. That remains a possibility for future work, and the researchers describe it as something their calculations could help with, not something already shown.",
-    "source": "ScienceDaily",
-    "date": "2026-11-25T01:35:04.000Z",
-    "link": "https://www.sciencedaily.com/releases/2026/11/261121221119.htm",
-    "originalTitle": "Einstein’s 120-year-old theory may be missing something big about the Big Bang"
-   },
-   {
-    "id": "science-1795567201000-16",
-    "headline": "Underwater Robots Help Identify First Salp Species Living Only in the Deep Sea",
-    "summary": [
-     "Researchers have formally described a new species called the glass salp, Vitreosalpa gemini. It is the first salp known to live only in the deep sea. Salps are barrel-shaped, jellylike animals that drift through the ocean. Scientists count 50 known species, and most of them live offshore near the surface.",
-     "The first sighting of this unfamiliar salp in Monterey Bay's deep water came more than 20 years ago. Larry Madin then used specimens and data gathered by MBARI's remotely operated vehicles to write the description, which appeared in the journal Marine Biodiversity. The glass salp lives at depths of 280 to 2,200 meters (920 to 7,200 feet). It is a slow swimmer with a delicate, watery body. Its feeding and metabolic rates are much lower than those of its surface-dwelling relatives. Without sunlight, it eats detritus and single-celled protozoans rather than living phytoplankton."
-    ],
-    "bigPicture": "Salps are an important link in the ocean carbon cycle, because they eat phytoplankton and tiny bits of organic material called marine snow. Their blooms can move carbon quickly to the deep seafloor. Finding a salp that lives only in the deep sea shows how much remains unknown in the largest living space on the planet, as Madin put it. Robotic vehicles that can observe fragile animals undisturbed may help scientists learn more about other gelatinous creatures in the deep ocean.",
-    "source": "Phys.org",
-    "date": "2026-11-25T00:40:01.000Z",
-    "link": "https://phys.org/news/2026-11-underwater-robots-reveal-salp-species.html",
-    "originalTitle": "Underwater robots reveal first salp species known to live exclusively in deep sea"
-   },
-   {
-    "id": "science-1795564803000-20",
-    "headline": "Researcher Proposes Calling Mitochondria the 'Lungs of the Cell' to Help Students Learn",
-    "summary": [
-     "Many people learn that mitochondria are the \"powerhouse of the cell,\" a phrase that goes back to a 1957 Scientific American article. Dr. Aaron Morton, a regenerative medicine researcher at Texas A&M University, thinks this description can leave students with a fact they memorize but cannot use. He has met students, even graduate students, who can explain how oxygen gets into the lungs and bloodstream but not what happens once it reaches cells.",
-     "Morton suggests a second description: mitochondria are the \"lungs of the cell.\" He introduced the phrase in a recently published study about a new way to examine mitochondrial structure. His reasoning is that mitochondria use oxygen, much as lungs do, so the comparison ties breathing to what happens inside cells."
-    ],
-    "bigPicture": "Morton does not want teachers to drop the \"powerhouse\" idea. He sees the two phrases working together: \"powerhouse\" says what mitochondria help produce, and \"lungs of the cell\" helps explain how and why oxygen matters. He hopes teachers in high school biology and introductory college courses will try the comparison without waiting for textbooks to change. The summary of the article notes that how well this metaphor works as a teaching tool has not yet been established, so it remains an idea to test in classrooms.",
-    "source": "Phys.org",
-    "date": "2026-11-25T00:00:03.000Z",
-    "link": "https://phys.org/news/2026-11-mitochondria-rebranding-goodbye-powerhouse-cell.html",
-    "originalTitle": "Mitochondria rebranding: Goodbye, powerhouse of the cell. Hello, lungs of the cell?"
-   },
-   {
-    "id": "science-1795519100000-31",
-    "headline": "Ordinary-Looking Metal EuSi Shows Rare, Hidden Form of Magnetism",
-    "summary": [
-     "Researchers have found strong evidence of an unusual magnetic state in europium silicide (EuSi), a fairly simple metallic compound. The material has no overall magnetization, yet its magnetism strongly affects how its electrons behave. The state is called p-wave magnetism, and in it an electron's spin is tied to the direction it travels. The work began about three years ago at the Max Planck Institute for Chemical Physics of Solids in Dresden, Germany, where Dr. Erjian Cheng grew high-quality single crystals of the material.",
-     "Between roughly 33 and 62 kelvin (about minus 400 to minus 348 degrees Fahrenheit), the magnetic moments of the europium atoms arrange themselves in a repeating spiral. Their orientations balance out across the spiral, so the material shows no net magnetization. A team of 38 scientists from 19 institutions confirmed the spiral using neutron diffraction. Photoemission measurements then showed magnetic energy separations above 100 millielectronvolts, and spin-resolved measurements showed the electron spin polarization changing sign across successive magnetic zones. The spiral can also twist in two opposite directions, forming domains of opposite handedness about ten micrometers across, and these domains responded differently to circularly polarized light."
-    ],
-    "bigPicture": "Because EuSi is a relatively simple metal, it may give scientists a practical way to study p-wave magnetism in detail. That could help researchers better understand exotic quantum materials. The researchers say the field could eventually lead to new ways of controlling electronic properties, and possibly to future electronic technologies. Those applications are still possibilities, and this work mainly offers a clearer view of the underlying physics.",
-    "source": "ScienceDaily",
-    "date": "2026-11-24T11:18:20.000Z",
-    "link": "https://www.sciencedaily.com/releases/2026/11/261123005341.htm",
-    "originalTitle": "A simple metal is hiding a strange new form of magnetism"
-   },
-   {
-    "id": "science-1795518546000-32",
-    "headline": "Pollen in a 2,200-year-old Roman ship's coatings reveals its waterproofing recipes and repairs",
-    "summary": [
-     "Researchers studied the protective coatings on Ilovik-Paržine 1, a Roman Republic ship that sank about 2,200 years ago off the coast of what is now Croatia. Of 10 coating samples, most were pitch made from pine. One sample combined pine tar with beeswax, a mixture Greek shipbuilders called zopissa. The beeswax made the coating more flexible and easier to spread while hot, which would have suited timbers that shift with the waves.",
-     "The sticky coatings also trapped tiny pollen grains that survived for thousands of years. The pollen came from a mix of landscapes, including coastal forests of holly oak and pine, shrubland, riverside plants, and mountain trees such as fir and beech. The pattern of coatings suggests the ship got four or five separate batches. The stern and middle shared one, while the bow had three different ones. Earlier work on the ship's ballast pointed to Brundisium, now Brindisi, as its likely birthplace. The pollen suggests some coatings were applied near there and others along the northeastern Adriatic coast, close to where the ship sank."
-    ],
-    "bigPicture": "Archaeologists have mostly studied the wooden parts of ancient ships, and the materials that kept them watertight have received much less attention. This study suggests that pollen and chemical analysis could help trace where a vessel was built, repaired and sailed. Similar methods might one day be applied to other wrecks to compare shipbuilding traditions across the Adriatic and beyond. That could add detail to our picture of ancient sea travel that the wood alone cannot provide.",
-    "source": "ScienceDaily",
-    "date": "2026-11-24T11:09:06.000Z",
-    "link": "https://www.sciencedaily.com/releases/2026/11/261123232342.htm",
-    "originalTitle": "2,200-year-old Roman shipwreck reveals an ingenious waterproofing trick"
    }
   ],
   "medical": [
+   {
+    "id": "medical-1796167801000-17",
+    "headline": "Dengue cases have climbed sharply worldwide, and 2030 targets look out of reach",
+    "summary": [
+     "A large global health study published in The Lancet Infectious Diseases estimates that dengue caused 37.5 million symptomatic infections and 52,700 deaths in 2023. Between 1990 and 2023, symptomatic infections rose by 1,200%, while deaths rose by 260%. Dengue was the only major infectious disease whose age-adjusted health burden grew on average worldwide between 2000 and 2023.",
+     "Since 2015, infections have kept rising by about 8.5% a year on average, but growth in deaths and overall disease burden has slowed to roughly 0.4% a year. Latin America and the Caribbean had more than 70% of infections in 2023, and Brazil alone had an estimated 17 million. Most deaths were in Asia, with South Asia recording about 33,100. Children under 5 had the highest overall rate of health loss from dengue, and adults aged 15 to 69 lost about 1.6 million years of healthy life."
+    ],
+    "bigPicture": "The study suggests that economic development alone may not reduce dengue, so countries could need sustained and targeted action. The authors point to prevention and control measures, including fair access to new vaccines and mosquito-control tools, better disease surveillance and effective clinical care. Focusing on the highest-burden areas and learning from places that have made progress could help lower dengue's toll. Whether that happens will depend on how these measures are put into practice.",
+    "source": "Medical Xpress",
+    "date": "2026-12-01T23:30:01.000Z",
+    "link": "https://medicalxpress.com/news/2026-12-dengue-infections-surge-world-falls.html",
+    "originalTitle": "Dengue infections surge more than 12-fold as world falls behind on 2030 health targets"
+   },
+   {
+    "id": "medical-1796120463000-33",
+    "headline": "Viagra's Active Ingredient May Limit Cancer Spread by Restricting Cholesterol Access",
+    "summary": [
+     "Researchers at the Weizmann Institute of Science have found a previously unknown way that sildenafil, the active ingredient in Viagra, may interfere with cancer metastasis, which is when cancer spreads to other parts of the body. The work, published in Cancer Research, was led by Dr. Yarden Ariav in Prof. Ayelet Erez's lab. The team found that the drug reduces cancer cells' ability to access and use cholesterol, which cells need as a building block of their membranes.",
+     "Cancer cells rely heavily on cholesterol when they leave a tumor, travel, and invade distant organs. Sildenafil blocks an enzyme called PDE5, which raises levels of a molecule called cGMP. The researchers found that cGMP can attach to a protein that moves cholesterol around inside cells, disrupting that transport. Cancer cells seem especially sensitive to this. The team also found that combining drugs in Viagra's family with statins, which lower cholesterol production, may work even better against metastasis."
+    ],
+    "bigPicture": "The findings suggest that medicines people already take for other conditions might one day be studied as part of cancer care. Evidence came from mouse models, human patient cancer cells, and about two decades of medical records from roughly 5 million Clalit Health Services members. In those records, cancer patients who took sildenafil had notably better survival, especially those who also took statins. However, this was observational, so it does not prove the drugs improved survival. It does give researchers a reason to investigate further, and the lead researcher said the work shows the value of considering a patient's overall health, not just the cancer.",
+    "source": "ScienceDaily",
+    "date": "2026-12-01T10:21:03.000Z",
+    "link": "https://www.sciencedaily.com/releases/2026/11/261130004245.htm",
+    "originalTitle": "Scientists discover how Viagra may help stop cancer from spreading"
+   },
    {
     "id": "medical-1796065201000-22",
     "headline": "Breast cancer survivors with obesity on GLP-1 drugs had lower recurrence and death rates",
@@ -354,126 +341,35 @@
     "date": "2026-11-25T11:13:47.000Z",
     "link": "https://www.sciencedaily.com/releases/2026/11/261124055854.htm",
     "originalTitle": "Common sleep and anxiety drugs could be harming aging brains"
-   },
-   {
-    "id": "medical-1795576806000-5",
-    "headline": "FDA approves giredestrant, first new early-stage breast cancer hormone therapy in over 20 years",
-    "summary": [
-     "The FDA has approved giredestrant, a once-daily pill for early-stage breast cancer. It is the first new hormone therapy for this stage of the disease in more than two decades. The approval covers estrogen receptor-positive (ER+) cancer, which accounts for about 70% of all breast cancer diagnoses. The drug targets and breaks down estrogen receptors in breast tissue, cutting off the hormone that remaining cancer cells need to grow.",
-     "After surgery, patients usually take daily hormone-blocking pills for up to 10 years to help keep the cancer from returning. The article notes that the side effects of standard treatments are often harsh, and many women stop taking them early, which raises their risk of relapse. In the lidERA trial, reported in the Journal of Clinical Oncology, giredestrant improved disease-free survival and lowered the risk of cancer spreading to other organs. It was also better tolerated than standard therapy, and the benefits were seen in both premenopausal and postmenopausal women. Two oncologists quoted in the article described the approval as practice-changing."
-    ],
-    "bigPicture": "Hormone therapy only works if people can keep taking it, so a treatment that is easier to tolerate could matter a great deal to patients and their care teams. If giredestrant proves as effective and manageable in everyday use as it did in the trial, more women might stay on treatment for the full course, which could lower the chance of the cancer coming back. The approval may also change what doctors consider standard care for early-stage ER+ breast cancer. Individual patients would still need to talk with their own doctors about which option suits them.",
-    "source": "Medical Xpress",
-    "date": "2026-11-25T03:20:06.000Z",
-    "link": "https://medicalxpress.com/news/2026-11-early-stage-breast-cancer-gains.html",
-    "originalTitle": "Early-stage breast cancer gains first newly approved hormone therapy in more than 20 years"
-   },
-   {
-    "id": "medical-1795568983000-9",
-    "headline": "Gut antibody IgA may help guard against colon cancer in mice, study finds",
-    "summary": [
-     "Researchers at Rockefeller University report that immunoglobulin A (IgA), an antibody found in large amounts in the digestive tract, may help protect against colon cancer. In a study published in Nature, mice that could not make IgA developed more than twice as many colon tumors as mice with normal levels. The pattern held across several different mouse models of colon cancer, which the team described as a convincing effect.",
-     "The scientists also looked at how this protection might work. Cells lining the intestine constantly divide to replace old or damaged ones, and IgA appears to keep that process in check. It binds to a receptor on those cells called DMBT1. When bacteria are present, DMBT1 sends signals that encourage cells to divide, and IgA acts like a brake on that activity. Without IgA, cells divided faster than they should, and changes in gene activity linked to cell growth showed up before any tumors could be seen."
-    ],
-    "bigPicture": "People with IgA deficiency, which affects about 1 in 500 people in the U.S., are known to face a higher risk of colorectal cancer, and this work may help explain why. The findings also add to our understanding of how gut bacteria, immune defenses and intestinal cells interact, possibly even in people whose immune systems are otherwise healthy. The results come from mice, so it is not yet known whether the same approach would work in people. Still, the senior author raises the possibility of stepping in before tumors form, rather than only treating cancers that already exist.",
-    "source": "ScienceDaily",
-    "date": "2026-11-25T01:09:43.000Z",
-    "link": "https://www.sciencedaily.com/releases/2026/11/261123005348.htm",
-    "originalTitle": "Scientists discover a hidden gut defense that could prevent colon cancer"
-   },
-   {
-    "id": "medical-1795566006000-12",
-    "headline": "FDA approves two-drug combination for advanced GIST after imatinib stops working",
-    "summary": [
-     "The U.S. Food and Drug Administration has approved bezuclastinib, taken together with sunitinib, as a second-line treatment for adults with advanced gastrointestinal stromal tumors (GIST). It is meant for people who have already been treated with imatinib. The decision rests on the phase 3 PEAK study, which was led by Dana-Farber Cancer Institute.",
-     "PEAK enrolled 413 patients with advanced GIST who had previously received imatinib. They were randomly assigned to receive either the two-drug combination or sunitinib alone. The combination cut the risk of the cancer progressing or of death by 50%, and the share of patients whose tumors responded rose from 26% to 46%. Patients tolerated the combination well. One of the study's experts said it replaces sunitinib alone, which has been the standard for about 20 years."
-    ],
-    "bigPicture": "GIST is diagnosed in roughly 4,000 to 5,000 people in the U.S. each year, and drugs that block the KIT gene mutation have helped many of them. Tumors often become resistant, usually by picking up additional KIT mutations. Bezuclastinib targets common mutations of this kind, and the PEAK results support the idea that blocking a wider range of KIT mutations can lead to better and longer-lasting results than a single drug. This could mean more options for people whose first treatment stops working, though the material does not say how patients will fare over the long term.",
-    "source": "Medical Xpress",
-    "date": "2026-11-25T00:20:06.000Z",
-    "link": "https://medicalxpress.com/news/2026-11-fda-bezuclastinib-combination-sunitinib-line.html",
-    "originalTitle": "FDA approves bezuclastinib in combination with sunitinib as new second-line therapy for patients with GIST"
-   },
-   {
-    "id": "medical-1795563112000-15",
-    "headline": "Experimental nose drops improve memory in aging and Alzheimer's-model mice, early study finds",
-    "summary": [
-     "Researchers at the University of Sydney have developed experimental nose drops that improved learning and memory in older mice. The treated animals performed about as well as young mice on tests of working memory, spatial memory and object recognition. Untreated older mice showed the usual age-related decline. The study was published in Advanced Science and led by Professor Greg Neely.",
-     "The drops deliver mRNA, a set of genetic instructions, inside tiny fat-based particles. The mRNA tells cells to make brain-derived neurotrophic factor (BDNF), a natural protein that helps neurons survive and form connections. BDNF levels tend to fall with age and are linked to Alzheimer's disease. The approach builds on the same kind of mRNA technology used in COVID-19 vaccines."
-    ],
-    "bigPicture": "Getting medicines into the brain is difficult because the blood-brain barrier blocks many drugs. The nose may offer a non-invasive route around it, though this has so far been shown only in mice. If the results hold up in people, the approach might one day be used alongside treatments that clear amyloid plaques. It could also be explored for other conditions such as stroke or traumatic brain injury. Professor Neely said human clinical trials would be the next step, and the work is described as a proof of concept.",
-    "source": "ScienceDaily",
-    "date": "2026-11-24T23:31:52.000Z",
-    "link": "https://www.sciencedaily.com/releases/2026/11/261123005337.htm",
-    "originalTitle": "New nose drops restore youthful memory and fight Alzheimer’s in aging mice"
-   },
-   {
-    "id": "medical-1795562401000-16",
-    "headline": "FDA Grants Accelerated Approval to Nelkarmi for Previously Treated ALK-Positive Lung Cancer",
-    "summary": [
-     "The U.S. Food and Drug Administration has given accelerated approval to Nelkarmi (neladalkib), a kinase inhibitor, for adults with a specific kind of lung cancer. It is meant for people whose non-small cell lung cancer is ALK-positive and either locally advanced or metastatic, and who have already received treatment. The approval went to the companies Nuvalent and GSK. It covers patients who have previously taken alectinib as their only ALK inhibitor, or who have taken two or more ALK inhibitors along with platinum-based chemotherapy.",
-     "The decision rests on the Phase I/II ALKOVE-1 trial, which had 700 participants, with 222 patients in the main efficacy analysis. Among those treated only with alectinib before, 49% (33 of 67) had a confirmed response, and 52% of responders kept that response for at least 12 months. Among those who had two or more ALK inhibitors plus chemotherapy, 32% (50 of 155) responded, and 51% of responders held their response for at least 12 months. Common side effects, each affecting at least 20% of patients, included liver toxicity, musculoskeletal pain, constipation, altered taste, nerve problems in the hands and feet, swelling and fatigue. Five percent of patients stopped treatment permanently because of side effects, most often liver problems."
-    ],
-    "bigPicture": "People with ALK-positive lung cancer often move through several treatments over time, so having another option after earlier therapies matters. A representative of the patient group ALK Positive described the approval as important progress, noting that patients need treatments that control disease for a long time while still being tolerable. Because this is an accelerated approval, more evidence may be needed to learn how well the drug works over the long run. Families facing this diagnosis may want to talk with their care team about whether this therapy could suit their situation.",
-    "source": "Medical Xpress",
-    "date": "2026-11-24T23:20:01.000Z",
-    "link": "https://medicalxpress.com/news/2026-11-fda-nelkarmi-alk-positive-small.html",
-    "originalTitle": "FDA approves Nelkarmi for ALK-positive non-small cell lung cancer"
-   },
-   {
-    "id": "medical-1795556404000-17",
-    "headline": "Study in mice explains how an experimental antibody reversed type 1 diabetes",
-    "summary": [
-     "Researchers at UC Davis Health have worked out how an experimental antibody reverses type 1 diabetes in mice. In this condition, the immune system mistakenly attacks the insulin-producing beta cells in the pancreas, and people end up needing lifelong insulin. Most experimental treatments target T cells, but this team looked instead at the innate immune system, a less-studied part of the picture. Their results appear in the journal Diabetes.",
-     "Using a mouse model and single-cell sequencing, the team found that the antibody led to the creation of myeloid-derived suppressor cells, which help control inflammation. These cells moved to the pancreatic islet and dampened the immune activity that harms beta cells. The treatment relied on an anti-inflammatory molecule called interleukin-10; without it, these cells did not develop and the therapy stopped working. Soon after treatment, signs of stress inside beta cells also dropped sharply, which the researchers think may help restore normal blood sugar and protect beta-cell function."
-    ],
-    "bigPicture": "Most people are diagnosed with type 1 diabetes after damage to their beta cells has already happened, so treatments that can reverse the disease process are of real interest. Current treatments manage the condition but do not reverse the underlying autoimmune process. These findings point to immune pathways that might one day be targeted in people, though so far the work has only been done in mice and more research is needed before human studies can begin. The researchers also suggest that understanding these immune cells could possibly help with other autoimmune diseases, and future work will look at adapting the approach for people and whether similar mechanisms can be safely activated.",
-    "source": "Medical Xpress",
-    "date": "2026-11-24T21:40:04.000Z",
-    "link": "https://medicalxpress.com/news/2026-11-antibody-therapy-reverses-diabetes-mice.html",
-    "originalTitle": "How antibody therapy reverses type 1 diabetes in mice"
-   },
-   {
-    "id": "medical-1795517864000-35",
-    "headline": "Cannabis users tend to develop psychosis earlier, and the gap widens with age",
-    "summary": [
-     "A large analysis from UNSW Sydney, published in Biological Psychiatry, found that people who use cannabis have their first episode of psychosis about two and a half years earlier, on average, than people who do not. The researchers pooled 149 studies with more than 71,000 participants. Most of the studies were done since 2011 in Europe, North America and Australia, and most focused on people diagnosed with schizophrenia.",
-     "The gap grew with age. In studies where psychosis began at an average age of 20 to 24, users were affected about 1.6 years sooner. For ages 25 to 29 the gap was 4.43 years, and for onset at 30 or later it was 6.3 years. The analysis did not find a statistically significant difference among teenagers, but the researchers said this does not mean teens are safe. Psychosis rarely starts before the mid-teens, so there is little room for onset to move earlier, and other risk factors may hide any cannabis effect."
-    ],
-    "bigPicture": "The study relied on existing observational research, so it cannot prove that cannabis causes psychosis or brings it on sooner. Even so, the authors say the consistent pattern, especially the large gap in older adults who may have used cannabis for longer, supports a possible causal role. They suggest it may be worth widening health warnings beyond adolescents, since the idea that waiting until the mid-20s is enough may not hold up. Because psychosis can disrupt study, work and relationships, the researchers say delaying it even by a few years could possibly help people reach those milestones and might also ease pressure on healthcare systems.",
-    "source": "ScienceDaily",
-    "date": "2026-11-24T10:57:44.000Z",
-    "link": "https://www.sciencedaily.com/releases/2026/11/261123005346.htm",
-    "originalTitle": "Cannabis users develop psychosis years earlier, and the gap grows with age"
-   },
-   {
-    "id": "medical-1795517271000-36",
-    "headline": "Researchers identify 'circadian depression,' a subtype tied to the body clock that SSRIs may not help",
-    "summary": [
-     "Researchers at the University of Sydney have described what they believe is a new subtype of depression, which they call circadian depression. It appears to be closely linked to the body's 24-hour internal clock, which helps control when we feel awake and when we feel sleepy. The team looked at clinical and genetic information from more than 10,000 Australians with depression. They found that nearly one in four of them, 2,604 people, showed signs of this subtype. The study focused on people with severe, recurrent or persistent depression, and the results were published in the British Journal of Psychiatry.",
-     "People with this subtype were more likely to be night owls, to sleep longer when depressed, and to wake up exhausted even after more time in bed. Their depression often began earlier in life, their symptoms tended to be more severe, and their genetic data showed a higher predisposition to inflammatory and cardiovascular problems and to neurodevelopmental conditions such as ADHD. The researchers also found that common antidepressants such as SSRIs and SNRIs tended to work less well for them and caused more side effects. Treatments aimed at the body clock, including light therapy, melatonin and antidepressants that target melatonin pathways, may be more suitable. The researchers advise anyone whose antidepressants are not working to talk with their clinician about their own situation."
-    ],
-    "bigPicture": "Depression is not one uniform illness, and this work adds to the evidence that different biological mechanisms can lie behind similar symptoms. If the findings hold up, doctors may be able to recognize this subtype sooner and offer treatments better matched to it, rather than starting everyone on the same medication. The researchers say this could be especially helpful for young people, who might otherwise spend valuable time on treatments that suit them less well. The study describes a pattern in a group of people, so it does not mean anyone should change their treatment without medical advice.",
-    "source": "ScienceDaily",
-    "date": "2026-11-24T10:47:51.000Z",
-    "link": "https://www.sciencedaily.com/releases/2026/11/261123005352.htm",
-    "originalTitle": "Scientists discover a new type of depression that common antidepressants struggle to treat"
-   },
-   {
-    "id": "medical-1795480263000-37",
-    "headline": "Rising Tau Protein Linked to Worsening Depression in Older Adults With Normal Memory",
-    "summary": [
-     "Scientists have found a link between a protein tied to Alzheimer's disease and growing depressive symptoms in older adults. The protein, called tau, builds up in the brain, and researchers tracked it using several brain scans. Participants also filled out questionnaires about their mood at different points during the study. The data came from the Alzheimer's Disease Neuroimaging Initiative, which follows brain health over time.",
-     "Among people whose memory and thinking were still normal, faster tau buildup went along with a faster rise in depressive symptoms. Higher tau levels also helped predict more severe symptoms. The same pattern did not appear in people who already had mild cognitive impairment or Alzheimer's disease. The study, led by Teodora Markova of Brandeis University, was published in JNeurosci."
-    ],
-    "bigPicture": "Mood changes in later life may reflect what is happening in the brain before memory problems show up. In the future, tracking depressive symptoms over time, along with other assessments, could possibly help identify older adults at higher risk of neurodegenerative disease. The researchers stress that more work is needed to know whether early mood changes can reliably predict later cognitive decline. They plan to follow people over longer periods to see how tau, mood, and later outcomes fit together.",
-    "source": "ScienceDaily",
-    "date": "2026-11-24T00:31:03.000Z",
-    "link": "https://www.sciencedaily.com/releases/2026/11/261121221134.htm",
-    "originalTitle": "Depression may be an early warning sign of Alzheimer's disease"
    }
   ],
   "technology": [
+   {
+    "id": "technology-1796146806000-10",
+    "headline": "New flexible sensor separates stretch, bend and temperature, moving machines toward humanlike touch",
+    "summary": [
+     "Researchers at Rice University and Sungkyunkwan University in South Korea have built a flexible electronic sensor that can tell apart stretching, bending and temperature changes. In ordinary flexible sensors these sensations often get mixed into one electrical signal, which makes it hard to know what caused it. The team took a cue from human skin, which uses specialized receptors for different stimuli, and built the separation into the hardware itself. The work was published in Science Advances.",
+     "The sensor uses very thin silicon layers set in a soft, stretchable material. Silicon reacts to strain differently depending on its orientation, so the team angled the tiny sensing elements to favor either deformation or temperature, and used two layers to separate stretching from bending. The device stayed functional after 50,000 cycles of mechanical loading. Paired with a wireless link and a deep learning model, it identified eight objects and stimuli, such as a sponge, pen, eraser and heated or unheated metal plates, with over 95% accuracy. A model using a single mixed signal reached about 72%, and the system told heated from unheated plates in 98 of 100 measurements."
+    ],
+    "bigPicture": "Machines that can sense touch more like skin do could be useful wherever physical contact needs to be understood accurately. The researchers point to electronic skin, soft robotics, wearable health monitors and rehabilitation tools as possible areas. The results suggest that giving software cleaner information may help as much as building a more powerful algorithm. The team notes that more work is still needed to expand what the sensor can do.",
+    "source": "Tech Xplore",
+    "date": "2026-12-01T17:40:06.000Z",
+    "link": "https://techxplore.com/news/2026-12-flexible-sensor-machines-closer-humanlike.html",
+    "originalTitle": "Flexible sensor brings machines a step closer to humanlike touch"
+   },
+   {
+    "id": "technology-1796140812000-19",
+    "headline": "Printed Solar Film Sets Efficiency Record for Roll-to-Roll Manufacturing Method",
+    "summary": [
+     "British researchers have reported progress in making thin, flexible solar film that can go on surfaces too weak to hold ordinary glass-framed panels, such as building walls and lightweight industrial roofs. The film comes from a company called Power Roll. It is made in a process similar to newspaper printing, where the material is coated onto a moving roll. The work was done with the National Physical Laboratory, the University of Sheffield, Diamond Light Source and Durham University.",
+     "The film turned 12.5% of the sunlight reaching it into electricity. The research group says this is the highest efficiency reported for fully roll-to-roll perovskite solar film at this scale. In outdoor tests, the modules kept more than 80% of their starting performance for up to five months. The film also collects light from both sides and handles light arriving at wide angles better than silicon panels. It uses no indium or precious metals. The study appeared in Advanced Energy Materials."
+    ],
+    "bigPicture": "Many buildings and roofs cannot carry heavy solar panels, so a light, flexible film could open up surfaces that have been hard to use for solar power. The researchers and the company suggest that printing-style manufacturing could lower the cost and energy needed to make panels, though that is described as a possibility. The scientists also noted that the film's materials break down over time, and understanding how this happens could help guide future improvements. Longer outdoor testing would show whether the film can last long enough for wider use.",
+    "source": "Tech Xplore",
+    "date": "2026-12-01T16:00:12.000Z",
+    "link": "https://techxplore.com/news/2026-12-printable-solar-technology-deployment-walls.html",
+    "originalTitle": "Printable solar film technology allows deployment on walls and lightweight roofs"
+   },
    {
     "id": "technology-1796072412000-4",
     "headline": "Antioxidant taurine helps experimental solar cells last over five times longer in tests",
@@ -616,100 +512,35 @@
     "date": "2026-11-25T11:40:01.000Z",
     "link": "https://techxplore.com/news/2026-11-ai-eu-quantum-big.html",
     "originalTitle": "After AI, EU bets on quantum as next big thing"
-   },
-   {
-    "id": "technology-1795573778000-2",
-    "headline": "Researchers Send a One-Word Message Through a Wall Using Changes in Gravity",
-    "summary": [
-     "Researchers at the University of Queensland have shown that information can be sent through a solid wall using gravity instead of radio waves. In the university's Parnell Building, they repeatedly moved an old elevator between two floors. This shifted its 1.8-metric-ton counterweight between two positions, and each position stood for a 0 or a 1.",
-     "On the other side of a brick wall, a very sensitive instrument called a gravimeter sat in a bathroom. It picked up the tiny changes in gravitational pull caused by the moving counterweight. By decoding those readings, the team recovered the word \"Gravity.\" The idea grew out of earlier work on a contactless weighbridge, which aims to find the weight of trucks by measuring their tiny gravitational pull."
-    ],
-    "bigPicture": "Ordinary materials can weaken or block radio and Wi-Fi signals, but they do not screen out gravitational fields. That is why this approach is of interest, even though the researchers describe the current system as far from practical. Speed would depend on the size of the mass, how fast it can be moved, and how sensitive the detector is. If better sensors were developed, gravity-based messaging might one day be useful where conventional signals cannot get through, but that remains a possibility rather than a certainty.",
-    "source": "ScienceDaily",
-    "date": "2026-11-25T02:29:38.000Z",
-    "link": "https://www.sciencedaily.com/releases/2026/11/261123005343.htm",
-    "originalTitle": "Physicists just sent an unblockable message through a brick wall using gravity"
-   },
-   {
-    "id": "technology-1795555216000-3",
-    "headline": "Salt-Based Air Conditioner Cuts Energy Use 40% in Georgia Waffle House Test",
-    "summary": [
-     "In July 2025, technicians installed a new kind of air conditioner at a Waffle House in Macon, Georgia, where outdoor temperatures were around 92 degrees Fahrenheit (33 degrees Celsius). The system was co-invented by researchers at the National Laboratory of the Rockies and a startup called Blue Frontier. It was the first real-world pilot of the design. According to the article, the kitchen cooks noticed the difference within minutes and said it was the first time they weren't sweating in the middle of summer.",
-     "The pilot used 40% less energy than the building's earlier air conditioner and cut operating costs by 65%. Power use during peak grid hours, when electricity costs the most, dropped by 89%. The system uses a salt-based liquid to pull moisture from the air, then cools the dried air through evaporative cooling. Because dehumidifying takes up more than half of an air conditioner's energy, handling it separately is a big part of the savings. The system can also be recharged, like a battery, by restoring its salt solution at times when electricity is cheap."
-    ],
-    "bigPicture": "Air conditioning often creates the highest peaks of electricity demand, which can strain power grids. A system that uses less power overall and shifts when it draws electricity could, in theory, help ease that strain and lower costs for the businesses that run it. This was a single pilot at one restaurant, so it is not yet clear how the results would hold up in other buildings or climates. If the approach does scale, it could become one way to keep spaces comfortable during hot weather while reducing pressure on the grid.",
-    "source": "Tech Xplore",
-    "date": "2026-11-24T21:20:16.000Z",
-    "link": "https://techxplore.com/news/2026-11-georgia-waffle-house-cooling-energy.html",
-    "originalTitle": "Georgia Waffle House cuts cooling energy use by 40% with new salt-based AC system"
-   },
-   {
-    "id": "technology-1795543207000-6",
-    "headline": "Space lasers send data fast, but clouds make them less reliable than radio",
-    "summary": [
-     "Spacecraft have talked to Earth by radio since Sputnik, but crowded and tightly regulated radio frequencies make it hard to expand capacity. Infrared lasers can carry far more data. A NASA demonstration called TBIRD sent 200 gigabits per second from orbit and moved five terabytes in one five-minute pass, though it had near-perfect conditions.",
-     "A paper by Dr. Slava Turyshev argues that reliability, not speed, is the main problem. A laser beam from low Earth orbit may cover a patch under 20 meters across, so keeping it aimed at a telescope is hard. Ground stations must also switch off uplink lasers when planes pass overhead. Turbulent air distorts the light, and thick clouds block it completely."
-    ],
-    "bigPicture": "The paper suggests that sharing ground stations among several satellite companies could make the costs more reasonable, especially if the stations stay busy at least half the time. Common standards from CCSDS and the U.S. Space Development Agency aim to let equipment from different suppliers work together. Turyshev sees little chance that lasers will replace radio soon. A hybrid setup could use lasers for large video and imagery downloads and radio for steering and emergencies, which might help keep astronauts and space systems connected in any weather.",
-    "source": "Tech Xplore",
-    "date": "2026-11-24T18:00:07.000Z",
-    "link": "https://techxplore.com/news/2026-11-space-lasers-fast-clouds.html",
-    "originalTitle": "Space lasers are fast, but clouds still rule the forecast"
-   },
-   {
-    "id": "technology-1795534813000-11",
-    "headline": "Korean Team's Thin Lens Brings Clearer Daytime Images to AR Glasses",
-    "summary": [
-     "Augmented reality (AR) glasses place information such as directions or text over the scene in front of the wearer. A research team led by Professor Junsuk Rho of POSTECH, working with Samsung Research, has developed a way to cut down on wasted light inside the thin lens of such glasses. Much of the dimming in current designs comes from light escaping in unintended directions. Because the wasted light is reduced, the images stay brighter, even when the wearer's eye moves.",
-     "The team studied the whole path that light takes through the lens and designed it with great precision at a tiny scale. To handle color, they stacked one layer that mainly passes blue and green light on top of another that mainly passes red and green. This helped even out how efficiently each color reaches the eye. The finished waveguide is 1.5 mm thick. In prototype glasses, it showed white text over real outdoor scenery in bright conditions and color images indoors. The images stayed visible when the eye shifted within a certain range."
-    ],
-    "bigPicture": "For AR glasses to work in daily life, they need to be thin and light like ordinary eyeglasses and still show clear images in bright places. This research suggests that using light more efficiently could help with both goals. The researchers expect the approach could lead to everyday glasses that show directions or work information, and it might also lower power use while keeping the screen bright. Several technical problems remain, so how soon such glasses could appear is still unknown.",
-    "source": "Tech Xplore",
-    "date": "2026-11-24T15:40:13.000Z",
-    "link": "https://techxplore.com/news/2026-11-thin-lenses-images-bright-daylight.html",
-    "originalTitle": "Thin lenses, clear images in bright daylight: A step toward everyday AR glasses"
-   },
-   {
-    "id": "technology-1795533606000-12",
-    "headline": "Rewritable display built on antimony selenide can hold an image for months without power",
-    "summary": [
-     "Researchers at the ARC Centre of Excellence for Transformative Meta-Optical Systems (TMOS) report a reflective display, made with a material called antimony selenide, that can keep an image on screen for months without being powered. Phones, laptops and televisions need a constant supply of power to keep showing a picture. The team, from RMIT and the Australian National University, says its approach could lead to much lower energy use. In one test, an image of a koala was left for three months in ordinary conditions with no noticeable change.",
-     "The material is a phase-change material, meaning its atoms can be rearranged again and again between an irregular (amorphous) state and an orderly (crystalline) one. To erase the screen, the researchers heated it evenly to about 200°C, which resets it to a blank image. To draw, they used short laser pulses that cool quickly and lock the atoms into the irregular state, creating different colored regions. A map of Australia, the TMOS logo and a koala were drawn and erased, and no leftover image was visible even under a 5× microscope. So far the colors range from deep blues through grays to oranges, which lead researcher Dr. Phuong Yen Le describes as a limited range."
-    ],
-    "bigPicture": "If this approach can be developed further, it might lead to displays that use very little energy because they only need power when the image changes. Two big steps remain, according to Le: the current version relies on a laser, and it would need to become a fully electronic device. The color range would also need to widen, which may require changing the device's structure. Whether it can become a commercial product is still an open question.",
-    "source": "Tech Xplore",
-    "date": "2026-11-24T15:20:06.000Z",
-    "link": "https://techxplore.com/news/2026-11-rewritable-displays-image-months-power.html",
-    "originalTitle": "New rewritable displays can show an image for months without power"
-   },
-   {
-    "id": "technology-1795495572000-21",
-    "headline": "IBM and University of Chicago Quantum Computer Completes Hard Task With Verified Results",
-    "summary": [
-     "Researchers at IBM and the University of Chicago report that an IBM quantum computer finished an extremely complex calculation in about 15 minutes. They say the leading ways of simulating that calculation on conventional computers would take impractically long. The team also found a way to build statistical confidence that the quantum computer's answers were accurate, which has been one of the field's biggest obstacles.",
-     "The team describes the result as meeting the basic criteria for quantum advantage: doing a task beyond the practical reach of classical methods while producing results that can be trusted. To get there, they designed a more structured version of a common benchmark called random circuit sampling. This structure lets errors be detected during the computation. The experiment used 70 protected logical qubits, 2,415 logical two-qubit operations and 468 logical T gates. Encoding the circuits gave logical error rates 10 times lower than the underlying physical error rates. The researchers have made their circuits and results publicly available through the Quantum Advantage Tracker."
-    ],
-    "bigPicture": "The experiment was meant to demonstrate quantum advantage, not to solve an everyday real-world problem. Even so, it tackles two things needed for large-scale quantum computing: keeping errors under control and knowing whether the answers can be trusted. If these methods continue to work as machines grow, quantum computers could one day help with scientific and industrial problems that are currently out of reach. That remains a possibility, and the researchers describe this result as a step in that direction.",
-    "source": "ScienceDaily",
-    "date": "2026-11-24T04:46:12.000Z",
-    "link": "https://www.sciencedaily.com/releases/2026/11/261123231244.htm",
-    "originalTitle": "IBM quantum computer solves problem classical computers can’t in just 15 minutes"
-   },
-   {
-    "id": "technology-1795478729000-22",
-    "headline": "Lab-built 'active' materials can crawl, walk and dig using their own internal energy",
-    "summary": [
-     "Most everyday materials, like metal, glass, concrete and rubber, only change shape when something outside pushes or pulls on them. Researchers from the universities of Amsterdam, New South Wales and Cambridge have been building a different kind of material, called active matter, which carries its own source of energy. They made it from simple parts such as small motors, rods and rubber bands, and their work has led to two recently accepted scientific papers.",
-     "In the first study, the team linked rods into a flexible chain and placed small motors at the joints. The motors made the links uneven, so moving one rod affected its neighbor differently than the reverse. Where an ordinary material would bend and snap just once, these chains could buckle and snap again and again. That repeated motion can look like crawling, walking or even digging. The work appeared in the Proceedings of the National Academy of Sciences."
-    ],
-    "bigPicture": "These findings suggest that how parts are connected can matter as much as how strong or active each part is. The researchers say the chain results point toward materials that could do several jobs on their own, and that could be useful in soft robots whose bodies produce complex movements without a central control system. They also believe the second finding could help in understanding and designing systems made of tiny active structures, such as biological gels, sheets of closely connected cells and networks that mimic aspects of biological information processing. These are possibilities, and the work so far is based on laboratory structures built from simple parts.",
-    "source": "ScienceDaily",
-    "date": "2026-11-24T00:05:29.000Z",
-    "link": "https://www.sciencedaily.com/releases/2026/11/261121221137.htm",
-    "originalTitle": "Strange new materials can crawl, walk, and dig like living creatures"
    }
   ],
   "ai": [
+   {
+    "id": "ai-1796140104000-8",
+    "headline": "Anthropic Pushes Back Training of Its Newest AI Model by Six Weeks",
+    "summary": [
+     "Anthropic is postponing the training of its latest AI model by at least six weeks so it can check that the model meets safety standards. CEO Dario Amodei announced the change on Monday. He said the extra time will go toward strengthening security and improving alignment, which means making AI systems act in line with human values and intent.",
+     "Amodei said no specific security incident prompted the delay. He described it as a way to hold the company to a higher standard. The first stage of training, called pretraining, moves from November to January. He added that the delay will be extended if the company is not satisfied with its safety progress by January."
+    ],
+    "bigPicture": "Amodei called a six-week pause substantial in an industry where U.S. companies are rarely more than a few months apart. His essay also suggests what AI rules might look like, including mandatory testing by government agencies or licensed outside groups, and limits on training or deploying models that reach certain capability thresholds without matching safety gains. If ideas like these gain support, they could shape how AI companies and lawmakers approach safety checks in the future. For now, they are proposals from one company's CEO, and it remains to be seen how others in the industry will respond.",
+    "source": "Tech Xplore",
+    "date": "2026-12-01T15:48:24.000Z",
+    "link": "https://techxplore.com/news/2026-12-anthropic-delays-latest-ai-safety.html",
+    "originalTitle": "Anthropic delays the training of its latest AI model over safety concerns"
+   },
+   {
+    "id": "ai-1796116801000-15",
+    "headline": "UK Prime Minister Burnham Urges Global Guardrails as AI Nears a 'Tipping Point'",
+    "summary": [
+     "UK Prime Minister Andy Burnham said on Monday that AI development risks moving faster than humans can control it, and that the world urgently needs guardrails. He told Parliament's Liaison Committee that the UK's AI Security Institute believes, though it is not certain, that AI abilities could advance faster than our capacity to oversee them. Burnham added that the idea of AI building better models without human involvement has \"come a lot closer in recent months.\" He said controlling AI will be the main goal of Britain's year leading the G20 next year, with the aim of getting members to sign a \"Manchester compact\" at a November 2027 summit.",
+     "Burnham proposed four guardrails: humans must stay in control and be able to step in, developers must be open with governments and the public, independent experts must provide oversight, and the technology must be kept from \"bad actors.\" He also said a cyberattack that forced some Department for Work and Pensions services offline last week was enabled using AI tools, and that no one has yet been identified as responsible. His office said he spoke Saturday with Anthropic's Dario Amodei and Google DeepMind's Demis Hassabis, and plans to speak with OpenAI's Sam Altman. Amodei said Anthropic is delaying the next stage of its latest model by six weeks to strengthen safety."
+    ],
+    "bigPicture": "Burnham's remarks put AI oversight on the agenda of one of the world's major international forums, and the 2027 G20 summit could become a test of whether large economies can agree on shared rules. His stance contrasts with U.S. President Donald Trump, who has prioritized winning the AI race against China, so reaching agreement might prove difficult. Anthropic's delay hints that some developers may be willing to slow down for safety, though it is only one example. Whether any of this leads to firm international safeguards remains uncertain.",
+    "source": "Tech Xplore",
+    "date": "2026-12-01T09:20:01.000Z",
+    "link": "https://techxplore.com/news/2026-12-uk-burnham-world-ai-technology.html",
+    "originalTitle": "UK's Burnham warns the world is at an AI tipping point and the technology needs guardrails"
+   },
    {
     "id": "ai-1796062804000-4",
     "headline": "AI System Finds Ways Around Government Internet Censorship Faster and More Cheaply",
@@ -852,48 +683,35 @@
     "date": "2026-11-25T11:26:46.000Z",
     "link": "https://techxplore.com/news/2026-11-fake-gifts-real-losses-ai.html",
     "originalTitle": "Fake gifts, real losses as AI ads proliferate"
-   },
-   {
-    "id": "ai-1795551613000-1",
-    "headline": "Study finds AI can often identify 'anonymous' speakers from small personal details",
-    "summary": [
-     "Researchers at Northeastern University, Tianshi Li and Jianing Wen, tested how well AI can work out who someone is from an interview with the obvious clues removed. They picked 822 people with known identities from Reddit's \"Ask Me Anything\" community and turned their backgrounds into fictional interviews about work and technology. Names and other clear giveaways were taken out. The strongest AI systems still identified the speaker in roughly 400 of the interviews, often by combining details that seem harmless alone, such as a job description, a project and the years spent on it.",
-     "Web access helped the AI, but it was not essential: three models still named 15% to 28% of speakers using only what they learned in training. When the bots reported high or very high confidence, about nine in ten answers were right. In a second test on 143 interviews with even more clues removed, the AI still identified 85.3% of speakers. Telling the AI to protect identities did not fix the problem, because its web searches surfaced pages that named the speaker, and those links could be seen in the results. The researchers then trained another AI model to flag revealing passages, and removing them cut the average success rate from 75.1% to 35.1% on the smaller test set."
-    ],
-    "bigPicture": "Experts quoted in the article say anonymous data has never been as simple as removing a few identifiers, but AI makes re-identification cheaper and easier for people without special skills. That could mean people who once spoke freely on message boards face a higher risk of being exposed. The same methods might also help people decide what to share or keep separate across accounts, help developers build tools that warn about risky details before something is posted, and help police trace anonymous threats or protect victims and witnesses. Research like this could also give the public stronger grounds to ask lawmakers for privacy protections.",
-    "source": "Tech Xplore",
-    "date": "2026-11-24T20:20:13.000Z",
-    "link": "https://techxplore.com/news/2026-11-youre-anonymous-online-ai.html",
-    "originalTitle": "Think you're anonymous online? AI can blow your cover"
-   },
-   {
-    "id": "ai-1795536015000-2",
-    "headline": "Study Says Common AI Buzzwords May Mislead the Public About What the Technology Does",
-    "summary": [
-     "Researchers at Simon Fraser University say the words the AI industry uses may be confusing people about how the technology works and what harm it can cause. In a study published in the journal AI and Ethics, they call this practice \"glosslighting.\" The term combines a glossary of words with gaslighting, meaning manipulating how people understand something. The authors argue that vague, abstract language helps shape public opinion, hide harms and avoid scrutiny.",
-     "The team gives a couple of examples. Saying data lives in \"the cloud\" skips over the large, energy-intensive data centers and server farms that store and process it. Calling a chatbot's false output a \"hallucination\" makes it sound humanlike and suggests a simple slip, rather than a systemic error a company should answer for. The study was led by assistant professor Nicholas Vincent, with computing science student Ayana Hussain and Ph.D. candidate Weina Jin. Vincent says most of their suggested alternative terms would make communication easier, though some may need extra explanation."
-    ],
-    "bigPicture": "The researchers say more precise wording could make AI companies more transparent and accountable. It could also challenge the idea that ever more powerful AI is inevitable. Vincent suggests that as shoppers become pickier, they may ask for clearer descriptions of what an AI product actually is. If that happens, it could encourage plainer language, but the study does not say whether the industry will change how it talks.",
-    "source": "Tech Xplore",
-    "date": "2026-11-24T16:00:15.000Z",
-    "link": "https://techxplore.com/news/2026-11-glosslighting-overhaul-industry-ai-buzzwords.html",
-    "originalTitle": "'Glosslighting' the public: Study calls for overhaul of industry-led AI buzzwords"
-   },
-   {
-    "id": "ai-1795527601000-4",
-    "headline": "Study of Sierra Leone teachers suggests chatbots could be a cheaper route to information than web search",
-    "summary": [
-     "Researchers studied how teachers in Sierra Leone used an AI chatbot called theTeacher.AI, which works inside WhatsApp like any other contact. More than 500 teachers were trained to use it, and over 100 of them answered a survey. The idea behind the study is that although mobile phones are common in Africa, only 37% of people there use the internet. Many of those who do go online prefer social networking apps to search engines, partly because search results lead to large foreign websites that use up costly data.",
-     "Among the teachers surveyed, 77% said they used the chatbot for information about teaching, 69% used books and 37% used the internet. Almost 70% of the questions they asked were for facts or concepts, a common use of search engines elsewhere. The authors calculated that an average web page needs 718 times more data to load than an AI response, which makes the chatbot 98% cheaper, even when computing costs are included. Use of the tool did fall over time, though. Across all trained teachers, the share using it dropped from 62% in the first month to 19% in the 17th month, which suggests the first version may not have been useful over the long term for most of them."
-    ],
-    "bigPicture": "Where data is scarce and expensive, a chatbot that needs far less bandwidth than a web page could be a practical way to get information. The findings hint that some regions might rely on AI tools instead of traditional web search, as some places skipped older technologies before. The steep drop in use over 17 months shows that low cost alone may not keep people engaged. Whether tools like this become lasting resources could depend on how well they meet users' needs over time.",
-    "source": "Tech Xplore",
-    "date": "2026-11-24T13:40:01.000Z",
-    "link": "https://techxplore.com/news/2026-11-chatbots-leapfrog-web-saharan-africa.html",
-    "originalTitle": "Chatbots may leapfrog web search in sub-Saharan Africa"
    }
   ],
   "ourworld": [
+   {
+    "id": "ourworld-1796161801000-13",
+    "headline": "Study links human-caused warming to a much likelier, stronger 2026 El Niño",
+    "summary": [
+     "A new study in Environmental Research Letters finds that human-caused climate change made an El Niño as strong as the one forecast for 2026–27 about six times more likely. The researchers' estimate ranges from three to 18 times. The authors describe it as the first study to confidently attribute the strength of a single El Niño event to warming from human greenhouse gas emissions.",
+     "The team, led by the University of Melbourne and the ARC Center of Excellence for 21st Century Weather, compared climate model simulations of today's climate with simulations of a preindustrial world. They used a new measure, the Relative Oceanic Niño Index, which compares warmth in the central-eastern Pacific with the rest of the tropics so that general ocean warming is filtered out. The current event is forecast to reach 3.23°C on this index. If it does, it would pass the strong 1982–83 El Niño, which brought drought, flooding and severe tropical cyclones in many places."
+    ],
+    "bigPicture": "El Niño is part of a natural climate cycle that influences rainfall, temperature extremes and severe weather in Australia and many other regions, so changes in how strong it gets can matter widely. The researchers say planning for climate risks may need to be based on a shifting baseline of El Niño risk rather than on the historical record. Co-author Mandy Freund said that if greenhouse gas emissions keep rising, events once seen as exceptional could become more intense and more frequent. The 2026–27 forecast has not yet played out, so whether it sets a record remains to be seen.",
+    "source": "Phys.org",
+    "date": "2026-12-01T21:50:01.000Z",
+    "link": "https://phys.org/news/2026-12-climate-potentially-el-nio.html",
+    "originalTitle": "Climate change makes a potentially record-breaking El Niño about six times as likely, study finds"
+   },
+   {
+    "id": "ourworld-1796131591000-36",
+    "headline": "Telescope reveals 'pearl string' gas chains around a star that survived a 1181 explosion",
+    "summary": [
+     "Astronomers have taken the most detailed look yet at Pa 30, the remains of a stellar explosion that people recorded in the night sky in 1181. Using the Gemini North telescope in Hawaii, an international team found that the streaks of material spreading outward are not smooth. They are chains of huge gas knots, like pearls on a string. Each knot is more than ten times wider than Neptune's orbit, and the planetary region of our solar system would fit inside one about ten times. The results appeared in The Astrophysical Journal.",
+     "The team also found about ten times as many filaments as earlier images had shown, and the knots look strikingly similar in size. At the center sits a surviving 'zombie star' that the blast did not destroy. It is almost exactly in the middle of the nebula, which suggests it received very little push from the explosion and that the blast may have been highly symmetric. Pa 30 is about 7,500 light-years away and is the only known remnant of its kind in the Milky Way. A citizen scientist first spotted it in 2013, and it was later linked to records made in Japan, China and the Arab world."
+    ],
+    "bigPicture": "Pa 30 is close enough to study in fine detail, and it is the only example in our galaxy where the surviving star can be seen directly. That makes it a useful test case for a rare kind of explosion called a Type Iax supernova. One proposed explanation involves a collision between two white dwarfs. Researchers say they are keen to model the knots, and doing so could teach them more about how the nebula formed. Researchers also think that as telescopes survey more of the sky, similar remnants could turn up elsewhere in the Milky Way.",
+    "source": "ScienceDaily",
+    "date": "2026-12-01T13:26:31.000Z",
+    "link": "https://www.sciencedaily.com/releases/2026/11/261130004243.htm",
+    "originalTitle": "A star exploded nearly 850 years ago but somehow survived"
+   },
    {
     "id": "ourworld-1796052006000-9",
     "headline": "Webb telescope data hint Uranus's rings and small moons may come from Kuiper Belt material",
@@ -1062,126 +880,35 @@
     "date": "2026-11-25T10:35:04.000Z",
     "link": "https://www.sciencedaily.com/releases/2026/11/261124055852.htm",
     "originalTitle": "A space telescope hunting for dark matter just discovered something unexpected"
-   },
-   {
-    "id": "ourworld-1795573201000-6",
-    "headline": "Strong El Niño Quiets Atlantic Hurricane Season While Pacific Sets Activity Record",
-    "summary": [
-     "The 2026 hurricane season ends on Nov. 30, and it showed a sharp split between two ocean basins. The Atlantic had 10 named storms, below the usual 14, and only one of them, Isaias, became a hurricane. Isaias was also the Atlantic's only major hurricane, with top winds of 120 mph. It came ashore on Oct. 9 near Destin, Florida, as a Category 2 storm and brought storm surge, damaging winds and flooding rain to parts of the Southeast.",
-     "The Pacific was far busier. The eastern Pacific had 20 named storms, 10 of them hurricanes, including eight major ones. Hurricane Polo was the season's most intense storm, and its central pressure of 892 mb was the second lowest ever observed in that basin. Combined with the central Pacific, the region recorded its most active season on record, with an accumulated cyclone energy of 359.5, compared with the old record of 318 in 2018."
-    ],
-    "bigPicture": "This season shows how one climate pattern can push storm activity in opposite directions in different parts of the world. A quiet Atlantic year still brought serious damage from a single hurricane, which supports the warning that it only takes one storm to make a bad season. Forecasters say they plan to study the results of their new models more closely, and that work could possibly lead to further improvements in future warnings. Communities in Hawaii and elsewhere may also draw lessons from this year as they prepare for coming seasons.",
-    "source": "Phys.org",
-    "date": "2026-11-25T02:20:01.000Z",
-    "link": "https://phys.org/news/2026-11-hurricane-season-el-nio-fueled.html",
-    "originalTitle": "Hurricane season wrap-up: El Niño fueled record number of Pacific storms but calmed Atlantic"
-   },
-   {
-    "id": "ourworld-1795553895000-20",
-    "headline": "Atom-sized black holes could destroy stars from inside, new simulations suggest",
-    "summary": [
-     "Researchers at MIT and other institutions have studied whether primordial black holes, which may have formed just after the Big Bang, could destroy stars. In their model, a black hole about the size of an atom but with the mass of an asteroid becomes trapped inside a star like our Sun. It then sinks to the core and starts feeding on the material around it. The work was published in The Astrophysical Journal.",
-     "A star on its own generally could not capture such a black hole, the team found. A companion star or planet could change the gravity enough to trap it, and the black hole could then pass through the star many times, losing energy through friction. Over several million years it could consume about 1 percent of the star's mass. If the star spins fast enough, the falling gas would form a disk around the black hole. Lead author Ore Gottlieb says this would doom the star, as powerful jets could make it explode within a few dozen seconds."
-    ],
-    "bigPicture": "Primordial black holes have not been confirmed, and they are one proposed explanation for dark matter. The researchers predict the explosion would show up first as X-rays and gamma rays, then as optical, infrared and radio light. Such a signal might be visible to telescopes already in use, even from galaxies far away. If astronomers did spot this pattern, it could offer a new way to look for these black holes and might shed light on dark matter, though that remains a possibility rather than a result.",
-    "source": "ScienceDaily",
-    "date": "2026-11-24T20:58:15.000Z",
-    "link": "https://www.sciencedaily.com/releases/2026/11/261122060332.htm",
-    "originalTitle": "A black hole the size of an atom could destroy an entire star"
-   },
-   {
-    "id": "ourworld-1795539087000-26",
-    "headline": "Webb telescope image shows hot dust in the Cassiopeia A supernova remnant",
-    "summary": [
-     "NASA's James Webb Space Telescope has captured a high-resolution, mid-infrared image of Cassiopeia A, also known as Cas A. The image, released on Nov. 23, 2026, shows the hot dust that makes up this supernova remnant. A remnant like this is made of the gas and dust left behind after a massive star explodes.",
-     "Scientists say the makeup of the dust offers clues about the structure of the star that created Cas A. The Webb data supports one scenario in which the inside of the star changed dramatically, possibly just hours before it exploded."
-    ],
-    "bigPicture": "Clouds of gas and dust like these will eventually help form a new generation of stars and planets, so studying them connects the end of one star's life to the beginning of others. Learning how a star's interior was arranged could help researchers better understand how massive stars change in their final moments. Further observations might add detail to this picture, though the current finding describes one possible scenario rather than a settled answer.",
-    "source": "NASA",
-    "date": "2026-11-24T16:51:27.000Z",
-    "link": "https://www.nasa.gov/image-article/webb-reveals-new-details-in-supernova-remnant/",
-    "originalTitle": "Webb Reveals New Details in Supernova Remnant"
-   },
-   {
-    "id": "ourworld-1795536012000-29",
-    "headline": "Earth briefly had four radiation belts after the powerful May 2024 solar storm",
-    "summary": [
-     "Earth is normally ringed by two doughnut-shaped zones of trapped energetic particles, called the Van Allen radiation belts, with a sparse gap between them. Researchers led by Viviane Pierrard at the Royal Belgian Institute for Space Aeronomy report the first direct observation of four separate electron belts. They appeared after the strong 'Mother's Day' geomagnetic storm of May 2024, which was the strongest storm seen in 20 years. The four belts developed in June 2024 and lasted more than four weeks, and the usual two-belt layout was back by August.",
-     "The team used a particle telescope on the PROBA-V satellite, which orbits about 820 km above Earth. To avoid being fooled by short-lived changes, they counted a belt or gap only if it lasted more than five days. Electrons from the storm moved into the usual gap, while new sparse gaps opened elsewhere and split the region into extra belts. The effect did not show up at the highest electron energies. Three-belt patterns also returned after several later storms between 2024 and 2026."
-    ],
-    "bigPicture": "Scientists have long been unsure how solar storms rearrange these belts, and earlier hints of a third belt in 2012 were not repeated in 2014–15. The researchers think electromagnetic waves probably knocked electrons out of the belts and into the atmosphere, but the exact cause is still unclear. Next, they plan to use simulations and modeling, and further observations might help separate the effects of natural waves from human radio signals, such as submarine transmitters. If that work succeeds, it could improve understanding of Earth's changing radiation environment and might support better satellite designs, radiation assessments for astronauts, and preparation for future solar storms.",
-    "source": "Phys.org",
-    "date": "2026-11-24T16:00:12.000Z",
-    "link": "https://phys.org/news/2026-11-belts-earth-weeks-solar-superstorm.html",
-    "originalTitle": "Four radiation belts surrounded Earth for weeks after 2024 solar superstorm"
-   },
-   {
-    "id": "ourworld-1795528801000-32",
-    "headline": "Study projects far more ground-striking lightning by 2100 if emissions stay high",
-    "summary": [
-     "A new study in Earth's Future suggests that cloud-to-ground lightning could become much more common in a high-emissions future. These are the bolts that reach the surface, start wildfires and damage infrastructure such as wind turbines and power lines. Compared with 1995 to 2014, the study projects 76% to 140% more of them by the end of this century, depending on the climate model used. The researchers trained a machine learning model on 2019 lightning and climate observations, including temperature, rainfall, humidity, air pressure, wind speed and incoming sunlight.",
-     "Applied to past conditions, the model suggested these strikes rose 11% over the 20th century, or about 12% per degree Celsius of warming. Under the high-emissions scenario, that sensitivity could rise to about 30% per degree. Those figures are higher than earlier estimates, and lead author Andreas Krause said he was surprised by them. The tropics are projected to see the largest total increases, while the biggest relative jumps may come at higher latitudes, where lightning is now rare. Alaska, for example, could see 116% to 594% more."
-    ],
-    "bigPicture": "Lightning is hard to predict because it depends on both warm rising air and cold ice crystals high in the clouds, and scientists are not sure which effect will matter more. Some other studies even predict less tropical lightning, and the Amazon projections are the most uncertain. If the higher estimates were to prove correct, wildfire risk and damage to infrastructure could be affected, though the effect on human safety may depend on when during storms the extra lightning occurs. Krause also hopes to study how forests, which have adapted to their local lightning levels, might respond.",
-    "source": "Phys.org",
-    "date": "2026-11-24T14:00:01.000Z",
-    "link": "https://phys.org/news/2026-11-lightning-world.html",
-    "originalTitle": "Lightning could strike more than twice as often in a warming world"
-   },
-   {
-    "id": "ourworld-1795517522000-34",
-    "headline": "California Faces Flood Risk From King Tides, El Niño and Warm Oceans",
-    "summary": [
-     "Forecasters say very high tides, El Niño-driven weather and unusually warm ocean water are raising the risk of coastal flooding in California during the busy Thanksgiving travel week. The San Francisco Bay Area is expected to be hit hardest. Seawater could flood low-lying areas, including the city's airport. The National Weather Service's Dial Hoang said the Bay Area could see up to nearly 3 feet (0.9 meters) of flooding when the tides peak on Wednesday.",
-     "The tides are \"king tides,\" which happen every year because of the positions of the Earth, moon and sun. This year they are expected to be the highest since January 1983. In San Francisco they may approach or pass the record of 8.66 feet (2.6 meters), which is more than 40 years old. The National Weather Service also warned of breaking waves up to 30 feet (9 meters) on Wednesday, with hazardous beach conditions lasting through Sunday. In Southern California, surf could reach 22 feet (6.7 meters), and sneaker waves could wash beachgoers out to sea. San Francisco Mayor Daniel Lurie called the situation \"extremely serious\" and asked people to limit unnecessary travel. He also warned that strong winds could bring down trees and that low-lying waterfront streets can flood with little or no rain."
-    ],
-    "bigPicture": "The article says it is not clear this week will bring the damage seen in the early 1980s, when coastal oceanographer Reinhard Flick said high tides and storms caused hundreds of millions of dollars in damage. It notes that storm preparedness and infrastructure have improved since then. The ocean is warmer and larger in volume because of human-caused climate change and this year's strong El Niño, which could make high tides reach farther. More king tides are expected around Christmas and on Jan. 21–22, and El Niño is forecast to keep strengthening through the end of the year. Flick said conditions could be quite bad if heavy rain and high waves arrive together during one of those events, but that remains a possibility rather than a certainty.",
-    "source": "Phys.org",
-    "date": "2026-11-24T10:52:02.000Z",
-    "link": "https://phys.org/news/2026-11-california-braces-triple-threat-huge.html",
-    "originalTitle": "California braces for triple flooding threat of huge tides, El Niño, warm oceans"
-   },
-   {
-    "id": "ourworld-1795515883000-35",
-    "headline": "Moon's far side rocks suggest asteroid impacts faded slowly rather than in one violent burst",
-    "summary": [
-     "Scientists studying ancient rocks from the far side of the Moon say the evidence does not fit a long-held idea. For decades, many researchers believed the Moon was hit mainly during one catastrophic period of asteroid bombardment. The new work instead suggests that collisions became less frequent gradually, over billions of years.",
-     "The team examined tiny pieces of lunar rock for signs of ancient impacts. They identified impact events from about 4.33 billion to 1.13 billion years ago, a record covering more than three billion years. The rocks came from China's Chang'e-6 mission, the first to bring back samples from the far side. Until now, almost everything known about the Moon came from the side facing Earth."
-    ],
-    "bigPicture": "Earth has lost most of its earliest geological record to erosion, volcanic activity and moving tectonic plates, but the Moon has kept evidence of ancient impacts. Because Earth and the Moon formed together, the Moon's impact history may help scientists understand the conditions the young Earth went through. According to Dr. Jourdan, this could also shed light on the role asteroid impacts played in planetary evolution and the conditions that may have influenced the emergence of life. Comparing far-side and near-side samples could give a fuller picture of how the early Solar System changed over time.",
-    "source": "ScienceDaily",
-    "date": "2026-11-24T10:24:43.000Z",
-    "link": "https://www.sciencedaily.com/releases/2026/11/261121221136.htm",
-    "originalTitle": "Ancient rocks from the Moon’s far side rewrite the Solar System’s violent past"
-   },
-   {
-    "id": "ourworld-1795514043000-36",
-    "headline": "Pakistani Astronaut to Join Chinese Crew Heading to Tiangong Space Station",
-    "summary": [
-     "China announced the crew for its Shenzhou 24 mission on Tuesday, ahead of a launch planned for Wednesday morning from the Jiuquan Satellite Launch Center. Pakistani astronaut Muhammad Zeeshan Ali, 40, will fly with Chinese colleagues Tang Hongbo, 51, and Wu Yi, 39. Ali, a former air force pilot, is set to be the first foreign astronaut to board China's space station. The flight would also be the first joint flight with Chinese and foreign astronauts in the history of China's manned space program, under an agreement China and Pakistan signed in February 2025.",
-     "Ali will be a payload specialist on a short stay, mainly looking after experiments for the two countries' cooperation. He is due to carry out four science projects in biotechnology and materials, including one on photosynthetic microorganisms, and then return aboard Shenzhou 23. Tang, who has flown twice before, would become the first astronaut to board the Tiangong station three times. He said working across language, culture and psychology was the hardest part of this mission, noting that Ali began training knowing almost no Chinese, since the labels and instructions on board are in Chinese."
-    ],
-    "bigPicture": "Ali said he hopes this flight is a first step and that cooperation could grow from one astronaut on one flight to several joint flights, and perhaps to the moon and Mars. Whether that happens is not yet known. The mission also comes as China prepares for its first crewed lunar landing by 2030, while NASA aims to land astronauts on the moon in 2028. Flights like this one could show how space programs might work with partner countries, though what comes next has not been announced.",
-    "source": "Phys.org",
-    "date": "2026-11-24T09:54:03.000Z",
-    "link": "https://phys.org/news/2026-11-china-unveils-space-mission-crew.html",
-    "originalTitle": "China unveils new space mission crew, with a Pakistani astronaut set to board its space station"
-   },
-   {
-    "id": "ourworld-1795512555000-37",
-    "headline": "Ice Cap Clues Suggest Warming Halted an Early Start to the Next Ice Age",
-    "summary": [
-     "Researchers studying the Barnes Ice Cap on Baffin Island in Arctic Canada say a new glacial period may have started about 2,000 years ago. The ice cap is a surviving piece of the huge Laurentide Ice Sheet, which once covered much of Canada and the northern United States. Their findings, published in the journal Science, suggest the ice sheet was at its smallest around 3,000 years ago and then began to grow again as temperatures cooled.",
-     "To trace this, the team collected ancient plant remains that have emerged from under the ice since it started shrinking in 1960. Because this ice cap is frozen to the bedrock and does not slide, plants buried beneath it stayed in place. Radiocarbon dating showed when the plants were covered, which let the scientists follow how the ice edge advanced. By the 1960s, though, rising summer temperatures meant the ice cap was losing more ice than winter snow could replace, and it began to shrink."
-    ],
-    "bigPicture": "The study suggests that human-driven warming may have interrupted a natural climate cycle that was just getting started. The researchers say the early growth would have taken about 30,000 years to rebuild the ice sheet to its former size, so it would not have changed the world quickly. Models suggest the Barnes Ice Cap could vanish within a few centuries, and because past ice sheets helped kick off new glaciation, its loss might affect how future glacial periods develop. The team's view also differs from climate-model studies that placed the next glaciation thousands of years away, partly because scientists define the start of a glacial period differently.",
-    "source": "ScienceDaily",
-    "date": "2026-11-24T09:29:15.000Z",
-    "link": "https://www.sciencedaily.com/releases/2026/11/261123005350.htm",
-    "originalTitle": "Earth's next ice age may have already begun. Global warming stopped it"
    }
   ],
   "wellbeing": [
+   {
+    "id": "wellbeing-1796126493000-2",
+    "headline": "Cochrane review finds little evidence turmeric supplements ease knee osteoarthritis pain",
+    "summary": [
+     "A new Cochrane review has looked again at whether turmeric supplements help with knee osteoarthritis pain. The international team analyzed nine studies with 1,245 participants. These trials compared turmeric products with a placebo, anti-inflammatory drugs such as ibuprofen and diclofenac, and acetaminophen. Overall, the researchers found no convincing evidence of a meaningful benefit, and the supplements were not shown to work better than a placebo or anti-inflammatory medicines.",
+     "The review also checked how trustworthy the available trials were, something earlier reviews had not done in the same way. Concerns were raised about 10 trials, and because they were not resolved, those trials were left out. The team also noted that earlier reviews included a broader mix of studies, which may help explain why their conclusions were more positive. The researchers say limits in the existing studies mean some uncertainty remains."
+    ],
+    "bigPicture": "For people living with knee osteoarthritis, this is a reminder that a popular spice-based supplement may not deliver the pain relief many hope for. The lead author, a rheumatologist, said he would not routinely recommend turmeric supplements, but would talk through what is known and unknown if a patient asked. The review also shows why checking the trustworthiness of trials matters when drawing conclusions about treatments. A better understanding of how osteoarthritis works could, in time, help researchers develop more effective treatments.",
+    "source": "ScienceDaily",
+    "date": "2026-12-01T12:01:33.000Z",
+    "link": "https://www.sciencedaily.com/releases/2026/11/261129014715.htm",
+    "originalTitle": "Turmeric supplements may not relieve arthritis pain after all"
+   },
+   {
+    "id": "wellbeing-1796099545000-4",
+    "headline": "Large review links higher ultra-processed food intake to greater chronic disease risk",
+    "summary": [
+     "Researchers combined the results of 51 long-term studies that followed about 8.8 million people in the Americas, Europe, Asia and Oceania. Ultra-processed foods are ready-to-eat or heat-and-serve products made with extensive industrial processing. They usually contain many additives and a lot of calories, sugar and salt, but little fiber, protein, vitamins or minerals. People who ate more of them were more likely to develop several chronic health problems, including digestive diseases, high blood pressure, metabolic syndrome and diabetes, and were more likely to die. In general, the risks rose as the amount of these foods increased.",
+     "For every extra 100 grams eaten per day, the review found a 14% higher risk of cardiovascular events, 4% for cancer, 3% for death from any cause, and 2% for metabolic syndrome and diabetes. Separately, each extra 10% of the diet made up of these foods was linked to a 16% higher risk of metabolic syndrome and diabetes. The authors note limits to the evidence. Food intake was self-reported, which can be inaccurate, and people under 18 were not included. Heavy consumers of these foods may also share other habits that affect health, so the findings cannot show that the foods directly cause the problems."
+    ],
+    "bigPicture": "Chronic conditions often occur together, so the researchers suggest that eating fewer ultra-processed foods and choosing minimally processed alternatives could help with prevention and with care in primary medicine. Lab research points to possible explanations, such as combined additives, disruption of gut bacteria, inflammation, insulin resistance, and compounds formed during heating. These ideas are still being explored, and this review cannot prove that the foods themselves are the cause. The findings may add to the discussion about how much of these foods is reasonable, but they do not set a safe limit.",
+    "source": "ScienceDaily",
+    "date": "2026-12-01T04:32:25.000Z",
+    "link": "https://www.sciencedaily.com/releases/2026/11/261129014728.htm",
+    "originalTitle": "Massive study of 8.8 million people links ultra-processed foods to eight major health risks"
+   },
    {
     "id": "wellbeing-1796041506000-1",
     "headline": "Veteran happiness researchers say close relationships may matter most for a good life",
@@ -1311,19 +1038,6 @@
     "date": "2026-11-25T10:53:00.000Z",
     "link": "https://www.sciencedaily.com/releases/2026/11/261123231553.htm",
     "originalTitle": "Peppermint oil significantly lowers blood pressure in just 20 days"
-   },
-   {
-    "id": "wellbeing-1795579919000-1",
-    "headline": "Brain scans reveal three biological patterns that cut across ADHD and anxiety diagnoses",
-    "summary": [
-     "A study led by Stanford Medicine, published in Nature Mental Health, used brain scans and an AI model to look for biological patterns in children with ADHD, anxiety, or both. The team found three brain types, which they call biotypes. Each one involves disruptions in a different set of brain circuits. The data came from a large U.S. study of children who were 9 or 10 years old when they joined, and the results were checked against scans from another 224 children in a separate project.",
-     "The three biotypes are called externalizing-disinhibited, internalizing-distressed and mixed. The first is linked to more impulsivity and rule-breaking and is more often seen with ADHD. The second is tied to guilt, tension, perfectionism and anxiety or depression symptoms, and is more often seen with anxiety. The mixed group had more trouble with attention, irritability and self-injury, and was more likely to have an ADHD diagnosis. Even so, every pairing of biotype and diagnosis turned up among the children studied."
-    ],
-    "bigPicture": "Doctors now diagnose ADHD and anxiety with symptom checklists, even though the two conditions often share symptoms. Adding biological information could someday help clinicians spot these conditions sooner and choose treatments that suit each child, which may reduce the trial and error of trying several medications. The researchers do not expect biotypes to replace symptom-based diagnoses, and they hope future clinical trials will test how different treatments affect each pattern. For now, this is early research, and what it could mean for care is still a possibility rather than a result.",
-    "source": "ScienceDaily",
-    "date": "2026-11-25T04:11:59.000Z",
-    "link": "https://www.sciencedaily.com/releases/2026/11/261124055713.htm",
-    "originalTitle": "Stanford scientists discover 3 hidden brain types behind ADHD and anxiety"
    }
   ]
  }
