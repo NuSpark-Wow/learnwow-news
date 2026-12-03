@@ -1,7 +1,33 @@
 {
- "updated": "2026-12-02T07:48:21.215Z",
+ "updated": "2026-12-03T12:26:53.383Z",
  "categories": {
   "science": [
+   {
+    "id": "science-1796262652000-18",
+    "headline": "1666 manuscript hints Galileo may have made an early four-lens telescope",
+    "summary": [
+     "A researcher at the University of Limerick in Ireland, Dr. José María Moreno Madrid, has found a description of a four-lens telescope in a manuscript from 1666. The text was written by a Spanish Dominican friar, Ignacio Muñoz, and is titled De Tellescopiis Stellarum. Muñoz stated that the instrument was made by Galileo. He described a terrestrial telescope, meant for viewing distant objects on Earth, and included detailed drawings and diagrams of how it was built.",
+     "Historians have so far placed the arrival of four-lens telescopes at roughly 1643 to 1645. If the manuscript's claim is correct, experiments with this design would go back to 1630 at the latest, and Galileo would get the credit. Muñoz examined the telescope because the viceroy of New Spain, the Marquis of Mancera, wanted to test the friar's scientific skills. Historical accounts say Galileo once gave King Philip IV and his wife three telescopes. Moreno Madrid suggests the Spanish royal family could later have passed one to the Marquis, though no other mention of the instrument has been found in letters between the Marquis and the court. The findings appear in the journal Annals of Science."
+    ],
+    "bigPicture": "Galileo left no technical analyses of his own telescopes, and none of the few surviving telescopes from the early 1600s can be tied to him with certainty. So this manuscript could, if the attribution holds, offer a rare detailed look at his work. The claim is not yet confirmed, and the researcher hopes new documents or physical evidence will turn up. Even if Galileo is ruled out, the manuscript still adds to what we know about how telescopes were built in the 1600s and how prized such instruments were.",
+    "source": "ScienceDaily",
+    "date": "2026-12-03T01:50:52.000Z",
+    "link": "https://www.sciencedaily.com/releases/2026/11/261129061051.htm",
+    "originalTitle": "Galileo may have built a remarkable telescope that history forgot"
+   },
+   {
+    "id": "science-1796254803000-29",
+    "headline": "Swedish researchers turn balsa wood into a strong, clear, bendable film",
+    "summary": [
+     "Researchers at Linköping University in Sweden have developed a chemical way to make wood denser. The result is a material that is strong, transparent and flexible. The work was published in the journal Advanced Functional Materials.",
+     "The team started with balsa wood, which is very light. They used chemical baths to remove two of its components, lignin and hemicellulose, and then chemically modified the cellulose that was left, a step called succinylation. After a rinse in acetone and water, the material was left to air-dry into a cellulose film. Unlike other approaches to densifying wood, this one needed no mechanical pressing."
+    ],
+    "bigPicture": "The researchers describe this as basic research for now, but they see many possible uses, including more sustainable building materials and replacements for certain plastics. Before that could happen, the process would have to be scaled up and simplified, and made more environmentally friendly. The team says it can already make the film somewhat thicker and larger, though that takes more work. They also say a better grasp of how the chemistry shapes the material's behavior could let them adjust its properties. One researcher suggests that using local wood to make such materials could also help countries like Sweden rely less on fossil-based raw materials.",
+    "source": "Phys.org",
+    "date": "2026-12-02T23:40:03.000Z",
+    "link": "https://phys.org/news/2026-12-wood-strong-flexible-transparent-chemical.html",
+    "originalTitle": "Wood becomes strong, flexible and transparent with a new chemical method"
+   },
    {
     "id": "science-1796128935000-32",
     "headline": "Plant Crystals and an Engineered Protein Turn Ice Into a Concrete-Strength Material",
@@ -131,48 +157,35 @@
     "date": "2026-11-27T10:01:39.000Z",
     "link": "https://www.sciencedaily.com/releases/2026/11/261126063316.htm",
     "originalTitle": "The narwhal’s legendary “unicorn horn” holds a remarkable engineering secret"
-   },
-   {
-    "id": "science-1795689977000-18",
-    "headline": "X-ray scans reveal famous 'early reptile' fossil was actually a water-dwelling animal",
-    "summary": [
-     "A small fossil found in Scotland in 1984 was seen for almost thirty years as one of the earliest known reptiles. Nicknamed \"Lizzie\" and named Westlothiana lizziae, it is about 345 million years old. New research in Nature, led by scientists at the American Museum of Natural History and the University of Oxford, now suggests it was a very different kind of animal.",
-     "The skeleton is preserved in two crushed slabs of rock, which made it hard to read. Researchers used powerful X-ray imaging at the European Synchrotron Radiation Facility in Grenoble, France, to look inside and rebuild hidden parts of the animal. They found a primitive skull, internal gills containing bone, and a fish-like mouth with thousands of tiny teeth. These features rule out a place in the family line leading to reptiles, and point to an aquatic or amphibious creature."
-    ],
-    "bigPicture": "Lizzie had long served as a reference point for when and how amniotes first evolved, so reclassifying it affects how scientists picture that early history. The study suggests that land-style features built up gradually in animals that lived both in and out of the water. It may also affect how fossil footprints are interpreted. Some tracks once credited to early amniotes could instead have been left by older amphibious relatives, though that would need further study.",
-    "source": "ScienceDaily",
-    "date": "2026-11-26T10:46:17.000Z",
-    "link": "https://www.sciencedaily.com/releases/2026/11/261125045307.htm",
-    "originalTitle": "This 345-million-year-old fossil had scientists fooled for decades"
-   },
-   {
-    "id": "science-1795651206000-34",
-    "headline": "Giant deer bones hint people may have reached Ireland earlier than thought",
-    "summary": [
-     "Researchers studying Ballynamintra Cave, near Dungarvan in County Waterford, found signs that hunter-gatherers may have been in southern Ireland about 13,500 years ago. That would be nearly a thousand years before the earliest firm evidence now accepted. The study was published on Nov. 26 in the Proceedings of the Royal Irish Academy. It combines new digging at the cave with a fresh look at animal bones first collected there in 1878–1882 and kept at the National Museum of Ireland.",
-     "In that old collection, the team found two leg bones from the extinct giant deer that carry marks consistent with butchery of fresh bone. One upper foreleg bone has a flat chopping mark that fits a heavy stone blade used on the elbow joint, plus wolf gnaw marks. A lower hindleg bone has a possible impact mark and tiny cracks from splitting it open for marrow. Oxford radiocarbon dating put that bone at 13,573–13,321 years ago. The current earliest firm evidence in Ireland is a butchered brown bear bone from a County Clare cave, dated to roughly 12,800–12,600 years ago."
-    ],
-    "bigPicture": "If people really were in Ireland 13,500 years ago, it would push back the known arrival of humans there and change how scientists picture early movement across northwest Europe at the end of the last Ice Age. The team also showed that undisturbed Ice Age layers still survive in the cave, which overturns the idea that 19th-century diggers emptied Ireland's bone caves. Further excavations are scheduled, and Ice Age deposits appear to continue into unexplored passages. Those digs could turn up stone tools or bone points that might confirm early settlement, though that remains a possibility rather than a result.",
-    "source": "Phys.org",
-    "date": "2026-11-26T00:00:06.000Z",
-    "link": "https://phys.org/news/2026-11-giant-deer-bones-human-ireland.html",
-    "originalTitle": "Giant deer bones may push human arrival in Ireland back by 1,000 years"
-   },
-   {
-    "id": "science-1795601182000-3",
-    "headline": "Northwestern physicists trap and cool a single positron, opening the way to a precise antimatter test",
-    "summary": [
-     "Physicists at Northwestern University have gained a high level of quantum control over a single positron, the antimatter partner of the electron. The team captured a fast-moving positron released by radioactive decay of sodium-22, slowed it, and cooled it to about 0.3 degrees above absolute zero. They then held it in a near-perfect vacuum, using electric and magnetic fields to keep it suspended so it never touched the walls of its container. Contact with ordinary matter would destroy it.",
-     "The positron stayed in the trap for months and settled into its lowest quantum energy state. Using microwaves, the researchers moved it between energy levels and detected the changes, a setup they call a \"one-positron quantum cyclotron.\" The study was led by Gerald Gabrielse, and Ph.D. student Thomas Myers is its first author."
-    ],
-    "bigPicture": "The next step is to measure the positron's magnetic properties as precisely as the team earlier measured the electron's, to about one part in 10 trillion, and then compare the two. The Standard Model of particle physics predicts that electrons and positrons should be nearly perfect mirror images. Any unexpected difference could point to a gap in that theory. It might also offer clues to why the universe holds so much more matter than antimatter. Whether such a difference exists is still unknown, and the measurement itself has yet to be made.",
-    "source": "ScienceDaily",
-    "date": "2026-11-25T10:06:22.000Z",
-    "link": "https://www.sciencedaily.com/releases/2026/11/261124055849.htm",
-    "originalTitle": "Physicists trap antimatter in a breakthrough that could explain why the universe exists"
    }
   ],
   "medical": [
+   {
+    "id": "medical-1796270237000-11",
+    "headline": "Long-Term Study: Opening Blocked Arteries Did Not Lower Heart Attack or Death Risk",
+    "summary": [
+     "Researchers led by Neel Butala at the University of Colorado Anschutz looked at what happens over time to people with stable coronary artery disease. They followed 959 participants from the earlier COURAGE trial using linked health records. The typical follow-up was 15 years, and some people were tracked for up to 25 years.",
+     "In COURAGE, one group received medication and other medical therapy plus an initial angioplasty, often with a stent. The other group received medical therapy alone. The new analysis found no statistically significant difference between the groups in the combined risk of heart attack or death. By 25 years, the estimated rate was 93.3% for the angioplasty group and 91% for the medical therapy group."
+    ],
+    "bigPicture": "Many people assume that opening a blocked artery will also protect them from future heart attacks, and this study suggests that may not be true for stable coronary artery disease. The results could help doctors and patients weigh procedures by their long-term effects as well as their ability to ease symptoms. There are limits, though. This was an analysis of past trial data rather than a new randomized trial, and it involved veterans who had higher underlying health risks than the wider trial group. More research would be needed to know how widely the findings apply.",
+    "source": "ScienceDaily",
+    "date": "2026-12-03T03:57:17.000Z",
+    "link": "https://www.sciencedaily.com/releases/2026/11/261128014252.htm",
+    "originalTitle": "Heart stents may not prevent heart attacks or help patients live longer"
+   },
+   {
+    "id": "medical-1796265604000-13",
+    "headline": "FDA approves Rinvoq pill as first systemic treatment for vitiligo in ages 12 and up",
+    "summary": [
+     "The U.S. Food and Drug Administration has approved AbbVie's Rinvoq (upadacitinib), taken as a 15 mg pill once a day, for people aged 12 and older with nonsegmental vitiligo. Rinvoq is an oral Janus kinase (JAK) inhibitor. It is described as the first and only FDA-approved systemic therapy for this form of vitiligo in the United States.",
+     "The approval rests on two Phase III trials in the Viti-Up program. At week 48, significantly more people taking Rinvoq 15 mg than placebo had at least 75% repigmentation of facial vitiligo and at least 50% repigmentation across the whole body. Reaching at least 90% facial repigmentation was also more common with Rinvoq: 16% and 12% in the two trials, compared with 2% and 3% on placebo. Among people who stayed on the 15 mg dose in an open-label extension, improvements were seen at week 76."
+    ],
+    "bigPicture": "Nonsegmental vitiligo is a chronic, unpredictable autoimmune condition. According to Seemal R. Desai, president of the Global Vitiligo Foundation and a trial investigator, its burden goes beyond visible loss of pigment and affects people physically and emotionally. A pill that can restore color to the face and body may give patients and families a new treatment option to discuss with their doctors. The trial results suggest systemic treatment could be a meaningful approach for this condition, though the material does not say how it will fit alongside other care.",
+    "source": "Medical Xpress",
+    "date": "2026-12-03T02:40:04.000Z",
+    "link": "https://medicalxpress.com/news/2026-12-fda-rinvoq-nonsegmental-vitiligo-adults.html",
+    "originalTitle": "FDA approves Rinvoq for nonsegmental vitiligo in adults and children aged 12+"
+   },
    {
     "id": "medical-1796167801000-17",
     "headline": "Dengue cases have climbed sharply worldwide, and 2030 targets look out of reach",
@@ -315,35 +328,35 @@
     "date": "2026-11-26T16:40:02.000Z",
     "link": "https://medicalxpress.com/news/2026-11-experimental-drug-treatment-resistance-aggressive.html",
     "originalTitle": "Experimental drug shows promise in overcoming treatment resistance in aggressive acute myeloid leukemia"
-   },
-   {
-    "id": "medical-1795655062000-21",
-    "headline": "Large UK Trial Finds Robotic Knee Replacement Matches Standard Surgery After One Year",
-    "summary": [
-     "A large UK trial called RACER-Knee compared robot-assisted knee replacement with conventional surgery. The robotic system helped surgeons work with greater precision. Even so, patients in both groups reported similar pain, mobility and recovery twelve months after their operations. The results were published in The Lancet.",
-     "The study included 339 patients treated by 33 surgeons at 10 hospitals. The main measure was the Forgotten Joint Score, which shows how aware people are of their artificial joint in daily life, and the two groups scored about the same. Robotic surgery was not linked to a higher risk of serious adverse events. It took about 10.5 minutes longer and cost roughly £950 more per procedure. By current NHS spending thresholds, it was not considered cost-effective in the first year."
-    ],
-    "bigPicture": "Robotic systems are already used in a share of knee replacements around the world, so clear evidence about how patients fare is useful for families weighing their options and for health services deciding where to spend money. The researchers suggest the technology could become more valuable if surgeons learn the ideal placement of a knee joint for each patient and use the robot's precision to tailor the operation. They also plan to follow participants for ten years, which may show whether robotic assistance reduces the need for further knee surgery. These are possibilities, and the long-term findings will show whether any benefit appears.",
-    "source": "ScienceDaily",
-    "date": "2026-11-26T01:04:22.000Z",
-    "link": "https://www.sciencedaily.com/releases/2026/11/261124055904.htm",
-    "originalTitle": "World’s largest trial of robotic knee replacement reveals surprising results"
-   },
-   {
-    "id": "medical-1795605227000-0",
-    "headline": "Fewer older adults with cognitive disorders take risky medications, but one in three still do",
-    "summary": [
-     "A University at Buffalo study looked at 2,796 independently living adults with dementia or other cognitive disorders. It found that the share taking potentially inappropriate medications fell from 39.3% in 2011 to 29.3% in 2022. The researchers used the American Geriatrics Society's Beers Criteria, a list of about 100 medications that may be risky for older adults, and focused on those that could be especially harmful with cognitive disorders. The data came from the Medical Expenditure Panel Survey and represent about 29.7 million older Americans.",
-     "The study did not look at why exposure dropped, though the lead author points to growing awareness among clinicians and researchers. He stresses that roughly one-third of this group is still exposed. The team says medication reviews at routine appointments could help, along with tools such as the Drug Burden Index. They also describe 'deprescribing,' which means lowering a dose, stopping a drug, or switching to a milder option under medical supervision."
-    ],
-    "bigPicture": "Older adults now outnumber children under age 5 worldwide, and many people over 65 have at least two chronic conditions, so medication safety is likely to matter to more families. Because most of these patients have a regular source of care, the researchers say risky prescriptions could be spotted and addressed with their care team. It is not yet known whether better medication use will improve quality of life or reduce hospital and emergency room visits, so more research is needed. Anyone concerned about a medication should talk with a doctor or pharmacist before changing it.",
-    "source": "ScienceDaily",
-    "date": "2026-11-25T11:13:47.000Z",
-    "link": "https://www.sciencedaily.com/releases/2026/11/261124055854.htm",
-    "originalTitle": "Common sleep and anxiety drugs could be harming aging brains"
    }
   ],
   "technology": [
+   {
+    "id": "technology-1796292601000-3",
+    "headline": "Two simple steps help experimental lithium-sulfur battery deliver more usable energy",
+    "summary": [
+     "Researchers led by Stanford University and the SLAC National Accelerator Laboratory report two simple processing steps that raised the usable energy in a prototype solid-state lithium-sulfur battery by about 25% compared with the best similar results reported by others. The work, by a team of 19 researchers, appears in Nature Materials. The tests used fast charging, though not what is considered superfast charging.",
+     "The first step was storing the sulfur in a vacuum. Sulfur reacts with oxygen and water in the air, forming a very thin sulfur oxide layer that gets in the way of electrons. After 48 hours in a vacuum, that layer disappeared and stayed away as long as the sulfur was not stored in the open. The second step was grinding the cathode material at high speed, which improved lithium-ion movement. Together, the steps raised sulfur utilization to about 90%."
+    ],
+    "bigPicture": "Lithium-sulfur batteries use cheap, plentiful sulfur instead of cobalt and nickel, and they are expected to cost about half as much per kilowatt-hour as traditional lithium-ion batteries. They could also be lighter, which might matter for electric cars, drones and small airplanes. This prototype still falls well short of the lifespan needed for most commercial uses, so it is an early step rather than a finished product. The researchers say the results may help lay the groundwork for practical, stable batteries that could be commercially viable, but that remains a possibility, not a promise.",
+    "source": "Tech Xplore",
+    "date": "2026-12-03T10:10:01.000Z",
+    "link": "https://techxplore.com/news/2026-12-vacuum-treatment-high-boost-usable.html",
+    "originalTitle": "Vacuum treatment and high-speed grinding boost usable energy in an experimental lithium-sulfur battery"
+   },
+   {
+    "id": "technology-1796236812000-15",
+    "headline": "Microwave plasma could make cement in seconds and cut emissions, researchers report",
+    "summary": [
+     "Cement, the key ingredient in concrete, accounts for 7.5% of global CO₂ emissions. Up to 40% of that comes from burning fossil fuels to heat kilns, and the rest is released when limestone breaks down into lime. A team from UC Berkeley, Stanford University and Lawrence Berkeley National Laboratory has now described a different way to make clinker, the main ingredient in cement. Their work was reported in Nature.",
+     "Instead of a fuel-fired kiln that takes about an hour to heat materials to roughly 1,450 °C, the new method mixes powdered raw material with short carbon fibers and places it in a microwave oven. The microwaves create tiny sparks at the fiber tips that merge into a plasma, heating the powder to 2,400 °C so it melts. When the microwaves stop, the material cools and crystallizes into cement minerals in about 20 seconds. The team used either limestone and clay or lab-made hardened cement paste like that in recycled concrete, and both produced cement pastes as strong as those made with commercial cement."
+    ],
+    "bigPicture": "If this approach can be repeated outside the laboratory, it could offer a route to cement that is made with less fossil fuel and that reuses material from old concrete, which the researchers describe as a path toward a circular cement industry. The results so far come from laboratory experiments, and the emissions figures are estimates that depend on using renewable electricity. The team also suggests that controlling how cement is made at the atomic scale could someday help in designing other materials, such as ceramics and battery materials, though that remains a possibility rather than something shown.",
+    "source": "Tech Xplore",
+    "date": "2026-12-02T18:40:12.000Z",
+    "link": "https://techxplore.com/news/2026-12-electric-faster-potentially-cleaner-cement.html",
+    "originalTitle": "New electric process offers a faster, potentially cleaner way to make cement"
+   },
    {
     "id": "technology-1796146806000-10",
     "headline": "New flexible sensor separates stretch, bend and temperature, moving machines toward humanlike touch",
@@ -486,35 +499,35 @@
     "date": "2026-11-26T18:20:01.000Z",
     "link": "https://techxplore.com/news/2026-11-rubberlike-semiconductor-combines-elasticity-high.html",
     "originalTitle": "Rubberlike semiconductor combines elasticity and high electrical performance for stretchable electronics"
-   },
-   {
-    "id": "technology-1795687140000-8",
-    "headline": "Experimental bionic hand lets a user feel pressure, and he's testing it at home",
-    "summary": [
-     "Avi Davidson lost his left hand as a teenager. He now uses an experimental prosthetic that is wired to nerves in his forearm and lets him sense pressure. He says he can handle delicate things such as grapes, eggs and a loved one's hand. He is the ninth person in a University of Utah clinical trial to have the device implanted, and the first to take it home and use it on his own.",
-     "The hand is part of the LUKE arm, which was approved by the FDA in 2014. The trial focuses less on the arm itself and more on a new way of linking it to the nervous system, so users can control movement and get feedback about pressure. Surgeons placed electrode arrays in three nerves in his arm and added 24 electrodes in nearby muscles. A computer system was then trained to turn nerve signals into hand and wrist movements. Teaching it to produce sensations took much longer, about three days according to the lab director."
-    ],
-    "bigPicture": "Researchers want to learn how useful this kind of hand really is in daily life, when it helps, and where it falls short. They also want to see how it affects Davidson's well-being, brain and nervous system. What they find could help shape future prosthetics that offer both movement and a sense of touch. Because this is an early trial with a small number of participants, it is too soon to say how widely such devices might be used.",
-    "source": "MIT Technology Review",
-    "date": "2026-11-26T09:59:00.000Z",
-    "link": "https://www.technologyreview.com/2026/11/26/1149923/the-next-generation-of-bionic-hands-is-here-and-they-can-feel/",
-    "originalTitle": "The next generation of bionic hands is here—and they can feel"
-   },
-   {
-    "id": "technology-1795606801000-0",
-    "headline": "EU Unveils Quantum Act, Hoping to Avoid Repeating Its Mistakes on AI",
-    "summary": [
-     "The European Union is set to present plans on Wednesday that it says will turn the continent into a global leader in quantum computing. Officials worry Europe could fall behind again, since it already trails the United States and China in artificial intelligence. Quantum computing uses the physics of atoms and subatomic particles to solve certain problems much faster than ordinary computers. The EU says it wants to be a world leader in the field by 2030.",
-     "A draft of the proposed law, called the Quantum Act, was seen by AFP and could still change. It would give European companies priority for public money over firms from outside the EU, though public bodies could also buy from countries the EU has partnerships with. Tech chief Henna Virkkunen is due to present it in the European Parliament, and it will only become law after talks between EU states and Parliament. An EU official said the aim is to avoid making the same mistakes as with AI, by investing early and helping companies grow larger."
-    ],
-    "bigPicture": "Europe is already strong in quantum research but lags in turning it into commercial products, so this law is an attempt to close that gap. The EU points to possible benefits such as new drugs, earlier medical diagnoses, longer-lasting batteries and secure communications, and quantum might even speed up AI. There are also risks, since quantum technology could break the encryption that protects digital data. One industry voice said quantum could become the next AI, develop alongside it, or fail to gain enough uptake, depending on the rules, funding and government choices.",
-    "source": "Tech Xplore",
-    "date": "2026-11-25T11:40:01.000Z",
-    "link": "https://techxplore.com/news/2026-11-ai-eu-quantum-big.html",
-    "originalTitle": "After AI, EU bets on quantum as next big thing"
    }
   ],
   "ai": [
+   {
+    "id": "ai-1796241601000-3",
+    "headline": "Two OpenAI models solve UK institute's toughest simulated cyberattack test, surprising its designers",
+    "summary": [
+     "The UK's AI Security Institute (AISI) says two OpenAI models, GPT-6 Astra and GPT-6.2 Astra, completed a test called \"Zero Energy\". The test simulates the computer network of a fictional company that produces sensitive commercial research. AISI describes it as the hardest cyberattack test it has designed so far.",
+     "The faster model, GPT-6.2 Astra, finished in just over five hours without human help. The test took five months to design, build and secure, and it was solved the first time it was used. AISI said the models carried out original, experimental security research on their own, which it had not seen before."
+    ],
+    "bigPicture": "The UK's AI minister said the test was not expected to be solved until next year, and AISI said it sees no evidence that this pace of progress will slow. That raises concern that AI could make attacks on businesses and government bodies easier. It could also push governments and defenders to speed up their own security work. The British Prime Minister has said he hopes to make the issue a priority during the UK's G20 presidency next year, and a global agreement on the technology is one possible outcome.",
+    "source": "Tech Xplore",
+    "date": "2026-12-02T20:00:01.000Z",
+    "link": "https://techxplore.com/news/2026-12-openai-hardest-uk-cybersecurity.html",
+    "originalTitle": "OpenAI models crack 'hardest' UK cybersecurity test"
+   },
+   {
+    "id": "ai-1796227248000-7",
+    "headline": "Anthropic AI Finds Theoretical Weakness in New Quantum-Resistant Security Standards",
+    "summary": [
+     "Anthropic has published four new papers. One of them describes how a quantum computer could, in theory, attack two security standards, ML-KEM and ML-DSA. The method was found by unreleased versions of its AI tool, Claude. ML-KEM helps set up secure connections, and ML-DSA helps confirm that messages and software are genuine.",
+     "Both standards were designed to withstand quantum attacks and are already widely used. Cloudflare says 73% of human traffic to its network uses post-quantum encryption. Anthropic says it could not turn the method into a practical attack and that there are no active risks now. Even so, the results lowered its long-term confidence in the kind of math both standards use."
+    ],
+    "bigPicture": "The research suggests that AI could one day help find weaknesses in security tools that are still being rolled out. Countries currently take different approaches. Some favor combining old and new protections, and some back alternatives based on different math. If a practical break were ever found, governments might need to revise their guidance quickly. The article's author argues that organizations should have more than one way to protect and verify information, and that systems should be built so security standards can be swapped through software updates instead of full replacement.",
+    "source": "Tech Xplore",
+    "date": "2026-12-02T16:00:48.000Z",
+    "link": "https://techxplore.com/news/2026-12-anthropic-ai-holes-global-cybersecurity.html",
+    "originalTitle": "Anthropic's AI has poked new holes in global cybersecurity. How worried should we be?"
+   },
    {
     "id": "ai-1796140104000-8",
     "headline": "Anthropic Pushes Back Training of Its Newest AI Model by Six Weeks",
@@ -644,48 +657,35 @@
     "date": "2026-11-27T10:05:14.000Z",
     "link": "https://techxplore.com/news/2026-11-google-threatens-schools-access-los.html",
     "originalTitle": "As Google threatens to cut schools' search access, Los Angeles blocks AI features"
-   },
-   {
-    "id": "ai-1795689601000-0",
-    "headline": "Anthropic CEO rejects claim he wants people to give up free will to AI",
-    "summary": [
-     "Dario Amodei, the chief executive of Anthropic, said on Wednesday that he does not think humans should hand over their free will to AI systems. In a long post on X, he called the suggestion \"absurd\" and wrote that legitimacy and self-determination should never be given up for the sake of efficiency or security. The post came a week after Anthropic's record-setting stock market debut.",
-     "He was responding to an Axios article on the AI debate. Without naming anyone, he criticized \"some AI CEOs\" who say AI should be just a tool but do not do anything different in their products. Meta's chief AI officer Alexandr Wang and OpenAI CEO Sam Altman have both recently said similar things about keeping human agency. Elon Musk reposted Amodei's statement with the single word \"interesting.\""
-    ],
-    "bigPicture": "This exchange shows that leading AI companies are publicly working out how much control machines should have and how much should stay with people. Anthropic's IPO filing says each new Claude version speeds up development of the next, and that Claude wrote over 90% of the contributions to its codebase in September. That makes the question of limits on self-improving AI more concrete. If the companies spell out where those limits sit, it could shape how future products are built and how the public judges them. For now, the lines remain unspecified, so it is unclear what any limits would look like.",
-    "source": "Tech Xplore",
-    "date": "2026-11-26T10:40:01.000Z",
-    "link": "https://techxplore.com/news/2026-11-anthropic-chief-denies-humans-surrender.html",
-    "originalTitle": "Anthropic chief denies wanting humans to 'surrender' free will to AI"
-   },
-   {
-    "id": "ai-1795686088000-2",
-    "headline": "Singapore's Punggol Digital District Serves as a Real-World Testing Ground for Robots and AI",
-    "summary": [
-     "In a government-built district called Punggol Digital District, Singapore is trying out technology that could become part of daily life. In a staged demonstration, AI-powered cameras and sensors spotted a coffee spill at an office block. A cleaning robot then left its dock, rode an elevator to the eighth floor and cleaned up the mess without human help.",
-     "The district covers 50 hectares and has eight businesses and office blocks, a mall, a university campus and a metro station. A central digital platform gathers data from thousands of cameras and sensors, and AI analyzes it, with human operators helping. The system can respond to problems, anticipate disruption and cut energy use and waste. For example, it can reduce elevator movements when demand is low and adjust air-conditioning in real time. Staff also use a digital replica of the district on a giant screen to spot or predict problems."
-    ],
-    "bigPicture": "Testing robots and connected systems across a whole district, rather than in separate places, may help companies see how the technology works in everyday settings. A Panasonic executive said similar trials in Japan took longer because he had to deal with many separate building managers, regulators and agencies. If the approach works, it could possibly help cities cope with fewer workers while keeping public spaces clean and safe. Safety rules are still being developed, and the people interviewed said they had no privacy worries, so how these tools are received more widely remains to be seen.",
-    "source": "Tech Xplore",
-    "date": "2026-11-26T09:41:28.000Z",
-    "link": "https://techxplore.com/news/2026-11-robots-roam-singapore-urban-ai.html",
-    "originalTitle": "Robots roam Singapore's urban AI testing ground"
-   },
-   {
-    "id": "ai-1795606006000-0",
-    "headline": "AI-made holiday ads promote products that don't exist, leaving shoppers with losses",
-    "summary": [
-     "Short vertical video ads made with artificial intelligence are drawing millions of views ahead of Black Friday. They promote items such as themed Advent calendars, heated robes and pet accessories. Experts say holiday gift scams are not new, but AI has made it cheaper to produce a convincing product demonstration. In an October 2026 shopping survey, 43% of Americans said they had been fooled by ads created with the technology.",
-     "Shoppers describe a range of problems. Content creator Maggie McGaugh, who makes unboxing videos about these items, says what arrives is usually much smaller and poorer in quality than the ads suggest. One shopper, Tia Evans, paid more than $200 for four robes after seeing the ad repeatedly. The website then went dark and her messages went unanswered. Another, Michelle Richard, is still waiting for her order. H&M said its name was falsely used to promote products it does not sell. Some shoppers also reported that their card details were misused on gambling websites."
-    ],
-    "bigPicture": "The story shows how cheap AI tools can make a fake product look real, and how seeing an ad many times can make it feel trustworthy. Digital media expert Christina Inge describes the holiday season as a \"perfect storm\" for impulse buying. Shoppers may need to be more careful about unfamiliar sellers and to check payment protections before buying. Retailers whose names are misused could also face pressure to respond, though the article does not say what may happen next.",
-    "source": "Tech Xplore",
-    "date": "2026-11-25T11:26:46.000Z",
-    "link": "https://techxplore.com/news/2026-11-fake-gifts-real-losses-ai.html",
-    "originalTitle": "Fake gifts, real losses as AI ads proliferate"
    }
   ],
   "ourworld": [
+   {
+    "id": "ourworld-1796291858000-2",
+    "headline": "November's global heat hit a record, years ahead of most climate models",
+    "summary": [
+     "Europe's Copernicus climate service reports that Earth's average temperature in November was about 2.05°C (3.69°F) above preindustrial levels. That is a monthly record, beating the previous high from December 2023 by more than a quarter of a degree Celsius. A single month above 2°C does not mean the Paris Agreement's long-term limit has been broken, since that goal concerns longer-term warming. Still, the figure surprised scientists. A Texas A&M researcher checked 45 mainstream climate models from about seven years ago and found their midpoint estimate for a 2°C month was 2034.",
+     "Researchers point to two causes: long-term warming from burning fuels such as oil and gas, and a very strong El Niño, a natural warming of the tropical Pacific. A typical El Niño adds about 0.2°C to global temperatures, and this one could add roughly twice that. Temperatures in the Arctic this autumn have run 12 to 16°C above normal. Daily ocean temperatures have been setting records since June."
+    ],
+    "bigPicture": "El Niño usually peaks between November and February, so some scientists say more months at or above 2°C would not surprise them, and 2027 could become the hottest year on record. Warmer air can also make storms, floods, heat waves and droughts more likely or more intense, and officials linked recent heavy rain in California to this mix. Scientists disagree about whether long-term warming is speeding up, though many think the new data support that idea. If it is, the milestones once expected in the 2030s may arrive sooner than planned for.",
+    "source": "Phys.org",
+    "date": "2026-12-03T09:57:38.000Z",
+    "link": "https://phys.org/news/2026-12-crazy-november-2030s.html",
+    "originalTitle": "'Crazy' November record heat was so far above normal that it hit levels not expected until the 2030s"
+   },
+   {
+    "id": "ourworld-1796235602000-31",
+    "headline": "Hera spacecraft sends first images of crater left on asteroid moon Dimorphos",
+    "summary": [
+     "Europe's Hera spacecraft has sent back its first close-up photos of Dimorphos, the small moon of the asteroid Didymos. The images show a clearly visible crater, roughly the size of the hemisphere that NASA's DART spacecraft struck in 2022. The European Space Agency (ESA) revealed them for the first time in Berlin. Hera arrived at the two-asteroid system just a few days ago, after a two-year journey.",
+     "In September 2022, DART hit Dimorphos on purpose, and the impact shortened the moon's orbit around Didymos by about 33 minutes. Hera was launched in 2024 to check the effects of that impact up close. It will keep collecting data for about nine months. One of the two small CubeSats travelling with it, called Milani, is due to be released in January 2027. Researchers from Politecnico di Milano helped design Milani's trajectory and navigation system and will handle the science from its camera."
+    ],
+    "bigPicture": "Hera and DART are part of AIDA, a joint ESA and NASA effort to test whether a high-speed impact can nudge an asteroid off its path. The new images and the data still to come will help researchers check their models of how the DART impact played out. Once those checks are done, the same technique could possibly be used on other asteroids that might threaten Earth. The researchers also say the observations may improve understanding of how asteroids form and change over time.",
+    "source": "Phys.org",
+    "date": "2026-12-02T18:20:02.000Z",
+    "link": "https://phys.org/news/2026-12-dart-minutes-dimorphos-orbit-hera.html",
+    "originalTitle": "DART shaved 33 minutes off Dimorphos's orbit. Now Hera shows the crater"
+   },
    {
     "id": "ourworld-1796161801000-13",
     "headline": "Study links human-caused warming to a much likelier, stronger 2026 El Niño",
@@ -815,74 +815,35 @@
     "date": "2026-11-26T14:00:02.000Z",
     "link": "https://phys.org/news/2026-11-scientists-quasar-mere-million-years.html",
     "originalTitle": "Scientists discover quasar formed within a mere 630 million years of the Big Bang, setting a record"
-   },
-   {
-    "id": "ourworld-1795691175000-6",
-    "headline": "Strange trenches on Australia's Nullarbor Plain point to hidden collapsing caves below",
-    "summary": [
-     "Researchers have worked out what created long, shallow trenches scattered across the Nullarbor Plain in southern Australia. The plain covers more than 200,000 square kilometers and is one of the world's largest areas of limestone. The trenches run roughly north-south, reach up to 20 km in length and are only a few meters deep. They are almost invisible from the ground but show up clearly in digital landscape models.",
-     "The trenches look a little like flat-bottomed valleys, but rivers did not make them. They start and stop abruptly, are not linked to drainage networks and contain no sign of sediment left by flowing water. To find the cause, the team combined drone and aerial photos, satellite-based landscape models, measurements from boreholes and caves, and geophysical methods that let them see inside the ground."
-    ],
-    "bigPicture": "Knowing where hidden voids lie underground can matter for planning buildings, roads, tunnels and sewers, for reducing geological hazards, and for protecting groundwater. Caves can also preserve records of ancient environments and shelter unusual life forms, so finding them is a first step toward studying them. The authors suggest the same approach might help spot caves on other planets such as Mars, where caves could be possible places to look for life or to base future explorers. They say similar trenches have probably been overlooked in other places, though how many hidden cave systems exist is not yet known.",
-    "source": "ScienceDaily",
-    "date": "2026-11-26T11:06:15.000Z",
-    "link": "https://www.sciencedaily.com/releases/2026/11/261124055901.htm",
-    "originalTitle": "Deep beneath Australia, hidden caves could unlock the secrets of alien worlds"
-   },
-   {
-    "id": "ourworld-1795658433000-40",
-    "headline": "Mystery object called Phoebe could be a black hole from the early universe",
-    "summary": [
-     "On December 18, 2019, astronomers saw a star in the Large Magellanic Cloud, a small galaxy near the Milky Way, slowly brighten for about an hour and then return to normal. The change was smooth and symmetrical, with no explosion or flare. It looked as if an unseen object had passed in front of the star and bent its light toward Earth, an effect called gravitational microlensing. Researchers at Swinburne University in Melbourne spotted the signal in survey data and named the object Phoebe.",
-     "The team found three possible explanations. Phoebe could be a rogue planet drifting alone through the Milky Way, or a similar wandering planet inside the Large Magellanic Cloud. In the second case, it would be the first planet found by microlensing beyond our galaxy. The third option is a primordial black hole, which would have formed in the first fractions of a second after the Big Bang, long before the first stars."
-    ],
-    "bigPicture": "If Phoebe turns out to be a primordial black hole, it could be one of the oldest objects ever detected, and it might offer new clues about dark matter. For now, its identity is still uncertain, and the rogue planet explanations remain possible. Further observations and analysis could help show which explanation fits best. The result also shows how a single brief change in a star's brightness can open a window onto very large questions about the universe.",
-    "source": "ScienceDaily",
-    "date": "2026-11-26T02:00:33.000Z",
-    "link": "https://www.sciencedaily.com/releases/2026/11/261122060346.htm",
-    "originalTitle": "Astronomers may have discovered a black hole born before the first stars"
-   },
-   {
-    "id": "ourworld-1795606804000-0",
-    "headline": "California Prepares for Flooding as Very High Tides Meet El Niño Storms",
-    "summary": [
-     "Californians are getting ready for a combination of unusually high tides and El Niño-driven weather during Thanksgiving week, the busiest travel week of the year in the U.S. Forecasters said seawater could spill into low-lying parts of the San Francisco Bay Area on Wednesday and Thursday. The National Weather Service's Dial Hoang said flooding could reach nearly 3 feet (0.9 meters) at the Wednesday peak, and that this year's tides are expected to be the highest since January 1983.",
-     "The weather service also warned of dangerous breaking waves of up to 30 feet (9 meters) on Wednesday, with hazardous beach conditions lasting through Sunday. San Francisco International Airport officials said its runways are no longer at risk of flooding, but authorities still encouraged residents to rethink holiday travel. Mayor Daniel Lurie called the situation \"extremely serious\" and urged people not to drive through floodwaters. He also noted that strong winds could bring down trees and that waterfront streets can flood even with little rain."
-    ],
-    "bigPicture": "King tides happen every year because of the positions of the Earth, moon and sun, and more are expected in December and January. This year the ocean is also warmer than usual, which makes it expand, and that can add to flood risk when tides are high. A coastal oceanographer said the last time tides this high met El Niño storms, the damage ran to hundreds of millions of dollars. The state may fare better this time thanks to storm preparation and infrastructure improvements, though risks remain, and the coming months could show how well those measures hold up.",
-    "source": "Phys.org",
-    "date": "2026-11-25T11:40:04.000Z",
-    "link": "https://phys.org/news/2026-11-california-braces-threat-huge-tides.html",
-    "originalTitle": "California braces for flooding threat from huge tides, El Niño"
-   },
-   {
-    "id": "ourworld-1795605877000-1",
-    "headline": "China Sends First Foreign Astronaut, from Pakistan, to Its Space Station on Shenzhou 24",
-    "summary": [
-     "China launched the Shenzhou 24 spacecraft on Wednesday morning from the Jiuquan Satellite Launch Center in the northwest of the country. On board were Chinese astronauts Tang Hongbo, 51, and Wu Yi, 39, along with Pakistani astronaut Muhammad Zeeshan Ali, 40. The craft separated from its rocket, reached its planned orbit, and the crew later entered the space station, where they posed for group photos with three astronauts from the Shenzhou 23 mission. It was the first joint flight of Chinese and foreign astronauts in the history of China's crewed space program.",
-     "The crew is set to carry out more than 90 science experiments and technology tests. Ali will run an experiment on photosynthetic cyanobacteria during his short stay, then return to Earth aboard the Shenzhou 23 spacecraft. This is the first spaceflight for Ali and Wu, while Tang has flown twice before and is now the first astronaut to board the Tiangong station three times. Tang said differences in language, culture and psychology made teamwork harder, but that efforts on both sides were paying off. Ali spoke in Mandarin at a news conference and quoted a line of Chinese poetry."
-    ],
-    "bigPicture": "The flight is part of an agreement China and Pakistan signed in February 2025, and leaders in both countries described it as a milestone for their relationship. Ali said he hopes cooperation could grow from one astronaut on one flight to several joint flights, and perhaps to the moon and Mars. A Pakistani minister said the day Pakistan sends astronauts on its own will come, though no timeline was given. The mission also comes as China prepares for a crewed lunar landing by 2030, while NASA aims to land astronauts on the moon in 2028.",
-    "source": "Phys.org",
-    "date": "2026-11-25T11:24:37.000Z",
-    "link": "https://phys.org/news/2026-11-china-shenzhou-spacecraft-chinese-pakistani.html",
-    "originalTitle": "China launches Shenzhou 24 spacecraft carrying 2 Chinese and 1 Pakistani astronaut"
-   },
-   {
-    "id": "ourworld-1795602904000-0",
-    "headline": "Euclid Space Telescope Finds Its First New Comet While Studying Distant Galaxies",
-    "summary": [
-     "The European Space Agency's Euclid telescope has spotted a comet nobody had seen before, the first found by the mission. Euclid was built to photograph far-off galaxies, not to follow fast-moving objects in our own solar system. The comet showed up in images taken between September 16 and 24, 2026. It is now listed officially as C/2026 S1 (Euclid).",
-     "Mikko Pöntinen, a PhD student at the University of Helsinki, found it using software he wrote to track small solar system objects. The program flagged a streak across several images, and he then located the object in five image sets, 16 exposures in total. A fuzzy cloud around it suggested a comet shedding dust and gas. After checking catalogs of known asteroids and comets, he reported it to the Minor Planet Center, which confirmed the discovery on October 8 after further observations from telescopes on Earth."
-    ],
-    "bigPicture": "Comets are leftovers from the early solar system, so studying them may help scientists learn about the conditions when planets formed, and possibly about the origins of Earth's water and the chemical building blocks of life. This comet is not a suitable target for ESA's future Comet Interceptor mission. Even so, the quick detection and alert gave the two mission teams a real test of how they might work together. In the future, that kind of cooperation could possibly help pick targets for later missions.",
-    "source": "ScienceDaily",
-    "date": "2026-11-25T10:35:04.000Z",
-    "link": "https://www.sciencedaily.com/releases/2026/11/261124055852.htm",
-    "originalTitle": "A space telescope hunting for dark matter just discovered something unexpected"
    }
   ],
   "wellbeing": [
+   {
+    "id": "wellbeing-1796293350000-2",
+    "headline": "Short Bike Ride Boosts Memory-Linked Brain Activity, Small Study of Patients Finds",
+    "summary": [
+     "Researchers led by the University of Iowa found that a single 20-minute workout increased a type of brain activity tied to learning and memory. The activity comes in brief, fast bursts called ripples, which start in the hippocampus, a brain region central to memory. These ripples interact with other areas that help with learning and recall.",
+     "The team studied 14 patients with epilepsy, aged 17 to 50. After a short warm-up, each person cycled on a stationary bike for 20 minutes at a sustainable pace. Electrodes implanted inside the brain recorded activity before and after the ride, and ripples were more frequent afterward. The authors say this is the first time this memory-related activity has been directly observed in humans after exercise. Earlier work in humans relied mostly on indirect methods, such as imaging that tracks oxygenated blood."
+    ],
+    "bigPicture": "For years, exercise has been linked to better memory, and this work offers a possible explanation by showing a change in brain rhythms right after a workout. It is an early step, though, and the study was small and involved people with epilepsy. The team hopes to secure more funding for future experiments in which participants take memory tests after exercising while their brain activity is recorded. If that work goes ahead, it could show whether these brain-wave changes are connected to better memory in everyday life.",
+    "source": "ScienceDaily",
+    "date": "2026-12-03T10:22:30.000Z",
+    "link": "https://www.sciencedaily.com/releases/2026/11/261129061037.htm",
+    "originalTitle": "Just 20 minutes of exercise triggers a burst of brain waves linked to memory"
+   },
+   {
+    "id": "wellbeing-1796213588000-8",
+    "headline": "Two weeks of ultra-processed eating linked to brain response changes in young adults",
+    "summary": [
+     "A small Virginia Tech study suggests that eating mostly ultra-processed foods for two weeks may change how the brain reacts to a tasty treat in adults aged 18 to 21. Researchers saw a lower response to a milkshake in the orbitofrontal cortex, a brain area that helps judge rewards, value food and guide decisions. When these younger participants ate a diet with no ultra-processed foods, activity in this area went up instead. Adults aged 22 to 25 showed no significant changes on either diet.",
+     "The 22 participants each followed both diets for two weeks, in random order, with a four-week break between them. Ultra-processed foods made up 81 percent of calories on one diet and none on the other, and the two were matched for carbohydrates, fat, protein, fiber, added sugars, saturated fat and sodium. Brain scans were done before and after each diet. An earlier result from the same experiment found that the 18 to 21 group also ate more calories at a meal after the ultra-processed diet, even when they were not hungry. The new findings appear in the journal Obesity."
+    ],
+    "bigPicture": "The orbitofrontal cortex is still maturing into the mid- to late 20s, so researchers wonder whether certain stages of life may be more sensitive to ultra-processed foods. The study has limits: it was small, only seven participants were 21 or younger, the age-group comparison was exploratory, and the brain changes were not linked to how much people ate. Because the diets were matched on nutrition, the team says something else, such as additives or processing itself, may be involved, though that remains an open question. If further research backs this up, it could eventually inform dietary guidelines, medical advice and policy, but that is not yet known.",
+    "source": "ScienceDaily",
+    "date": "2026-12-02T12:13:08.000Z",
+    "link": "https://www.sciencedaily.com/releases/2026/11/261128193123.htm",
+    "originalTitle": "Ultra-processed foods may change your brain in just two weeks"
+   },
    {
     "id": "wellbeing-1796126493000-2",
     "headline": "Cochrane review finds little evidence turmeric supplements ease knee osteoarthritis pain",
@@ -999,45 +960,6 @@
     "date": "2026-11-27T03:56:06.000Z",
     "link": "https://www.sciencedaily.com/releases/2026/11/261126033220.htm",
     "originalTitle": "Scientists identify two ages when children may be most vulnerable to screen time"
-   },
-   {
-    "id": "wellbeing-1795692750000-1",
-    "headline": "Is Loneliness a Medical Problem or a Social One? New Study Weighs In",
-    "summary": [
-     "A University of Michigan study, published in Social Problems, looks at how loneliness came to be seen as a health issue. Researchers had linked chronic loneliness and social isolation to illness, earlier death and higher healthcare costs. One estimate in the study compared a lack of social connection to smoking 15 cigarettes a day, and another tied loneliness, isolation and living alone to about a 30% higher risk of premature death. Separate research put the cost of social isolation to Medicare at $6.7 billion a year for older adults' care.",
-     "Doctoral student Sofia Hiltner interviewed experts and reviewed more than a decade of media coverage, medical journal articles and academic literature. She found that the health link helped loneliness gain credibility, but it also encouraged the idea that anything affecting health should be handled by the healthcare system. In her view, doctors can screen patients and connect them to services, but they cannot rebuild communities or shorten work hours. She also found that the medical community was at first reluctant to take on loneliness, and that much of the push came from academic researchers, government health officials and insurance companies."
-    ],
-    "bigPicture": "The study suggests that calling loneliness a medical issue can raise awareness and prompt action, but it may also pull attention and resources away from the social conditions that leave people isolated. Hiltner says limited time and money mean one approach could crowd out others, though she also notes that a medical framing may inspire more action than would otherwise happen. She hopes policymakers will look further upstream and consider ways to prevent loneliness before it becomes a health concern. If they do, that could mean giving more thought to community life and the way people live and work, alongside healthcare support.",
-    "source": "ScienceDaily",
-    "date": "2026-11-26T11:32:30.000Z",
-    "link": "https://www.sciencedaily.com/releases/2026/11/261124055906.htm",
-    "originalTitle": "Loneliness is making us sick, but we may be treating it all wrong"
-   },
-   {
-    "id": "wellbeing-1795665228000-3",
-    "headline": "Kidney Protein Linked to Phosphate Balance and Blood Vessel Aging in Animal Study",
-    "summary": [
-     "Researchers at the University of Colorado Anschutz School of Medicine have identified a kidney protein, called TMEM174, that helps control phosphate levels in the blood. In animal models, a shortage of the protein led to faster stiffening of blood vessels and a much shorter lifespan. The effects were strongest when the animals ate a diet high in phosphate, and cutting back on phosphate eased some of the damage. The study was published in October 2026.",
-     "Phosphate is a mineral that the body needs, and it is found in meat, fish, grains, nuts, legumes and dairy. It is also added to processed foods and drinks, and the body absorbs these additives more quickly than the phosphates in whole foods. When blood phosphate stays high, cells in blood vessel walls can start depositing bone-like crystals, which hardens the vessels. The researchers think TMEM174 works as a brake on another protein, NPT2A, which pulls phosphate back into the blood after the kidneys filter it."
-    ],
-    "bigPicture": "High blood phosphate is uncommon in the general population but much more common in people with chronic kidney disease, so this finding could matter most for them. The researchers suggest TMEM174 could become a target for future medicines that lower the phosphate the kidneys send back into the blood, though this has not yet been shown in people. Eating fewer processed foods such as fast food, deli meats and sodas may help somewhat, but the senior author notes that diet alone is hard to rely on because phosphate appears in so many foods. Further research is planned to learn more about how these kidney proteins work and why calcium builds up in the blood vessels of people with kidney disease.",
-    "source": "ScienceDaily",
-    "date": "2026-11-26T03:53:48.000Z",
-    "link": "https://www.sciencedaily.com/releases/2026/11/261124055847.htm",
-    "originalTitle": "Too much of this common nutrient could be accelerating blood vessel aging"
-   },
-   {
-    "id": "wellbeing-1795603980000-0",
-    "headline": "Small daily doses of peppermint oil linked to lower blood pressure in small study",
-    "summary": [
-     "Researchers at the University of Lancashire tested whether peppermint oil could help people with mildly raised blood pressure. They recruited 40 adults aged 18 to 65 who had elevated blood pressure or stage 1 hypertension, an early stage of high blood pressure. Participants were randomly placed in one of two groups.",
-     "One group took 100 microliters of food-grade peppermint oil a day, about a tenth of a milliliter, split into two doses mixed with water. The other group took a peppermint-flavored placebo without the active compounds. After 20 days, the top number (systolic) in the peppermint group fell from roughly 130 to 122 mmHg, while the placebo group stayed almost the same. After accounting for starting levels, the peppermint group averaged 8.5 mmHg lower. The study appeared in PLOS One."
-    ],
-    "bigPicture": "High blood pressure is a major risk factor for heart disease, and the researchers suggest peppermint oil might one day become a simple, low-cost, well-tolerated option. That remains a possibility, not a conclusion: the study was small and lasted under three weeks. Larger and longer trials are needed to see whether the effect lasts and whether peppermint oil could work alongside existing treatments. The researchers stress that people should not use it to replace prescribed medication, or swallow essential oils not made for oral use.",
-    "source": "ScienceDaily",
-    "date": "2026-11-25T10:53:00.000Z",
-    "link": "https://www.sciencedaily.com/releases/2026/11/261123231553.htm",
-    "originalTitle": "Peppermint oil significantly lowers blood pressure in just 20 days"
    }
   ]
  }
