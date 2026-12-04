@@ -1,7 +1,33 @@
 {
- "updated": "2026-12-03T12:26:53.383Z",
+ "updated": "2026-12-04T18:54:31.846Z",
  "categories": {
   "science": [
+   {
+    "id": "science-1796405401000-10",
+    "headline": "Physicists Detect Light Bouncing Backward in Time, Not Off a Surface, for First Time",
+    "summary": [
+     "Most reflections happen when a wave hits a surface, like light on a mirror or glass. Under very specific conditions, a wave can also reverse and retrace its path without meeting any boundary. This is called time reflection. It had been seen with sound waves, microwaves and waves linked to ultracold atoms, but never with optical light in a lab until now. A new study in Science reports that it has been done.",
+     "For time reflection to happen, the material the light is traveling through has to change its refractive index very suddenly. The change must take less time than one full wave cycle, and it must be fairly large. The team fired an ultrashort laser pulse at an indium-doped cadmium oxide film, which shifted its refractive index by about 0.65 in less than one cycle of a mid-infrared probe light. Part of that light then retraced its path. Its circular polarization, which differs from that of an ordinary surface reflection, helped show what was happening."
+    ],
+    "bigPicture": "Time reflection at optical frequencies may be a stepping stone toward photonic time crystals, which are materials whose optical properties, such as refractive index, vary regularly over time. The authors describe time reflection as a basic requirement for building them. If such materials can be made for visible-range light, they might amplify light across many wavelengths or offer new ways to convert light from one wavelength to another. The researchers also suggest possible uses in new light sources and in producing quantum light, though these remain hopes rather than demonstrated technologies.",
+    "source": "Phys.org",
+    "date": "2026-12-04T17:30:01.000Z",
+    "link": "https://phys.org/news/2026-12-physicists-optical-lab.html",
+    "originalTitle": "Physicists observe the 'time reflection' of optical light for the first time in the lab"
+   },
+   {
+    "id": "science-1796404436000-13",
+    "headline": "Evidence suggests people carried live wallabies across open sea 42,000 years ago",
+    "summary": [
+     "Researchers led by The Australian National University report that people deliberately moved live wallabies across more than 100 kilometers (62 miles) of open ocean about 42,000 years ago. The evidence comes from Elivavan rock shelter on Fordata Island, in eastern Indonesia's Tanimbar Islands. There, the team found remains of two animals: the agile wallaby and a pademelon. The remains were in layers that match the island's earliest known human occupation.",
+     "The find pushes back the earliest known human transport of animals by sea by about 20,000 years. The previous oldest example was the common cuscus, taken to New Ireland in Papua New Guinea. During the Ice Age, Australia, New Guinea and the Aru Islands formed one landmass called Sahul, and its western edge lay more than 100 kilometers from Tanimbar. The researchers say wallabies are poor swimmers and could not have crossed that water alone, so people most likely carried them. Wallabies had no modern or historical records on the island, which surprised the team. They survived there for thousands of years before dying out, probably between the 17th and 19th centuries."
+    ],
+    "bigPicture": "The finding challenges the idea that wallabies belong only to the Australian continent, and it hints at a longer partnership between people and these animals. It also suggests early travel went west from Sahul into eastern Indonesia, not only east toward Australia and New Guinea. The researchers say it is still unknown who made these journeys, or whether the wallabies came with the island's very first settlers. Future work could help answer those questions and show more about how early people made small islands livable.",
+    "source": "Phys.org",
+    "date": "2026-12-04T17:13:56.000Z",
+    "link": "https://phys.org/news/2026-12-wallabies-animals-humans-sea-years.html",
+    "originalTitle": "Wallabies may be among the first animals humans carried across the sea 42,000 years ago"
+   },
    {
     "id": "science-1796262652000-18",
     "headline": "1666 manuscript hints Galileo may have made an early four-lens telescope",
@@ -131,35 +157,35 @@
     "date": "2026-11-27T21:20:01.000Z",
     "link": "https://phys.org/news/2026-11-denisovan-unknown-archaic-human-lineage.html",
     "originalTitle": "Denisovan remains and an unknown archaic human lineage discovered in southern China"
-   },
-   {
-    "id": "science-1795804806000-6",
-    "headline": "Particle collisions at CERN hint at a long-predicted effect in empty space",
-    "summary": [
-     "The ATLAS Collaboration at CERN's Large Hadron Collider found more proton collisions with a particular particle pattern than expected. Researchers at the University of Bonn, working with colleagues from Oxford and Prague, played a leading role in the analysis. The excess could be a sign of QCD instanton processes, which the Standard Model of particle physics has predicted for about 50 years but which have never been directly observed.",
-     "The force that holds quarks together inside protons and neutrons has an associated field, and that field has structure even in empty space. It can be pictured as twisting around itself in different ways, and through a quantum effect called tunneling it can switch from one arrangement to another. Instantons describe those switches. Theory says such an event should produce many lower-energy particles spreading out almost evenly in all directions. To look for this, the team trained a neural network to recognize ordinary proton collisions, so that unusual ones would stand out. Collisions with especially even particle spread turned up significantly more often than expected."
-    ],
-    "bigPicture": "If the signal holds up, it would show that the structure of empty space has measurable effects on particle collisions, and it would let scientists test a decades-old prediction in the laboratory. It might also offer new ways to study why the universe contains more matter than antimatter. Instanton processes themselves do not change the balance of matter and antimatter, but they involve the kind of field structure that makes other balance-shifting processes possible. For now, further checks are needed before anyone can say what the excess really is.",
-    "source": "Phys.org",
-    "date": "2026-11-27T18:40:06.000Z",
-    "link": "https://phys.org/news/2026-11-atlas-hints-hidden-vacuum.html",
-    "originalTitle": "ATLAS finds hints of the hidden structure of the vacuum"
-   },
-   {
-    "id": "science-1795773699000-30",
-    "headline": "X-ray scans reveal two opposing spirals hidden inside the narwhal's tusk",
-    "summary": [
-     "The narwhal's long spiral tusk was once sold in Europe as a unicorn horn. It is actually a tooth, usually the male's upper left canine, which grows forward through the lip and twists counterclockwise. It can reach about two meters (6.6 feet), as much as half the animal's body length.",
-     "An international team used powerful X-rays at three European synchrotron facilities to study how the tusk's tiny building blocks relate to its visible twist. They used a method called tensor tomography, which rotates the tooth in the beam and combines millions of measurements into a 3D picture of its internal structure. At first they could not find the spiral they expected. They then compared how neighboring points were oriented, and a pattern appeared."
-    ],
-    "bigPicture": "The study shows how a structure measured in billionths of a meter can shape a tooth meters long, and how a material can be both hard and flexible. It also gives a clearer picture of how the tusk is built, although what narwhals use it for is still not fully understood. Researchers suggest it plays a role in mate selection. The imaging approach might also help scientists study other natural composite materials, such as bone and other teeth.",
-    "source": "ScienceDaily",
-    "date": "2026-11-27T10:01:39.000Z",
-    "link": "https://www.sciencedaily.com/releases/2026/11/261126063316.htm",
-    "originalTitle": "The narwhal’s legendary “unicorn horn” holds a remarkable engineering secret"
    }
   ],
   "medical": [
+   {
+    "id": "medical-1796407204000-5",
+    "headline": "AI-assisted CT scans find early lung cancers in Hong Kong never-smokers with family history",
+    "summary": [
+     "A study in Hong Kong tested low-dose CT lung screening in people who had smoked fewer than 100 cigarettes in their lives but had a parent, sibling or child with lung cancer. Of 1,788 participants aged 50 to 75, screening led by artificial intelligence found lung cancer in 34, or about 1 in 50 people (1.9%). Thirty-one of those 34 cancers were stage I, and the other three were stage III. The early results from the LC-SHIELD study were presented at the ESMO Asia Congress 2026.",
+     "In this approach, AI software first checked each scan for lung nodules. Scans with a nodule of 5 mm or more were flagged, which was 42% of participants, and a radiologist then reviewed them. About 1 in 20 of the flagged group was diagnosed with lung cancer. Scans the AI cleared were not routinely reviewed by a radiologist, and those people are due for a repeat scan after two years. Two people in that group were also diagnosed with cancer, so the AI picked up 34 of the 36 people diagnosed (94%)."
+    ],
+    "bigPicture": "In East Asia, around 1 in 3 people diagnosed with lung cancer have never smoked, yet screening eligibility usually depends on smoking history. In Hong Kong, survival was 72.4% at stage I but 7.8% at stage IV, so finding cancers earlier could matter. Using AI as a first reader might also ease radiologist workload, a barrier to wider screening, though that remains a possibility rather than a result. Researchers say more data are needed on deaths from lung cancer, overdiagnosis and follow-up tests after false alarms. The study took place only in Hong Kong and only included people with a close relative with lung cancer, so it is not yet clear whether the findings apply to other groups.",
+    "source": "Medical Xpress",
+    "date": "2026-12-04T18:00:04.000Z",
+    "link": "https://medicalxpress.com/news/2026-12-ai-ct-screening-early-lung.html",
+    "originalTitle": "AI-assisted CT screening finds early lung cancers in high-risk never-smokers"
+   },
+   {
+    "id": "medical-1796369777000-30",
+    "headline": "Researchers find a bone-strengthening receptor that responded to an experimental compound in mice",
+    "summary": [
+     "A research team at Leipzig University has identified a protein on the surface of cells, called GPR133, that helps keep bones healthy. Bones are living tissue that is constantly renewed. Bone-forming cells build new tissue while other cells break down old tissue, and osteoporosis develops when breakdown keeps outpacing formation. The team found that GPR133 helps keep this balance in check. It is activated by contact between neighboring bone cells and by mechanical strain, the physical forces on bones during activities such as walking or lifting weights.",
+     "Once switched on, the receptor encourages bone-building cells to become more active and dampens the cells that break bone down. In mice, genetic changes that impaired the receptor led to early signs of bone density loss, similar to osteoporosis in people. An experimental substance called AP503, found through a computer-assisted screen, activates GPR133. It significantly increased bone strength in both healthy mice and mice with osteoporosis. An earlier Leipzig study had already found that AP503 strengthens skeletal muscle."
+    ],
+    "bigPicture": "Osteoporosis affects roughly six million people in Germany alone, and there is still a need for treatments that last and cause fewer side effects. If the results hold up in people, a treatment targeting this receptor might one day help strengthen healthy bones and rebuild weakened ones, and women after menopause could be among those who might benefit. Because it also appears to strengthen muscle, it might help address both weak bones and weak muscles, which together raise the risk of falls and fractures in older adults. For now, the work is preclinical and based only on mice. Researchers still need to learn whether AP503 works in humans, how long any benefit lasts, and whether it is safe over long periods.",
+    "source": "ScienceDaily",
+    "date": "2026-12-04T07:36:17.000Z",
+    "link": "https://www.sciencedaily.com/releases/2026/12/261202040430.htm",
+    "originalTitle": "Scientists discover a hidden bone-building switch that could fight osteoporosis"
+   },
    {
     "id": "medical-1796270237000-11",
     "headline": "Long-Term Study: Opening Blocked Arteries Did Not Lower Heart Attack or Death Risk",
@@ -289,48 +315,35 @@
     "date": "2026-11-28T02:12:41.000Z",
     "link": "https://www.sciencedaily.com/releases/2026/11/261126063324.htm",
     "originalTitle": "A single psychedelic dose may relieve depression in just 48 hours"
-   },
-   {
-    "id": "medical-1795803944000-1",
-    "headline": "Uganda begins testing an mRNA vaccine against Bundibugyo Ebola, the strain in Congo",
-    "summary": [
-     "Uganda's virus research institute said on Friday that it has started a trial of an experimental vaccine for the Bundibugyo strain of Ebola. This is the strain behind the current outbreak in neighboring Democratic Republic of Congo. The institute described the study as Africa's first mRNA phase 1 clinical trial, run together with the U.S.-based company Moderna.",
-     "The study will enroll 224 healthy volunteers aged 1 to 65. Its goals are to check the vaccine's safety and to see what kind of immune response it might produce. Separately, two experimental vaccines are due to begin testing on Monday in eastern DRC, where the outbreak is centered, with a focus on contacts of cases and people at high risk of infection."
-    ],
-    "bigPicture": "At present there are no approved vaccines or treatments for the Bundibugyo strain, so early studies like this one are a first step toward finding out whether a vaccine could be safe and effective. A phase 1 trial is an early stage, so it cannot show yet whether the vaccine protects people. If the results are encouraging, they could guide later and larger studies, and they might help health officials plan how to respond to future outbreaks of this strain. The use of mRNA technology, known from the COVID pandemic, may also show whether this approach suits Ebola vaccines.",
-    "source": "Medical Xpress",
-    "date": "2026-11-27T18:25:44.000Z",
-    "link": "https://medicalxpress.com/news/2026-11-mrna-ebola-vaccine-trial-uganda.html",
-    "originalTitle": "mRNA Ebola vaccine trial starts in Uganda: Institute"
-   },
-   {
-    "id": "medical-1795794017000-13",
-    "headline": "Trial tests flexible, step-by-step plan for locally advanced lung cancer treatment",
-    "summary": [
-     "A clinical trial published in Nature Medicine looked at a more flexible way to treat locally advanced non-small-cell lung cancer, which makes up 80% to 85% of lung cancer cases. Usually, the treatment plan is set at diagnosis, based on cancer stage, overall health and whether surgery looks possible. In this study, called MDT-BRIDGE, 142 patients at 43 centers in 11 countries all began with two cycles of chemotherapy plus the immunotherapy drug durvalumab. A multidisciplinary team then reassessed each person.",
-     "Those considered suitable for surgery had one or two more cycles of chemotherapy and immunotherapy before the operation. The others had about six weeks of chemotherapy combined with radiation. Both groups could then receive durvalumab for up to a year. Overall, 92.3% of patients received treatment meant to cure, including more than 30% of those whose tumors were first judged borderline for surgery. The researchers reported no new safety signals. They also tracked circulating tumor DNA in the blood, and about 37% of patients tested no longer had detectable levels before surgery or chemoradiation. Those patients were more likely to be considered eligible for surgery and had more favorable early survival outcomes."
-    ],
-    "bigPicture": "Lung cancer remains the leading cause of cancer-related deaths worldwide, so any way to offer more people a treatment aimed at cure is of interest. The study suggests that checking how a cancer responds to early treatment, rather than deciding everything at diagnosis, could help match patients to the best option. The blood tests might also give treatment teams useful information, and the researchers say they could one day help in deciding whether some treatment steps can be skipped. These are possibilities that would need further evidence, since this was a phase 2 trial.",
-    "source": "Medical Xpress",
-    "date": "2026-11-27T15:40:17.000Z",
-    "link": "https://medicalxpress.com/news/2026-11-approach-curative-lung-cancer-treatment.html",
-    "originalTitle": "New approach could make curative lung cancer treatment possible for more patients"
-   },
-   {
-    "id": "medical-1795711202000-4",
-    "headline": "Experimental drug PHI-101 targets resistant FLT3 leukemia in early lab and animal studies",
-    "summary": [
-     "Researchers at Johns Hopkins report that an experimental drug called PHI-101 may help with a hard-to-treat form of acute myeloid leukemia (AML) known as FLT3-positive AML. Changes in the FLT3 gene occur in about one-third of people with AML. Existing FLT3-blocking drugs have helped, but some patients develop extra mutations that let the cancer escape them. The findings were published Oct. 12 in the journal Leukemia.",
-     "The team focused on a resistance mutation called F691L, sometimes described as a \"gatekeeper\" mutation. In lab tests, PHI-101 worked better than two FDA-approved drugs, gilteritinib and quizartinib, against cells with this change, and it had little effect on other cells. In mice with the F691L mutation, median survival was 44.4 days with PHI-101, compared with 21.4 days with gilteritinib and 19.4 days with no treatment. In another mouse experiment using human AML cells with a FLT3 mutation, median survival was 191 days with PHI-101, 133 days with gilteritinib and 108 days untreated."
-    ],
-    "bigPicture": "Resistance to treatment is a major limit for people with FLT3-positive AML, so a drug that still works against resistant cells could eventually add a useful option. These results come from lab and animal studies, and human trials are still at an early stage, so it is too soon to know how well the drug will work for patients. The researchers are also interested in whether PHI-101 could be used earlier in treatment or combined with other drugs, which might help improve responses and possibly prevent resistance from developing.",
-    "source": "Medical Xpress",
-    "date": "2026-11-26T16:40:02.000Z",
-    "link": "https://medicalxpress.com/news/2026-11-experimental-drug-treatment-resistance-aggressive.html",
-    "originalTitle": "Experimental drug shows promise in overcoming treatment resistance in aggressive acute myeloid leukemia"
    }
   ],
   "technology": [
+   {
+    "id": "technology-1796409603000-0",
+    "headline": "Lab-Grown Muscle Parts Can Be Snapped Onto Robots to Move Grippers and Arms",
+    "summary": [
+     "Researchers at Carnegie Mellon University, led by Victoria Webster-Wood, have described a new way to grow living muscle and use it as the moving part of a robot. Their paper was published in Science Advances. Living muscle can be hard to grow and keep healthy outside the body, and hard to attach to working robots. The new platform is meant to make it more consistent to grow muscle that produces a lot of force.",
+     "The team started with immature cells and gave them a carefully designed environment so they could mature. The cells were mixed with hydrogels and proteins, which let the researchers control the shape and size of the tissue. The tissue grew on a flexible skeleton-like frame, so the muscle could effectively exercise itself. Adjusting how much the frame resisted movement encouraged the muscle to become stronger."
+    ],
+    "bigPicture": "Muscle parts that can be swapped like standard motors could make living-tissue robots more practical to build and repair. The researchers say they are now working on 3D printing and bioprinting to make the process more automated and repeatable, and on larger, reinforced tissues. The article suggests that someday such devices might be used with the body or other living organisms, for example in surgical implants or medical studies, or in sustainable mobile robots outside the lab. Those uses are possibilities, and this work is still at the research stage.",
+    "source": "Tech Xplore",
+    "date": "2026-12-04T18:40:03.000Z",
+    "link": "https://techxplore.com/news/2026-12-lab-grown-muscles-snap-robots.html",
+    "originalTitle": "Lab-grown muscles snap into robots to move grippers and arms"
+   },
+   {
+    "id": "technology-1796378400000-28",
+    "headline": "Teams Race to Build Satellite Engines That Run on Thin Upper Air",
+    "summary": [
+     "Several international teams are competing to keep satellites in very low Earth orbit, the band of space from about 400 kilometers down to 100 kilometers above the surface. The region is uncrowded, and being closer could allow faster communications networks and sharper images of Earth. The main obstacle is drag. Even though the air there is millions of times thinner than at sea level, it slowly pulls satellites down until they burn up.",
+     "Today's electric thrusters can counter drag, but they rely on a limited fuel such as xenon. The new idea is an air-breathing electric engine that scoops up the thin air and uses its nitrogen and oxygen as propellant, with solar cells supplying power. The US research agency DARPA is running a program called Otter, and Redwire is building a 900-pound satellite called SaberSat for it. A test launch is planned for 2027 and a long-endurance flight for 2028. Competitors in Europe, India and China are also in the race. Spanish startup Kreios Space says its satellite is assembled and it hopes to be first to demonstrate the technology in orbit."
+    ],
+    "bigPicture": "If air-breathing engines work, satellites might operate in very low orbits for as long as their solar cells last, and could change position repeatedly without using up fuel. That could open the door to faster networks and sharper Earth images, with both commercial and military uses. Big engineering hurdles remain, including building a thruster efficient enough to beat the extra drag from scooping air. Changing space weather, such as the sun's 11-year cycle, adds uncertainty, so the designs can only be proven by flying them.",
+    "source": "MIT Technology Review",
+    "date": "2026-12-04T10:00:00.000Z",
+    "link": "https://www.technologyreview.com/2026/12/04/1150807/air-breathing-electric-propulsion-race-for-very-low-earth-orbit/",
+    "originalTitle": "Air-breathing engines are in a race for the lowest Earth orbits"
+   },
    {
     "id": "technology-1796292601000-3",
     "headline": "Two simple steps help experimental lithium-sulfur battery deliver more usable energy",
@@ -460,48 +473,35 @@
     "date": "2026-11-27T20:20:02.000Z",
     "link": "https://techxplore.com/news/2026-11-dyes-hair-electrodes-brain.html",
     "originalTitle": "Conductive dyes turn hair into electrodes for brain monitoring"
-   },
-   {
-    "id": "technology-1795796404000-4",
-    "headline": "Warming Oceans May Shift Fishing Toward Undersea Internet Cables, Study Finds",
-    "summary": [
-     "Much of daily life, from online banking to video calls, depends on cables lying on the seafloor. A new study in the journal Climate Risk Management suggests climate change could add to the risks these cables face. A warming ocean may change where fish live, and that in turn may change where fishing takes place.",
-     "Researchers say this is the first worldwide assessment to pair projections of future fishing with the routes of existing cables. Under future climate scenarios, about 34,600 kilometers (21,500 miles) of cable could be newly exposed to trawling by 2100. Trawling could also increase along another 157,000 kilometers (97,600 miles) of cable routes. Some areas may see less fishing activity, but new hot spots could appear, particularly in parts of the North Atlantic and the western to northwestern Pacific."
-    ],
-    "bigPicture": "Places that seem low risk today may not stay that way, so planning based only on past fishing patterns may fall short. The researchers point out that islands and remote communities could be especially affected. The findings suggest that adapting to climate change might involve protecting the cables that keep people and businesses connected, as well as coastlines and ecosystems. If operators and fishing communities work together, it may be possible to guard the cables while limiting the harm to either side.",
-    "source": "Tech Xplore",
-    "date": "2026-11-27T16:20:04.000Z",
-    "link": "https://techxplore.com/news/2026-11-climate-expose-underwater-internet-cables.html",
-    "originalTitle": "Climate change could expose underwater internet cables to fishing damage"
-   },
-   {
-    "id": "technology-1795749740000-23",
-    "headline": "Harvard-Led Team Builds Tiny Chip That Makes Far More Ultraviolet Light",
-    "summary": [
-     "Researchers led by Harvard have built a microscopic device that produces about 120 times more ultraviolet (UV) power than similar earlier devices. UV light is hard to use on a chip because it quickly loses power as it travels through the tiny channels that carry light. So the team made the UV light inside the chip itself, turning red light into UV with a process called frequency upconversion. The work was done in Marko Lončar's lab and published in Nature Communications.",
-     "The device is built on thin-film lithium niobate, a transparent crystal material. To make the conversion efficient, the crystal's orientation has to be reversed in a precise pattern along the channel. The team developed a method called \"sidewall poling,\" placing tiny finger-like metal electrodes right beside the etched channel. The chip produced 4.2 milliwatts of UV power at a wavelength of 390 nanometers, while earlier experiments with this material reached only tens of microwatts."
-    ],
-    "bigPicture": "Compact, stronger UV light sources could help shrink technologies that now need bulkier equipment. The researchers point to trapped-ion quantum computers, which use charged atoms and need near-ultraviolet light, as one possible use. The same kind of light might also help ultra-precise atomic clocks and small sensors that monitor greenhouse gases and other air pollutants. These are possibilities rather than promises, and the researchers say there are some nonlinear effects in the device they do not yet fully understand.",
-    "source": "ScienceDaily",
-    "date": "2026-11-27T03:22:20.000Z",
-    "link": "https://www.sciencedaily.com/releases/2026/11/261126063333.htm",
-    "originalTitle": "Harvard’s tiny UV light chip could help shrink quantum computers"
-   },
-   {
-    "id": "technology-1795717201000-0",
-    "headline": "New Rubberlike Semiconductor Stretches and Springs Back While Conducting Electricity Well",
-    "summary": [
-     "Researchers have developed a polymer semiconductor that can stretch like rubber and return to its original shape. The work was led by Professor Joon Hak Oh at Seoul National University, with teams from Queensland University of Technology in Australia and Fudan University in China. It is an n-type material, a kind of semiconductor that uses electrons to carry charge. Stretchable n-type materials have so far performed far worse electrically than their p-type counterparts.",
-     "The team added about 10% of a poorly soluble molecular structure, once seen as a drawback, to an n-type polymer with strong electrical performance. These molecules stack together and act as \"nano-anchors\" that hold the soft polymer chains in place, helping them return to their original arrangement after stretching while keeping paths open for electricity. In tests, a conventional n-type polymer cracked after a single stretch to 1.75 times its length. The new material showed no cracking after 1,000 cycles of stretching to twice its length and releasing."
-    ],
-    "bigPicture": "Electronics that bend and stretch with the body need materials that can survive repeated movement without losing performance. Because stretchable n-type semiconductors have lagged behind p-type ones, this result may help close that gap. The researchers expect the technology could eventually be used in wearable health devices that move with the skin while measuring signals such as pulse and blood oxygen levels. It could also be used in wearable displays and electronic skin for robots, though these remain possible future uses rather than finished products.",
-    "source": "Tech Xplore",
-    "date": "2026-11-26T18:20:01.000Z",
-    "link": "https://techxplore.com/news/2026-11-rubberlike-semiconductor-combines-elasticity-high.html",
-    "originalTitle": "Rubberlike semiconductor combines elasticity and high electrical performance for stretchable electronics"
    }
   ],
   "ai": [
+   {
+    "id": "ai-1796375799000-11",
+    "headline": "Major tech firms back US push to adopt stronger, quantum-resistant encryption sooner",
+    "summary": [
+     "Several large U.S. tech companies, including OpenAI, Anthropic and Google, released a joint statement supporting government guidance on new digital security standards. Amazon, Apple, Cloudflare, Microsoft and Oracle also signed it. The guidance urges organizations to move to post-quantum cryptography standards from the National Institute of Standards and Technology. These are encryption methods built to resist attacks from both conventional computers and more powerful quantum computers still under development.",
+     "The statement followed a National Security Agency announcement that leading AI companies had disclosed recent discoveries affecting the security of some encryption systems. The agency said adversaries are already collecting encrypted information so they can decrypt it once the capabilities exist. A second statement, signed with two other U.S. cyber agencies, said recent AI advances do not yet pose an immediate and widespread threat. Experts stressed that current encryption is not broken, but that organizations need to move faster."
+    ],
+    "bigPicture": "The announcements show that governments and tech companies are treating future threats to encryption as a planning problem to tackle now rather than later. Because information collected today could be decrypted later, starting early may help protect sensitive data over the long term. For most people, the work would likely happen behind the scenes, as banks, phone makers and browser companies update their systems. If more organizations follow the faster timelines, it could speed up the shift to quantum-resistant security across the internet.",
+    "source": "Tech Xplore",
+    "date": "2026-12-04T09:16:39.000Z",
+    "link": "https://techxplore.com/news/2026-12-tech-companies-digital-ai-mount.html",
+    "originalTitle": "Tech companies back US call to upgrade digital security systems as AI fears mount"
+   },
+   {
+    "id": "ai-1796329803000-15",
+    "headline": "UK creative industries urge government to make AI firms disclose training data",
+    "summary": [
+     "A new Cambridge University report suggests that writers, artists and performers in the U.K. still know little about how their work is used to train generative AI. Most have not given permission or received fair payment, if they were paid at all. Representatives of the creative industries say AI companies should be required to share detailed information on which copyrighted works they use to train models, and how.",
+     "The report's author, Dr. Clementine Collett, interviewed 19 representatives of creative industry bodies and held a workshop with 35 practitioners, policy experts and government officials. Many of them say the government's lack of clarity on copyright and scraping has held back a market for AI licensing. In March, the government stepped back from favoring AI text and data mining unless copyright holders opted out. It has not yet formally ruled out a copyright exception for commercial text and data mining. The few deals that are public include HarperCollins, which allows some nonfiction titles to be used for AI training with author permission, and Bloomsbury, which reportedly offers authors the option to opt in for a 20% royalty."
+    ],
+    "bigPicture": "The report argues that AI developers and creators both need a fair licensing system. Models need a steady supply of quality human-made content, and creators want consent and fair pay. If the government backs clear transparency rules and licensing, the U.K. could build a strong licensing market. Some professional bodies think it could even export that expertise abroad. If the question of a copyright exception stays unresolved, the market could remain uncertain, and creators' worries about their work and livelihoods could continue.",
+    "source": "Tech Xplore",
+    "date": "2026-12-03T20:30:03.000Z",
+    "link": "https://techxplore.com/news/2026-12-creative-industries-uk-ai-firms.html",
+    "originalTitle": "Creative industries tell UK government to force AI firms to reveal training data"
+   },
    {
     "id": "ai-1796241601000-3",
     "headline": "Two OpenAI models solve UK institute's toughest simulated cyberattack test, surprising its designers",
@@ -592,74 +592,35 @@
     "date": "2026-11-28T20:20:01.000Z",
     "link": "https://techxplore.com/news/2026-11-ai-metric-ton-loader-acrobatics.html",
     "originalTitle": "AI teaches a 5-metric-ton construction loader to perform acrobatics"
-   },
-   {
-    "id": "ai-1795804802000-2",
-    "headline": "New Lightweight Method Predicts Materials Properties With About 95% Less Training Time",
-    "summary": [
-     "Researchers at the Institute of Science Tokyo have developed ZEBRA-Prop, a tool that predicts the properties of materials from text descriptions. Scientists often try to estimate properties such as band gap and formation energy before spending time making and testing a material in the lab. Some earlier language-model methods, such as LLM-Prop, need a lot of computing power and specialized expertise because they fine-tune the model for each task.",
-     "ZEBRA-Prop avoids that step. It turns a material's structure and composition into several text descriptions, and a language model called MatBERT, which was pretrained on materials-science literature, converts them into numerical embeddings. MatBERT stays frozen, so only the weights that combine the embeddings and a small neural network are trained. According to the lead researcher, Akira Takahashi, this cuts training time by about 95% compared with LLM-Prop, and the approach can run on a regular PC."
-    ],
-    "bigPicture": "Lowering the computing demands of language-model-based prediction could make these tools easier for research groups without powerful hardware to use. That might help speed up the search for new materials. Because the method takes text as input, the researchers suggest it could potentially be extended to information such as synthesis conditions and experimental records. That remains a possibility, not something shown in this work.",
-    "source": "Tech Xplore",
-    "date": "2026-11-27T18:40:02.000Z",
-    "link": "https://techxplore.com/news/2026-11-frozen-language-materials-properties-roughly.html",
-    "originalTitle": "Frozen language model helps predict materials properties with roughly 95% less training time"
-   },
-   {
-    "id": "ai-1795798801000-1",
-    "headline": "Survey: Three in four Australians have mistaken AI-made content for real",
-    "summary": [
-     "A representative survey of 2,000 Australian adults, carried out in August and September 2026, found that 76% had recently come across content they first thought was real and later learned was made by AI. Most Australians have used or tried generative AI tools such as ChatGPT, Copilot and Gemini. About half (51%) use them at least weekly, 28% use them daily, and 96% know of at least one platform.",
-     "The people most likely to say they had been fooled were those with high education and high AI literacy. The researchers suggest this is because these people are better at noticing when they have been misled. People with low education and lower AI literacy were the most likely to say they did not know whether they had been fooled."
-    ],
-    "bigPicture": "The findings suggest many people may not realise when they have met AI-made content, even as more of them turn to AI tools for information. When people suspect something is AI-generated, most just look closer and trust their own judgment. Few check labels or independent sources, and this approach may work less well as AI content becomes more convincing. The authors argue for clearer and more consistent labeling by digital platforms, and for media and AI literacy education for adults as well as children. If those steps were taken, people might find it easier to judge what they see online.",
-    "source": "Tech Xplore",
-    "date": "2026-11-27T17:00:01.000Z",
-    "link": "https://techxplore.com/news/2026-11-australians-struggling-real-ai-content.html",
-    "originalTitle": "76% of Australians are struggling to tell apart real and AI content"
-   },
-   {
-    "id": "ai-1795797604000-1",
-    "headline": "Auckland Team's AI Dance Partner Shows a Different Way to Build AI",
-    "summary": [
-     "Researchers in an Auckland dance studio spent 10 months building an AI dance partner in extended reality, which blends the physical world with digital elements. The partner was an architectural avatar, a digital structure that moved in response to a dancer. A choreographer, an architectural designer and two professional dancers developed and tested it. The dancers wore motion-capture suits tracked by 10 cameras, and the AI learned from their movements instead of from text.",
-     "The team found that a small set of choreographed duets taught the system better than a large library of generic movement. Mixing dance styles produced bland, in-between moves, and for most of the project the partner could only follow. They also noticed that when the system stopped responding to a dancer's small gestures, the dancer stopped making them. The dancers kept ownership of their data, recordings stayed on local encrypted drives, and any choreography was credited as a joint creation."
-    ],
-    "bigPicture": "The authors contrast their approach with companies racing toward \"superintelligence,\" which rely on more data, computing power and scale. They suggest that keeping skilled people closely involved could make AI more accountable, and that a smaller country could build AI suited to its own users. They also say New Zealand's light-touch regulation could change, perhaps giving skilled people a say in how AI is used in areas like health, justice, education and welfare. The study is one small example, and the authors say the open challenge is whether institutions will recognize and reward alternatives like it.",
-    "source": "Tech Xplore",
-    "date": "2026-11-27T16:40:04.000Z",
-    "link": "https://techxplore.com/news/2026-11-built-ai-taught-technology-responsibly.html",
-    "originalTitle": "We built an AI you can dance with. It taught us about developing the technology responsibly"
-   },
-   {
-    "id": "ai-1795791610000-4",
-    "headline": "Tooth-mounted sensor lets people give silent commands to AI by mouthing words",
-    "summary": [
-     "Researchers at ETH Zurich have developed InvisiSpeech, a small device that sits between a back molar and the cheek and picks up silent speech. The wearer shapes words with their tongue as usual, without making a sound or moving their lips. This creates tiny vibrations in the mouth, which the sensor detects and sends wirelessly to a smartphone. An AI model built by the researchers then decodes the words and carries out the command.",
-     "In a study with 15 people, the system correctly recognized about 90% of 50 preset English commands after a short calibration for each person. Background noise had little effect, which the researchers say is an advantage over microphone-based systems. Tested uses included switching devices on and off, looking up information during a meeting, and translating foreign-language content with AI glasses. The device does not read brain signals, and it can be put in and taken out without surgery."
-    ],
-    "bigPicture": "The team hopes silent speech could one day allow natural, private conversations with AI, with answers delivered through earphones, for example on a train or while commuting. They also suggest it could help with everyday tasks, accessible communication and controlling AI glasses. For now, the device is still in development. The researchers say it needs to handle longer, more complex sentences and work reliably when the wearer is walking or moving quickly before it is practical for everyday use.",
-    "source": "Tech Xplore",
-    "date": "2026-11-27T15:00:10.000Z",
-    "link": "https://techxplore.com/news/2026-11-gadget-straight-james-bond-tiny.html",
-    "originalTitle": "A gadget straight out of a James Bond film: Tiny tooth-mounted sensor recognizes silent speech"
-   },
-   {
-    "id": "ai-1795773914000-8",
-    "headline": "Los Angeles Schools Turn Off Google's AI Search Summaries as Dispute With Google Grows",
-    "summary": [
-     "Los Angeles Unified, the district with half a million students, has quietly turned off Google's AI Overview summaries in searches on school-issued devices. It did not make a formal announcement, and parents and students were caught off guard. The change came on the Monday after a Friday, Nov. 13 meeting of the school board's AI committee, where members of the group Schools Beyond Screens LA spoke. The district said the suspension is temporary and meant to keep student experiences age-appropriate and safe.",
-     "The step comes amid a wider standoff. Google has said it cannot separate AI from its search product. A Google education executive told The New York Times that if schools ban AI, students will not have access to search. In early November, Google said it would turn off Gemini and search tools by default for K-12 schools in the coming months, so administrators would need to switch each one on. Some Google employees signed a petition asking the company to let schools turn off AI without losing search, and other districts, such as Fairfax County in Virginia, have built plug-ins that remove AI summaries. Google has offered a pilot \"guided learning\" tool rather than an AI-free search for schools."
-    ],
-    "bigPicture": "Google's Chromebooks and education apps are widely used in American classrooms, so this disagreement affects many schools. Districts may keep looking at other search providers or at their own technical workarounds, and Google could come under more pressure to offer a version of search without AI. How the dispute is settled might shape how much control schools have over the AI tools their students see. For now, it is unclear how long Los Angeles will keep the feature disabled or how it was done.",
-    "source": "Tech Xplore",
-    "date": "2026-11-27T10:05:14.000Z",
-    "link": "https://techxplore.com/news/2026-11-google-threatens-schools-access-los.html",
-    "originalTitle": "As Google threatens to cut schools' search access, Los Angeles blocks AI features"
    }
   ],
   "ourworld": [
+   {
+    "id": "ourworld-1796379601000-15",
+    "headline": "UN weather agency says current El Niño is the strongest ever recorded",
+    "summary": [
+     "The United Nations' weather and climate agency, the World Meteorological Organization (WMO), says the current El Niño is the strongest on record. Its measurements began in 1950, and the agency's chief, Celeste Saulo, said the event is \"off our monitoring charts.\" The WMO expects it to peak in December or January, then continue well into 2027. It puts the chance of El Niño conditions lasting through March at nearly 100%, through April at 90% and through May at 80%.",
+     "El Niño is a naturally occurring pattern that warms the central and eastern equatorial Pacific Ocean. It changes winds, pressure and rainfall around the world. Sea surface temperatures there are forecast to average 3.7C above normal in December, 3.8C in January and 3.4C in February. The WMO says the event has already caused hundreds of millions of dollars in damage. King tides in California, little snow in Montreal and floods in South America may be linked to it."
+    ],
+    "bigPicture": "El Niño adds warmth on top of human-caused climate change, and the WMO says its effects on temperatures, rainfall and marine life will last well past the peak. The last El Niño helped make 2024 the hottest year on record, and this one is set to push temperatures up further in 2027. UN food agencies say about 49 million more people could face acute food insecurity by the end of 2027. The WMO is urging countries to prepare, and a UN disaster-risk official says the most vulnerable countries need more support.",
+    "source": "Phys.org",
+    "date": "2026-12-04T10:20:01.000Z",
+    "link": "https://phys.org/news/2026-12-el-nio-strongest.html",
+    "originalTitle": "El Niño warming spell is strongest ever recorded: UN"
+   },
+   {
+    "id": "ourworld-1796375967000-17",
+    "headline": "Europa Clipper Swings Past Earth for Gravity Boost on Way to Jupiter",
+    "summary": [
+     "NASA's Europa Clipper flew past Earth on Thursday, coming within about 2,000 miles (3,200 kilometers). The spacecraft used our planet's gravity to gain speed for the last stretch of its trip to Jupiter. Its closest point was over the Atlantic, just west of Equatorial Guinea. A flyby of Mars last year was even closer, at about 550 miles (900 kilometers). If nothing changes, Clipper will reach Jupiter in 2030, nearly six years after launching from Cape Canaveral and travelling 1.8 billion miles (3 billion kilometers).",
+     "The team switched on all nine science instruments during this pass as a trial run before the main mission. The spacecraft has no instruments built to detect life. Instead, it will look for organic compounds and other clues around Europa, a Jupiter moon thought to have a huge salty ocean under its frozen crust. Its dust analyzer will gather particles thrown off the moon's surface, and a radar will try to see through the ice, which is believed to be more than 15 miles (24 kilometers) thick. NASA planetary geologist Erin Leonard said the practice now should help set the mission up for success at Europa."
+    ],
+    "bigPicture": "Europa may hold about twice as much water as Earth, which makes it a leading target in the search for life beyond our planet. Clipper cannot detect life directly, but the chemical and structural clues it gathers over dozens of close passes could help scientists judge whether the moon's ocean might be able to support it. Jupiter's other moons, such as Ganymede, may also hide oceans, so the findings could shape how researchers think about where else to look. For now, the Earth flyby is a rehearsal, and the real answers are still years away.",
+    "source": "Phys.org",
+    "date": "2026-12-04T09:19:27.000Z",
+    "link": "https://phys.org/news/2026-12-nasa-europa-clipper-earth-jupiter.html",
+    "originalTitle": "NASA's Europa Clipper buzzes Earth on its way to Jupiter and its icy moon"
+   },
    {
     "id": "ourworld-1796291858000-2",
     "headline": "November's global heat hit a record, years ahead of most climate models",
@@ -789,35 +750,22 @@
     "date": "2026-11-27T19:40:06.000Z",
     "link": "https://phys.org/news/2026-11-antarctic-sea-ice-extent.html",
     "originalTitle": "Antarctic sea ice extent hits new low"
-   },
-   {
-    "id": "ourworld-1795803605000-4",
-    "headline": "Antarctic ozone hole is among the largest in decades, but recovery stays on track",
-    "summary": [
-     "This year's ozone hole over Antarctica is one of the biggest seen in the 48 years of observations. That is a sharp change from 2025, when it was the fifth smallest since 1992. By Sept. 20, 2026, it covered 27.3 million square km (10.5 million square miles), which is larger than Antarctica itself. That is about 31% above the 20-year average for that time of year.",
-     "Researchers point to an unusually strong and long-lasting polar vortex. It kept the Antarctic stratosphere cold enough for ozone loss to continue for longer. Data from the Copernicus Sentinel-5P satellite also show that the hole was not especially deep. Ozone depletion stayed close to average, so the hole was wide but not as deep as other large ones on record."
-    ],
-    "bigPicture": "The size of the ozone hole changes naturally from year to year, so one large season does not by itself mean the ozone layer has stopped recovering. Long-term recovery is described as on track following the global phaseout of ozone-depleting substances under the Montreal Protocol. Satellites like Sentinel-5P build steady records that help scientists tell normal ups and downs from longer-term trends. Newer missions, including Sentinel-5 and Altius, could help track the ozone layer's recovery more accurately in the coming years.",
-    "source": "Phys.org",
-    "date": "2026-11-27T18:20:05.000Z",
-    "link": "https://phys.org/news/2026-11-ozone-hole-largest-decades.html",
-    "originalTitle": "Ozone hole one of the largest in decades"
-   },
-   {
-    "id": "ourworld-1795701602000-5",
-    "headline": "Astronomers find the most distant quasar yet, from the universe's early days",
-    "summary": [
-     "A German-led team has reported the most distant quasar known so far. A quasar is the bright core of a galaxy with a black hole at its center. This one is seen as it was about 630 million years after the Big Bang, roughly 13.1 billion years ago, when the universe was less than 5% of its present age.",
-     "The team, led by Julien Wolf of the European Southern Observatory, found it while searching through a huge number of observations from the European Space Agency's Euclid telescope. Hubble, Webb and other observatories confirmed the result. Webb data showed that the black hole has a mass equal to about 360 million Suns, even though it takes in surrounding material fairly slowly."
-    ],
-    "bigPicture": "Finding such a large black hole so early in the universe raises a puzzle that Wolf put simply as \"but how?\" Studying this object could help researchers test ideas about how black holes grew so large so soon after the Big Bang. The record may not last long, though. Wolf said it could be broken within months or could stand for years, so more distant discoveries remain possible.",
-    "source": "Phys.org",
-    "date": "2026-11-26T14:00:02.000Z",
-    "link": "https://phys.org/news/2026-11-scientists-quasar-mere-million-years.html",
-    "originalTitle": "Scientists discover quasar formed within a mere 630 million years of the Big Bang, setting a record"
    }
   ],
   "wellbeing": [
+   {
+    "id": "wellbeing-1796354390000-2",
+    "headline": "Brain circuit may help the body build endurance from exercise, early study finds",
+    "summary": [
+     "Researchers led by J. Nicholas Betley at the University of Pennsylvania report that gains in endurance may depend on a small brain region called the ventromedial hypothalamus (VMH), not only on the muscles. The VMH is best known for helping manage energy balance, body weight and blood sugar. The study was published in Neuron.",
+     "The team focused on a group of VMH cells called SF1 neurons, which stayed active for at least an hour after exercise in preclinical models. When the researchers stopped these cells from firing, endurance gains stalled during a three-week training period, even though the exercise continued. When they boosted the cells' activity after exercise, endurance improved beyond what training alone achieved."
+    ],
+    "bigPicture": "The findings suggest the brain is an active partner in how the body gets fitter, not just a beneficiary of exercise. In the future, this could possibly inform treatments that reproduce some benefits of activity for people recovering from strokes or injuries, or those with limited mobility. The work is still preclinical, though, and it is not yet known whether targeting these neurons would help humans. Open questions include how exercise signals reach the brain and whether the same cells play a role in the mood and anxiety benefits of exercise.",
+    "source": "ScienceDaily",
+    "date": "2026-12-04T03:19:50.000Z",
+    "link": "https://www.sciencedaily.com/releases/2026/11/261129061039.htm",
+    "originalTitle": "Scientists discover a hidden brain circuit that makes exercise more effective"
+   },
    {
     "id": "wellbeing-1796293350000-2",
     "headline": "Short Bike Ride Boosts Memory-Linked Brain Activity, Small Study of Patients Finds",
@@ -830,6 +778,19 @@
     "date": "2026-12-03T10:22:30.000Z",
     "link": "https://www.sciencedaily.com/releases/2026/11/261129061037.htm",
     "originalTitle": "Just 20 minutes of exercise triggers a burst of brain waves linked to memory"
+   },
+   {
+    "id": "wellbeing-1796258626000-9",
+    "headline": "Higher vitamin D levels linked to longer, more restful sleep in older adults",
+    "summary": [
+     "Researchers at the Johns Hopkins Bloomberg School of Public Health, working with the National Institute on Aging, looked at whether vitamin D is tied to how well people sleep. They studied blood samples and sleep recordings from 460 adults with an average age of about 71. Instead of asking people how they slept, they used wrist-worn devices that track movement to estimate sleep and wake times.",
+     "People with the highest vitamin D levels slept nearly 20 minutes longer each night than those with the lowest levels, and they tended to spend less time awake during the night. Those classified as vitamin D deficient slept about 23 minutes less on average. The link looked especially strong among Black participants. The study also checked vitamin B12, but the results were inconclusive, so no firm conclusions were drawn."
+    ],
+    "bigPicture": "The researchers stress that this study shows an association only and cannot prove that raising vitamin D improves sleep. It also could not tell whether people got their vitamin D from food, supplements, or sunlight. Future work could look at whether the source matters and follow individuals' sleep over longer periods. If further research supports the link, maintaining adequate vitamin D might one day be considered a way to support healthier sleep with age, though that remains a possibility for now.",
+    "source": "ScienceDaily",
+    "date": "2026-12-03T00:43:46.000Z",
+    "link": "https://www.sciencedaily.com/releases/2026/11/261129061054.htm",
+    "originalTitle": "Low vitamin D levels may be costing you sleep every night"
    },
    {
     "id": "wellbeing-1796213588000-8",
@@ -934,32 +895,6 @@
     "date": "2026-11-28T00:28:25.000Z",
     "link": "https://www.sciencedaily.com/releases/2026/11/261126063321.htm",
     "originalTitle": "Your daily coffee may be changing your gut in surprising ways"
-   },
-   {
-    "id": "wellbeing-1795769106000-1",
-    "headline": "Large study finds exercise for fun and physical work may relate differently to dementia risk",
-    "summary": [
-     "Researchers at the University of Southern California looked at 74 earlier studies covering more than 4.2 million people aged 45 to 93 in 30 countries. They followed diagnoses of dementia, Alzheimer's disease and vascular dementia over a median of 10 years. The work was published in The Lancet Public Health.",
-     "People who did more recreational activity, such as walking, cycling, running, swimming or sports, had a 24% lower risk of dementia than the least active people. By contrast, people with more physically demanding jobs had a 20% higher risk. Household chores seemed to help and active commuting seemed to carry a small added risk, but each of these findings rested on very few studies."
-    ],
-    "bigPicture": "This study is observational, so it cannot show that physical work causes dementia, and the authors say it should not discourage anyone from taking an active job. Most studies relied on people reporting their own activity, and most came from high-income countries. The findings suggest that the setting in which people move may matter as much as how much they move. The authors say that could point public health efforts toward safe parks, walking trails, adequate leisure time and fewer harmful workplace exposures, though more research would be needed to know what works.",
-    "source": "ScienceDaily",
-    "date": "2026-11-27T08:45:06.000Z",
-    "link": "https://www.sciencedaily.com/releases/2026/11/261125045246.htm",
-    "originalTitle": "One type of physical activity is linked to a 20% higher dementia risk"
-   },
-   {
-    "id": "wellbeing-1795751766000-3",
-    "headline": "Study links screen time at ages 1 and 6 to weaker learning and memory",
-    "summary": [
-     "A study that followed children from age 1 to 8 suggests that the timing of screen use may matter as well as the amount. Children who spent more time on screens in infancy and around the start of elementary school tended to do worse academically at age 9. They also had weaker working memory at age 10.5. Working memory is the ability to briefly hold and use information, which helps children follow instructions, solve math problems and understand sentences.",
-     "Researchers from Inserm and the National University of Singapore looked at 502 children in the GUSTO birth cohort. Parents reported screen habits at six points between infancy and middle childhood. The links were strongest at age 1 and age 6, while ages 2 and 3 showed no significant links. Children with more total screen time over childhood also tended to have lower academic scores. The study shows associations only, so it cannot prove that screens caused these outcomes. One possible explanation is that screen time can displace conversation, imaginative play and hands-on exploration."
-    ],
-    "bigPicture": "The findings suggest that healthy screen habits may deserve attention both in infancy and when children start formal schooling, not only in the toddler years. The researchers note that a small difference for one child may not be noticeable, but similar patterns across a large population could mean more children face academic difficulties. Future studies may examine content quality, device types and whether parents watch along with their children. That work could eventually lead to more targeted advice about when and how children use screens, though this remains a possibility rather than a certainty.",
-    "source": "ScienceDaily",
-    "date": "2026-11-27T03:56:06.000Z",
-    "link": "https://www.sciencedaily.com/releases/2026/11/261126033220.htm",
-    "originalTitle": "Scientists identify two ages when children may be most vulnerable to screen time"
    }
   ]
  }
