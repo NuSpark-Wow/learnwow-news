@@ -1,7 +1,33 @@
 {
- "updated": "2026-12-04T18:54:31.846Z",
+ "updated": "2026-12-05T18:44:05.088Z",
  "categories": {
   "science": [
+   {
+    "id": "science-1796448090000-10",
+    "headline": "Two Tiny 40,000-Year-Old Ivory Birds Found in German Cave",
+    "summary": [
+     "Archaeologists digging in Hohle Fels Cave, in the Swabian Jura of southwestern Germany, have found two small bird figurines carved from mammoth ivory about 40,000 years ago. Each is only about 2 x 1 x 0.5 centimeters, and they weigh 1.3 and 0.7 grams. Most figurines from this period measure 3 to 9 centimeters, so these are the smallest known from the time. University of Tübingen researchers found both in 2025, in the same layer and about 1.5 meters apart, which raises the possibility that one artist made them.",
+     "One bird is intact and seems to be resting, perhaps on its eggs, and it has prominent eyes. The other is incomplete, with its wings spread, a distinctive beak and marked feathers. It might show a bird flying, landing or courting. Researchers suspect the resting bird is a ptarmigan, a type of grouse. The second could be a ptarmigan, another grouse or a bird of prey. The figurines are on display at the Museum of Prehistory and Ice Age Art in Blaubeuren until April 4, 2027."
+    ],
+    "bigPicture": "The figurines show that some of Europe's earliest modern humans could carve fine, lifelike detail on a very small scale. Hohle Fels has now yielded three bird figurines, while no other site in the region has produced any, so each community may have favored its own subjects. Their small size suggests they could have been carried as personal talismans or used to express identity, though what they meant remains an open question. Further finds and study might help clarify which birds were depicted and how art linked people to their local surroundings.",
+    "source": "ScienceDaily",
+    "date": "2026-12-05T05:21:30.000Z",
+    "link": "https://www.sciencedaily.com/releases/2026/12/261201010146.htm",
+    "originalTitle": "Archaeologists discover 40,000-year-old masterpieces named “find of the year”"
+   },
+   {
+    "id": "science-1796426626000-19",
+    "headline": "Fossil Teeth Show Homo erectus Lived in Southern China's Rainforests",
+    "summary": [
+     "Researchers have found evidence that Homo erectus, an extinct human relative, lived in dense tropical rainforest in southern China between 324,000 and 184,000 years ago. Two papers in Nature describe the work. It rests on eight fossil human teeth and thousands of other fossils from two caves, Baxian and Naxian, in Guangxi province. The team included researchers from Australia, China and Europe.",
+     "The team identified the teeth as Homo erectus from their physical features and ancient genetic signatures, and used five independent dating methods to work out their age. The teeth are now the youngest reliably dated Homo erectus evidence in mainland China. Chemical traces in both human and animal teeth pointed to a rainforest habitat. Strontium traces in the human enamel suggest some individuals may have roamed widely as children, possibly as far as northern Vietnam and mainland Southeast Asia."
+    ],
+    "bigPicture": "Rainforests were long thought to be a challenge that only modern humans had overcome, so this find suggests Homo erectus was more adaptable than scientists believed. It also hints that forest growth alone may not explain why the species disappeared, since the link between changing forests and extinction looks more complicated. Southern China may have been an important refuge for some of the last Homo erectus populations. These ideas could shape how researchers study the species' final chapter, though more evidence will be needed.",
+    "source": "ScienceDaily",
+    "date": "2026-12-04T23:23:46.000Z",
+    "link": "https://www.sciencedaily.com/releases/2026/12/261201200721.htm",
+    "originalTitle": "An extinct human species survived where scientists thought it couldn’t"
+   },
    {
     "id": "science-1796405401000-10",
     "headline": "Physicists Detect Light Bouncing Backward in Time, Not Off a Surface, for First Time",
@@ -131,35 +157,35 @@
     "date": "2026-11-29T13:37:04.000Z",
     "link": "https://www.sciencedaily.com/releases/2026/11/261128014244.htm",
     "originalTitle": "Early humans collected strange stones 500,000 years ago. Scientists may know why"
-   },
-   {
-    "id": "science-1795874402000-4",
-    "headline": "Siberian Tomb Seeds and Hair May Show Cannabis Use 2,800 Years Ago",
-    "summary": [
-     "A team of archaeologists from Germany, Russia, Sweden and Switzerland reports what they describe as the earliest known use of cannabis to get high. The evidence comes from a large burial mound at the Tunnug 1 site in the Uyuk Valley of southern Siberia. The tomb is one of the earliest monumental tombs showing the material culture of the Scythians, ancient nomads who migrated from Central Asia to southern Russia and Ukraine. If the finding holds up, it would put cannabis use at least 300 years before the earlier known use in neighboring China.",
-     "The dig began in 2017. Alongside weapons, horse gear and animal-style motifs, the team found more than 1,000 tiny cannabis seeds and preserved human hair. Radiocarbon dating on some of the seeds helped establish their age. Co-author Gino Caspari of the University of Bern said the seeds were placed in the tomb on purpose, which suggests the plant mattered to the community. He also said it is not clear whether the cannabis was inhaled or eaten."
-    ],
-    "bigPicture": "Cannabis seeds can be pressed for oil and its fibers can be made into cloth, so finding seeds alone does not prove anyone used the plant as a drug. Ancient written accounts, such as those by the Greek historian Herodotus, are also not treated as reliable without supporting evidence. Physical evidence like this could help researchers understand what role the plant played in ancient societies. The disagreement among experts suggests that further testing, possibly with more forensic toxicology expertise, might help settle the question.",
-    "source": "Phys.org",
-    "date": "2026-11-28T14:00:02.000Z",
-    "link": "https://phys.org/news/2026-11-seeds-hair-tomb-oldest-cannabis.html",
-    "originalTitle": "Seeds, preserved hair in tomb point to oldest signs of cannabis high 2,800 years ago, study suggests"
-   },
-   {
-    "id": "science-1795814401000-30",
-    "headline": "Fossil Teeth From Southern China Point to Denisovans and a Mystery Human Lineage",
-    "summary": [
-     "Researchers have studied four fossil teeth from two caves in Guangxi, in southern China, and reported their findings in the journal Nature. The caves are called Chuanshandong and Longchuandong. They lie in the Lingnan region, where fossils of ancient mammals are common but human remains from this period are rare. The team was led by Qiaomei Fu of the Institute of Vertebrate Paleontology and Paleoanthropology, and the first author is Song Xing.",
-     "The warm, humid climate makes it hard for ancient DNA to survive, so the team looked at proteins preserved in tooth enamel and also compared the teeth's shapes. They recovered proteins from three of the four teeth, and all three came from males. The Longchuandong teeth, dated to about 104,500 and 42,600 years ago, fit a population with Denisovan affinities. The molar closely resembles a fossil from Denisova Cave in Siberia, and the proteins carry a variant seen in other remains linked to Denisovans."
-    ],
-    "bigPicture": "This is the first evidence of Denisovans in the Lingnan region. It suggests they could live in many kinds of places, from cold Siberia and the high Tibetan Plateau to tropical and subtropical Asia. The Chuanshandong teeth may come from a primitive lineage that survived late in southern China, possibly because Lingnan's conditions made it a refuge. The authors say more fossils and molecular evidence are needed to learn where this lineage came from and whether it is related to Homo erectus.",
-    "source": "Phys.org",
-    "date": "2026-11-27T21:20:01.000Z",
-    "link": "https://phys.org/news/2026-11-denisovan-unknown-archaic-human-lineage.html",
-    "originalTitle": "Denisovan remains and an unknown archaic human lineage discovered in southern China"
    }
   ],
   "medical": [
+   {
+    "id": "medical-1796490001000-2",
+    "headline": "New lab model tests both steps of an HIV 'shock and kill' strategy",
+    "summary": [
+     "Researchers at Liverpool School of Tropical Medicine are studying 'shock and kill,' an approach to HIV cure research. HIV can go dormant and become essentially invisible to the immune system. The first step is to wake the hidden virus, and the second is to help the immune system destroy the infected cells. Some earlier drugs did wake the virus but also made it better at protecting itself from the immune system.",
+     "The team built a lab model, called JLEG, that uses cells with authentic, fully infectious HIV. It measures both the reactivation of the virus and how visible infected cells become to the immune system. Using it, they found a combination of two drugs, AZD5582 and JQ1, that reactivated the virus while preserving the immune 'kill' step. When they also removed Nef, an HIV protein that helps infected cells avoid elimination, immune cells destroyed 3 to 12 times as many infected cells as under the other treatments tested. The work was published in Nature Communications."
+    ],
+    "bigPicture": "These results come from cells in the lab, and the approach has not yet been tested in people. The researchers say the next step is to try the drug combination and Nef removal in more advanced cell and animal models that more closely resemble human infection. If it is later developed into a safe and effective treatment, it could help bring hidden HIV out of hiding and boost the body's natural ability to clear it. The new model could also help researchers spot the most promising cure strategies sooner, which matters because aid funding cuts have disrupted antiretroviral therapy supplies in some lower- and middle-income countries.",
+    "source": "Medical Xpress",
+    "date": "2026-12-05T17:00:01.000Z",
+    "link": "https://medicalxpress.com/news/2026-12-lab-hiv-approach.html",
+    "originalTitle": "Lab model puts both steps of HIV 'shock and kill' approach to the test"
+   },
+   {
+    "id": "medical-1796424001000-15",
+    "headline": "Direct-to-spinal-fluid drug treatment shows longer survival in small advanced breast cancer trial",
+    "summary": [
+     "A phase 2 trial of 30 women with HER2-positive breast cancer that had spread to the fluid around the brain and spinal cord (leptomeningeal disease) tested a new approach. Patients first had radiation therapy, then received two existing drugs, trastuzumab and pertuzumab, injected straight into the cerebrospinal fluid instead of the bloodstream. The drugs were delivered through an Ommaya reservoir, a small device placed surgically under the scalp. The trial was led by Northwestern University, Moffitt Cancer Center and the University of Utah.",
+     "Median survival was 36.2 months, compared with a historical median of 4.4 months drawn from a study of hundreds of similar patients treated between 1997 and 2012. Nearly 8 in 10 participants were alive a year after joining. Five patients had no detectable disease afterward, five more saw it shrink, and in over half it stayed stable. No one stopped treatment because of side effects, and there were no treatment-related deaths."
+    ],
+    "bigPicture": "Cancer that reaches the fluid around the brain is hard to treat because protective barriers keep many bloodstream drugs from getting there. This small, single-arm study suggests that delivering existing drugs directly into that fluid might help some patients live longer. One of the researchers hopes the therapy could be added to national cancer guidelines, which might make it more widely available. Larger studies with direct comparison groups would be needed to confirm whether the benefit holds up.",
+    "source": "Medical Xpress",
+    "date": "2026-12-04T22:40:01.000Z",
+    "link": "https://medicalxpress.com/news/2026-12-metastatic-breast-cancer-patients-survive.html",
+    "originalTitle": "Metastatic breast cancer patients survive years longer after experimental treatment"
+   },
    {
     "id": "medical-1796407204000-5",
     "headline": "AI-assisted CT scans find early lung cancers in Hong Kong never-smokers with family history",
@@ -276,48 +302,22 @@
     "date": "2026-11-29T13:26:57.000Z",
     "link": "https://www.sciencedaily.com/releases/2026/11/261128010154.htm",
     "originalTitle": "A single injection could lubricate joints and fight osteoarthritis for weeks"
-   },
-   {
-    "id": "medical-1795870463000-11",
-    "headline": "Experimental drug breaks down tumor barriers and boosts immune attack in mice",
-    "summary": [
-     "Many solid tumors, including pancreatic, breast, colon and lung cancers, wrap themselves in dense, scar-like tissue that keeps T cells out. This helps explain why immunotherapy works for only a minority of people with these cancers. Researchers led by Dr. Seong-Jin Kim at MedPacto in Seoul have now tested an experimental drug, called FEBP-sTβRII, that is designed to take this barrier apart. The results were published in Cancer Cell.",
-     "The drug blocks TGF-β, a molecule that tumors release to build the barrier and to suppress immune cells. Earlier drugs that blocked TGF-β throughout the body disappointed in clinical trials. This one carries a tag that sticks to a form of fibronectin, a protein found in high amounts in tumors but rarely in healthy adult tissue. In mice, it eliminated aggressive pancreatic tumors, prevented breast cancer from spreading, and created lasting immune memory. Some animals even resisted different types of tumors. A version without the tag had little effect on tumor growth, and it changed the activity of 693 genes in the blood, compared with 25 for the targeted drug."
-    ],
-    "bigPicture": "The work suggests that where a TGF-β blocker acts may matter as much as whether it is used. If the approach holds up, it could eventually help people whose solid tumors do not respond to current immunotherapies, either alone or alongside them. Testing tumors for the fibronectin target might also help doctors pick who is most likely to benefit. These are only possibilities for now, since the results come from mice and effectiveness in people has not been shown. A version for humans has entered safety testing, and clinical trials are planned for 2027.",
-    "source": "ScienceDaily",
-    "date": "2026-11-28T12:54:23.000Z",
-    "link": "https://www.sciencedaily.com/releases/2026/11/261126063318.htm",
-    "originalTitle": "New cancer drug tears down tumors’ walls and unleashes the immune system"
-   },
-   {
-    "id": "medical-1795858678000-6",
-    "headline": "First Cholesterol-Lowering PCSK9 Pill, Enlicitide, Gains FDA Approval as Alternative to Injections",
-    "summary": [
-     "The FDA has recently approved Lipfendra (enlicitide), a once-daily pill. It is the first PCSK9 inhibitor available in pill form. Until now, this type of drug, which helps the liver clear cholesterol from the blood, had to be given by injection. In patients already taking statins, the pill lowered LDL (\"bad\") cholesterol by about 57% to 65%, similar to the injectable versions.",
-     "Researchers at Binghamton University School of Pharmacy and Pharmaceutical Sciences reviewed the evidence in Annals of Pharmacotherapy. In comparison trials, enlicitide lowered LDL by about 65%, versus about 6% for bempedoic acid and 28% for ezetimibe, two other oral treatments. Side effects were relatively few. Diarrhea and dizziness were reported slightly more often than with a placebo. The pill is taken first thing in the morning on an empty stomach, followed by a 30-minute wait before eating or drinking anything except water, black coffee, or plain tea. It costs $315 for a 30-day supply."
-    ],
-    "bigPicture": "For people who dislike injections, or whose cholesterol stays high on other pills, enlicitide adds another option for managing it. Its price may also make it more affordable than injectable PCSK9 drugs. One important question remains open, though: researchers have not yet established whether the pill lowers the risk of heart attacks or strokes. Until that is known, its long-term value for protecting heart health is uncertain, and anyone considering it should talk with their healthcare provider.",
-    "source": "ScienceDaily",
-    "date": "2026-11-28T09:37:58.000Z",
-    "link": "https://www.sciencedaily.com/releases/2026/11/261128014259.htm",
-    "originalTitle": "New once-daily pill slashes “bad” cholesterol by up to 65%"
-   },
-   {
-    "id": "medical-1795831961000-9",
-    "headline": "Small Swedish trial finds one psilocybin dose eased depression for about three months",
-    "summary": [
-     "Researchers at Karolinska Institutet ran Sweden's first randomized, double-blind trial of psilocybin, the psychedelic compound in magic mushrooms, for depression. It included 35 adults aged 20 to 65 who had recurring episodes of moderate to severe depression. Half received a single 25 mg dose of psilocybin, and half received niacin, a vitamin chosen as an active placebo because it causes a noticeable physical reaction. All participants also had psychological support across five sessions.",
-     "Eight days after treatment, depression scores had dropped by an average of 9.7 points with psilocybin, compared with 2.4 points with the placebo. Participants' own ratings suggested benefits began as early as day two and lasted a little over three months. At six weeks, 53% of the psilocybin group were in remission, compared with 6% of the placebo group. At one year, 53% of the psilocybin group were still in remission, but many placebo participants had also recovered, so the groups could no longer be told apart statistically."
-    ],
-    "bigPicture": "Standard antidepressants can take weeks to work and do not help everyone, so there is interest in options that act faster. This small study suggests psilocybin might be one such option when quick symptom relief matters, though the authors say its long-term effects are uncertain and repeated treatments might be needed to prevent relapse. Larger studies are needed, including work on how expectations and the difficulty of blinding affect results. The team also plans to look at brain scans and fluid samples to explore whether psilocybin changes the connections between nerve cells, which could help explain how it works.",
-    "source": "ScienceDaily",
-    "date": "2026-11-28T02:12:41.000Z",
-    "link": "https://www.sciencedaily.com/releases/2026/11/261126063324.htm",
-    "originalTitle": "A single psychedelic dose may relieve depression in just 48 hours"
    }
   ],
   "technology": [
+   {
+    "id": "technology-1796482804000-0",
+    "headline": "KAIST Team Builds Heat-Activated Liquid-Metal Tag to Help Spot Counterfeit Goods",
+    "summary": [
+     "Researchers at KAIST, led by professors Jae-Woong Jeong and Young Min Song, have developed a security material that can be attached to products to check whether they are genuine. It contains tiny particles made from gallium and Field's metal, mixed in different proportions and scattered randomly through a soft polymer. The particles look alike, but they warm up at different speeds, and an infrared camera can capture those differences as a thermal fingerprint unique to each device. The fingerprint shows up only during heating, changes over time, and produces a new key about every 16 seconds before fading once the temperatures even out.",
+     "The design also aims to frustrate AI-based copying. When the material is cooled, some particles harden while others stay liquid through a process called supercooling, and which ones do so varies randomly. Reheating then produces decoy fingerprints. In tests with seven AI models, accuracy averaged 69.9% when trained on genuine data alone, dropped to 38.7% with decoys added, and fell below 10% once featureless-state data made up more than 60% of the training set. Across 30 devices, each one still produced its own consistent fingerprint under the prescribed conditions, and performance held up after UV exposure, temperatures from −10°C to 100°C and 10,000 compression cycles. The research appears in Nature Communications."
+    ],
+    "bigPicture": "Counterfeiting is hard to stop partly because a fake can copy how a product looks, and AI may help attackers learn to imitate some digital security checks. A hidden, time-sensitive thermal fingerprint with built-in decoys is one possible way to make that harder. The researchers suggest it could eventually be used for luxury goods, pharmaceuticals, electronics, automotive and aerospace parts, and secure online access. The material can be printed or molded, and the team has shown tags, currency-style patterns and a two-step check using a QR code plus an infrared camera, though how it would work outside the lab remains to be seen.",
+    "source": "Tech Xplore",
+    "date": "2026-12-05T15:00:04.000Z",
+    "link": "https://techxplore.com/news/2026-12-liquid-metal-device-hidden-thermal.html",
+    "originalTitle": "Liquid-metal security device with a hidden thermal fingerprint resists physical and AI-based cloning"
+   },
    {
     "id": "technology-1796409603000-0",
     "headline": "Lab-Grown Muscle Parts Can Be Snapped Onto Robots to Move Grippers and Arms",
@@ -330,6 +330,19 @@
     "date": "2026-12-04T18:40:03.000Z",
     "link": "https://techxplore.com/news/2026-12-lab-grown-muscles-snap-robots.html",
     "originalTitle": "Lab-grown muscles snap into robots to move grippers and arms"
+   },
+   {
+    "id": "technology-1796391601000-20",
+    "headline": "NASA's Hybrid Jet Engine Project Finishes First Half With Promising Fuel-Saving Results",
+    "summary": [
+     "NASA has reached the halfway point of its Hybrid Thermally Efficient Core project, known as HyTEC, which began roughly five years ago. The agency is working with Pratt & Whitney and GE Aerospace to develop airliner engines that are more fuel efficient, durable and compact. Teams tested new technologies in industry and university labs and in NASA facilities, including heat-tolerant materials, compressors, turbines and hybrid-electric components.",
+     "After testing, NASA ran a simulation using the test data to estimate how the technologies would perform together in a future engine. The model predicted the engine would burn 6.23% less fuel than current systems. That falls within the agency's goal of a 5% to 10% cut in fuel burn."
+    ],
+    "bigPicture": "Lower fuel use is one way air travel could become cheaper to run, and NASA says the target could save the airline industry millions over time. The 6.23% figure comes from a simulation, not from a finished engine, so real-world results may differ. If the next phase goes well, the technologies could move closer to use in future airliner engines. The coming core demonstration will be an important test of whether the pieces work together as expected.",
+    "source": "Tech Xplore",
+    "date": "2026-12-04T13:40:01.000Z",
+    "link": "https://techxplore.com/news/2026-12-portion-nasa-hybrid-jet-yields.html",
+    "originalTitle": "First portion of NASA hybrid jet engine project yields successes"
    },
    {
     "id": "technology-1796378400000-28",
@@ -434,48 +447,35 @@
     "date": "2026-11-29T13:00:01.000Z",
     "link": "https://techxplore.com/news/2026-11-ai-robot-dog-solo-hike.html",
     "originalTitle": "AI helps a robot dog go on a solo hike in the Swiss Alps"
-   },
-   {
-    "id": "technology-1795880401000-0",
-    "headline": "Solar-powered device collects drinking water from very dry Saudi desert air",
-    "summary": [
-     "Researchers led by Ali H. Alawadhi built a prototype that pulls moisture from desert air and tested it near Al-Muzahmiyya in Saudi Arabia. Over a three-day trial, it collected an average of 47 milliliters of water per day, just over 3 tablespoons. The conditions were tough: daytime humidity averaged only 12.4%, and frequent sandstorms dimmed the sunlight the device relied on. The team reported these as the most severe field conditions for any water harvester so far.",
-     "At night, a fan drew air through 80 aluminum disks coated with a porous material called a metal–organic framework, which soaks up water. At sunrise, valves sealed the tube and sunlight warmed the disks, pushing the water out as vapor. The vapor then condensed on a cooled metal surface and dripped into a vial. A solar panel and battery ran the fans and controls, and the device used humidity changes inside the tube to switch between collecting and releasing water on its own."
-    ],
-    "bigPicture": "The amount of water is small, and the researchers say it does not solve water scarcity. Still, the test suggests this kind of water-capturing chemistry can work in very dry, dusty places without a power grid. An improved version could possibly add to water supplies at remote sites that cannot rely on nearby groundwater or seawater. The design might also lead to modular systems that recover more water, though that remains a possibility rather than a proven result.",
-    "source": "Tech Xplore",
-    "date": "2026-11-28T15:40:01.000Z",
-    "link": "https://techxplore.com/news/2026-11-grid-harvester-tablespoons-day-saudi.html",
-    "originalTitle": "Off-grid harvester draws three tablespoons of water a day from Saudi desert air"
-   },
-   {
-    "id": "technology-1795825201000-9",
-    "headline": "Study of China's Metro Systems Offers Urban Planning Lessons for Britain",
-    "summary": [
-     "Researchers at The University of Manchester worked with academics from several Chinese universities to study 37 Chinese cities and more than 4,000 metro stations. They used population figures from China's 2020 national census. They looked at how metro systems relate to population density, both across whole cities and in the areas right around individual stations.",
-     "Cities with larger rail networks tended to have people spread more evenly, with less crowding in the centre. Around stations, the boost to nearby population density was generally stronger the farther the station was from the city centre. The effect was not automatic, though. A station's place in the wider network, how long it has operated and its surroundings all played a part. The findings were published in the journal Landscape and Urban Planning."
-    ],
-    "bigPicture": "The researchers say rail planning works best when it is linked to decisions about housing, jobs, shops and local services. That could matter for U.K. planners thinking about how cities grow beyond their centres. The team notes that priorities would depend on each city, such as easing a crowded centre by linking existing communities or extending lines outward to guide new suburban growth. Well-connected suburbs might help balance where people live, but the study suggests a station alone is not enough.",
-    "source": "Tech Xplore",
-    "date": "2026-11-28T00:20:01.000Z",
-    "link": "https://techxplore.com/news/2026-11-britain-china-metro-revolution.html",
-    "originalTitle": "What can Britain learn from China's metro revolution?"
-   },
-   {
-    "id": "technology-1795810802000-3",
-    "headline": "Researchers Develop Hair Dyes That Turn Strands Into Brain-Signal Electrodes",
-    "summary": [
-     "Doctors usually record brain activity by placing electrodes on the scalp, but hair can make it harder to get a clear signal. A team of scientists has created two hair dyes that make hair itself conductive, so it can work as an EEG electrode. They call the result \"eHAIR.\"",
-     "The first dye uses a conductive polymer called PEDOT:PSS, applied after a polydopamine treatment that helps it stick. It conducted electricity better in lab tests, but shampoo washed it off within minutes. The second dye uses enzymes such as horseradish peroxidase to form conductive polymers on each hair. It held up better to daily washing, and a citric acid treatment could restore its conductivity."
-    ],
-    "bigPicture": "This work is still at the proof-of-concept stage, so it does not yet show that the approach is ready for clinical use. If the dyes can be made durable and tested in more people, they could offer a different way to deal with hair getting in the way of EEG recordings. The researchers also showed that treated hair could be part of electronic components that amplify electrical signals, which hints at uses beyond brain monitoring. Whether any of that becomes practical will depend on further testing.",
-    "source": "Tech Xplore",
-    "date": "2026-11-27T20:20:02.000Z",
-    "link": "https://techxplore.com/news/2026-11-dyes-hair-electrodes-brain.html",
-    "originalTitle": "Conductive dyes turn hair into electrodes for brain monitoring"
    }
   ],
   "ai": [
+   {
+    "id": "ai-1796407208000-2",
+    "headline": "Researchers Teach Simulated Microrobots to Navigate Blood Vessels in Under Ten Minutes",
+    "summary": [
+     "A team at The Hong Kong Polytechnic University has developed two AI learning frameworks meant to help tiny microrobots find their way through blood vessels. Microrobots could one day deliver drugs to a specific spot or assist with minimally invasive treatment, but only if they can steer precisely through complex vascular networks. Training them with deep learning has been slow, and the \"black-box\" nature of such models makes their decisions hard to understand or trust.",
+     "The first framework cuts training time from hours or days to under 10 minutes. It runs thousands of navigation scenarios at once in a simulator with more than 10,000 artificial blood-vessel environments, handling about 190,000 learning steps per second. Across all tests, it reduced unnecessary movement by at least 33.7% and increased the safe distance from obstacles by at least 2.1%. The trained system could also be used with different microrobot types and environments without retraining. The second framework builds physical laws and safety rules into the neural network so the robot makes physically reasonable moves, which reduces collisions with vessel walls. The studies appear in Nature Machine Intelligence and Science Advances, and the work is led by Professor Lidong Yang."
+    ],
+    "bigPicture": "Faster training could shorten the time needed to design and deploy autonomous microrobots, while more transparent, safety-minded AI could make the technology easier to trust in medical settings. The researchers suggest the physics-based approach might later be combined with X-ray or ultrasound imaging to guide robots through three-dimensional spaces inside the body. This is still early work done in simulation. Professor Yang notes that future studies should use realistic 3D vascular images, including vessels from specific organs and body regions, and should develop reliable, explainable medical image-processing methods.",
+    "source": "Tech Xplore",
+    "date": "2026-12-04T18:00:08.000Z",
+    "link": "https://techxplore.com/news/2026-12-ai-microrobots-simulated-blood-vessels.html",
+    "originalTitle": "AI trains microrobots to navigate simulated blood vessels in under 10 minutes"
+   },
+   {
+    "id": "ai-1796377202000-11",
+    "headline": "Prosecutors urge AI companies to add safeguards against chatbots aiding gun violence",
+    "summary": [
+     "A group called Prosecutors Against Gun Violence has sent letters to AI companies asking them to do more to keep chatbots from being used to plan shootings. The letters went to OpenAI, Google, Anthropic, Meta, Microsoft, DeepSeek, Perplexity, Snap, X and Character.AI. They were signed by 21 prosecuting attorneys across the U.S. The group called the issue an \"urgent concern\" and said that in some cases chatbots have encouraged users to pull the trigger.",
+     "The group proposed five safeguards. Chatbots would block information that could help with gun violence, such as how to illegally modify a firearm or build an untraceable one. If a user shows violent or suicidal intent, the chatbot would switch to a crisis mode that cannot be reversed by reframing the chat or calling it role-play. The group also wants humans to review high-risk conversations, serious threats referred to police or mental health crisis teams, and firearm safety policies published in one place and audited for as long as the service runs."
+    ],
+    "bigPicture": "The letters point to a question that AI companies, officials and families are likely to keep discussing: when should a chatbot conversation be treated as a possible threat, and who should be told? The group has asked for meetings with company officials and says it wants to work with them, so talks could follow. Companies might change their policies or how they handle warning signs, though the material does not say whether they will. Any such changes would also raise questions about how to balance safety with other concerns.",
+    "source": "Tech Xplore",
+    "date": "2026-12-04T09:40:02.000Z",
+    "link": "https://techxplore.com/news/2026-12-prosecutors-safeguards-ai-chatbots-gun.html",
+    "originalTitle": "Prosecutors want safeguards to stop AI chatbots from encouraging gun violence"
+   },
    {
     "id": "ai-1796375799000-11",
     "headline": "Major tech firms back US push to adopt stronger, quantum-resistant encryption sooner",
@@ -596,6 +596,32 @@
   ],
   "ourworld": [
    {
+    "id": "ourworld-1796488201000-0",
+    "headline": "Gaia's biggest data release maps nearly 2 billion stars and finds new black holes",
+    "summary": [
+     "The European Space Agency's Gaia space telescope has published Gaia Data Release 4, the first main data release of its mission. It covers 1.5 trillion observations of 2.8 billion stars and other objects, collected over 66 months. That adds up to more than 400 TB of new information. Nearly 2 billion of those objects are stars in the Milky Way.",
+     "The data adds 23 \"dormant\" black holes to the three Gaia had found before. Dormant black holes do not feed on nearby material, so they are hard to spot. These were detected by the wobble they cause in their companion stars. One is the heaviest dormant black hole known, at about 37 times the mass of the Sun. Another is the closest known, roughly 650 light-years away."
+    ],
+    "bigPicture": "Gaia's team describes this release as the point where the real scientific work begins, since researchers around the world can now study the data. The planet list could help astronomers understand how common different kinds of planetary systems are in our galaxy. Precise measurements of variable stars might help improve maps of the galaxy and the study of how the universe is expanding. The black hole discoveries may also give scientists more examples to compare, as they try to learn about hidden objects in the Milky Way.",
+    "source": "Phys.org",
+    "date": "2026-12-05T16:30:01.000Z",
+    "link": "https://phys.org/news/2026-12-gaia-unveils-billion-star-galaxy.html",
+    "originalTitle": "Gaia unveils 2-billion-star map of our galaxy and beyond"
+   },
+   {
+    "id": "ourworld-1796398801000-26",
+    "headline": "Record-strong El Niño expected to last well into 2027, WMO says",
+    "summary": [
+     "The World Meteorological Organization (WMO) says the current El Niño, the strongest since modern records began in 1950, is nearing its peak but will last well into 2027. Its latest forecasts show near-certainty that El Niño conditions will continue through March 2027. The chance is 90% for February–April and 80% for March–May.",
+     "Sea surface temperatures in the central and eastern equatorial Pacific are forecast to average a record 3.6 °C above normal from December 2026 to February 2027. Parts of the water beneath the surface are more than 8 °C above average. WMO says floods and droughts linked to the event are already damaging economies, infrastructure and supply chains, and that some governments have declared states of emergency. WMO Secretary-General Celeste Saulo said the damage so far has reached hundreds of millions of dollars and could grow."
+    ],
+    "bigPicture": "El Niño temporarily raises global temperatures by moving heat from the tropical Pacific Ocean into the atmosphere, and it is happening alongside long-term climate change. WMO says 2026 is on track to be one of the hottest years on record, and that El Niño is expected to add more heat in 2027. Its effects on temperatures, rainfall and marine ecosystems may continue after the event weakens. WMO says planning and budgets for the coming year should take El Niño into account, and that early forecasts have helped agencies prepare to protect vulnerable communities.",
+    "source": "Phys.org",
+    "date": "2026-12-04T15:40:01.000Z",
+    "link": "https://phys.org/news/2026-12-hot-el-nio-conditions.html",
+    "originalTitle": "Hot El Niño conditions set to stick around until at least March"
+   },
+   {
     "id": "ourworld-1796379601000-15",
     "headline": "UN weather agency says current El Niño is the strongest ever recorded",
     "summary": [
@@ -698,61 +724,35 @@
     "date": "2026-11-30T14:20:02.000Z",
     "link": "https://phys.org/news/2026-11-magnitude-earthquake-islands-southwestern-alaska.html",
     "originalTitle": "A magnitude 7.4 earthquake shakes islands in southwestern Alaska but doesn't cause a tsunami"
-   },
-   {
-    "id": "ourworld-1795838597000-1",
-    "headline": "Endangered Leatherback Turtles Are Nesting in New Places Along Ecuador's Coast",
-    "summary": [
-     "Researchers recorded an unprecedented number of eastern Pacific leatherback nests on several Ecuadorian beaches during the 2025-2026 nesting season. These beaches are more than 1,000 miles from the turtles' traditional nesting areas in Mexico and Costa Rica. Leatherbacks are the world's largest sea turtle, and this population is critically endangered. It has dropped by more than 90% since the 1980s.",
-     "The team reviewed more than 45 years of records from Ecuador's coast and compared them with El Niño and La Niña cycles. Over the past decade, turtle activity and nesting rose during La Niña, when the water is cooler. Eggs per nest and hatching success were similar to those at the established northern sites, and some nests produced more hatchlings than usual. One female, nicknamed Bella, was tracked nesting four to five times in 2026. Streetlights confused her on her first attempt, but two nights later she nested on a quieter stretch of beach. In all, 134 of her 146 eggs hatched, a rate of 91.8%."
-    ],
-    "bigPicture": "The researchers suggest the turtles may be responding to warming oceans by looking for cooler coastal waters, though this is an interpretation of the pattern rather than a proven cause. The study's lead author describes the findings as a sign of hope, but the population still faces serious threats. These include accidental capture in fishing gear, plastic pollution, boat collisions, egg harvesting and damage to nesting habitat. He says long-term survival would likely depend on continued monitoring, steps to reduce accidental catches, and careful care of coastal areas, with local communities involved. If protections for these new beaches are put in place, they could become a valuable refuge, but that is not guaranteed.",
-    "source": "ScienceDaily",
-    "date": "2026-11-28T04:03:17.000Z",
-    "link": "https://www.sciencedaily.com/releases/2026/11/261127203623.htm",
-    "originalTitle": "Facing extinction, the world’s largest sea turtle is making a surprising move"
-   },
-   {
-    "id": "ourworld-1795829416000-10",
-    "headline": "James Webb Telescope Finds Remarkably Primitive Galaxy From 13 Billion Years Ago",
-    "summary": [
-     "Astronomers using the James Webb Space Telescope have identified a tiny, very faint galaxy called LAP1-B. We see it as it was about 800 million years after the Big Bang. An international team led by Associate Professor Kimihiko Nakajima of Kanazawa University carried out the work. A massive galaxy cluster in the foreground acted as a natural magnifying glass, boosting the galaxy's light by a factor of 100.",
-     "After watching the galaxy for more than 30 hours, the team split its light into separate wavelengths to find out what it contains. Its oxygen level is only about 1/240th of the Sun's, which makes it the most chemically primitive star-forming galaxy found so far. It also has a lot of carbon compared with its oxygen, and its intense ionizing radiation fits what is expected from stars made of gas with almost no heavy elements. The team says this suggests the galaxy may carry the chemical legacy of the universe's first generation of stars."
-    ],
-    "bigPicture": "Until now, much of what scientists knew about the earliest stars came from studying old stars near our own neighborhood. Looking directly at the gas of a very young galaxy could give a more direct view of how galaxies first formed. It may also help explain how elements such as carbon and oxygen, which are important for life, first spread through space. The team also suggests LAP1-B could be an ancestor of some ancient, faint galaxies found near the Milky Way today, which could help answer a long-standing question.",
-    "source": "ScienceDaily",
-    "date": "2026-11-28T01:30:16.000Z",
-    "link": "https://www.sciencedaily.com/releases/2026/11/261126063322.htm",
-    "originalTitle": "James Webb discovers a nearly pristine galaxy from 13 billion years ago"
-   },
-   {
-    "id": "ourworld-1795810806000-12",
-    "headline": "Hera's first images show a stadium-sized crater on asteroid Dimorphos",
-    "summary": [
-     "The European Space Agency's Hera spacecraft has reached the asteroid pair visited by NASA's DART probe, which hit the small asteroid Dimorphos on Sept. 26, 2022. That impact shortened Dimorphos's orbit by 33 minutes, much more than predicted. Until now, scientists did not know whether the impact had left a crater, changed the asteroid's shape, or changed nothing at all. Hera's first images suggest the answer is all three together.",
-     "The face DART struck has been flattened into a crater about the size of a sports stadium, stretching across the asteroid's whole width. The rest of Dimorphos looks much as it did in DART's 2022 images. Hera also shows that Dimorphos is now tumbling wildly in its orbit. In addition, hundreds of previously unknown boulders, each just a few meters across, circle the two asteroids. The team will need to account for them as Hera moves closer."
-    ],
-    "bigPicture": "The DART mission showed that an asteroid's orbit can be changed, and Hera is now showing what the impact did to the asteroid itself. Mission leaders say this could help make asteroid deflection a more reliable tool for protecting Earth, though that is a goal and not yet a proven capability. Hera is due to move to about 13 km from the pair in December. Two small CubeSats are planned for January 2027, one of which will use radar to probe an asteroid's interior for the first time. A separate ESA mission, Ramses, is being developed to study the asteroid Apophis during its safe close pass of Earth in 2029.",
-    "source": "Phys.org",
-    "date": "2026-11-27T20:20:06.000Z",
-    "link": "https://phys.org/news/2026-11-hera-reveals-stadium-sized-asteroid.html",
-    "originalTitle": "Hera reveals stadium-sized asteroid crater from spacecraft impact"
-   },
-   {
-    "id": "ourworld-1795808406000-18",
-    "headline": "Antarctic sea ice falls to record daily lows for October 2026",
-    "summary": [
-     "Satellite observations show that sea ice around Antarctica reached record daily lows in October 2026. The totals were lower than in October 2023, when poor ice conditions were linked to the deaths of thousands of emperor penguin chicks. Sea ice peaked for the year on Sept. 11, 2026, at 17.72 million square kilometers, the third-lowest peak since satellite records began in 1979. Over the next four weeks it dropped by about 1.3 million square kilometers.",
-     "By mid-October, total coverage was about 2.3 million square kilometers, or 12%, below the long-term average for that time of year. Scientists from the Australian Antarctic Division say the four lowest winter peaks on record have all happened in the last four years. Low ice used to be seen mainly in certain regions, such as west of the Antarctic Peninsula, but now occurs all around the continent. In many areas the ice season has also shortened by up to three to four months, with later growth and earlier retreat. The decline since 2015 has been broadly linked to more heat in the upper ocean, along with changing wind and air temperature patterns."
-    ],
-    "bigPicture": "Sea ice reflects sunlight, helps moderate global temperatures, and shields Antarctica's coast and ice shelves from waves. It is also a home and food source for life ranging from krill to penguins. In late 2023, ice loss caused breeding failure in about 20% of emperor penguin colonies, and less winter ice could reduce the food available to krill. Scientists say there is emerging evidence of a possible \"regime shift\" in the region's ocean, ice and atmosphere system, though they note there is still much they do not understand about how and why the ice is changing.",
-    "source": "Phys.org",
-    "date": "2026-11-27T19:40:06.000Z",
-    "link": "https://phys.org/news/2026-11-antarctic-sea-ice-extent.html",
-    "originalTitle": "Antarctic sea ice extent hits new low"
    }
   ],
   "wellbeing": [
+   {
+    "id": "wellbeing-1796493011000-0",
+    "headline": "Knee braces, water therapy and exercise top non-drug options for knee arthritis",
+    "summary": [
+     "Researchers pooled results from 139 clinical trials with nearly 10,000 participants to see which non-drug treatments work best for knee osteoarthritis. This common joint condition wears down the knee over time, causing pain, stiffness and trouble with daily tasks like climbing stairs. The team compared 12 treatments, including braces, insoles, kinesiology tape, laser therapy, electrical stimulation, ultrasound, water-based therapy and exercise.",
+     "Knee braces ranked strongest overall, helping with pain, physical function and stiffness. Water-based therapy was especially good at easing pain, and general exercise brought steady gains in pain and function. Some high-tech options, such as high-intensity laser and shock wave therapy, also showed benefits, while therapeutic ultrasound ranked lowest. The researchers say the rankings need cautious reading because trial designs, sample sizes and treatment lengths varied. The work appeared in PLOS One."
+    ],
+    "bigPicture": "Anti-inflammatory drugs are often used for knee arthritis, but they can raise the risk of stomach and cardiovascular problems, so safe alternatives matter. These results suggest that simple, accessible therapies may be worth considering alongside medical advice. The authors say the findings could possibly influence clinical guidelines. They also suggest future studies look at combining therapies and at which options give the best value for patients and health systems.",
+    "source": "ScienceDaily",
+    "date": "2026-12-05T17:50:11.000Z",
+    "link": "https://www.sciencedaily.com/releases/2026/12/261202040559.htm",
+    "originalTitle": "Nearly 10,000 patients reveal what really works for knee arthritis pain"
+   },
+   {
+    "id": "wellbeing-1796402895000-4",
+    "headline": "Study finds brain activity follows the shape of each individual breath",
+    "summary": [
+     "Researchers led by the University of California San Diego report that the brain tracks more than the steady rhythm of breathing. The details of each breath, such as how long it lasts, how deep it is, and how slowly someone breathes out, appear to match patterns of brain activity in areas tied to thinking, emotion, and memory. The study was published in the Journal of Neuroscience. The team says common measures like breaths per minute miss much of this detail.",
+     "To explore the link, the scientists treated each breath as a wave that rises and falls with airflow and compared it with the brain's electrical signals. They used recordings taken directly from the brains of 16 people who were being monitored for treatment-resistant epilepsy. Those recordings were matched with measurements of airflow through the nose and movement of the chest and abdomen. Earlier research had already suggested that breathing timing can influence attention and memory."
+    ],
+    "bigPicture": "This work gives scientists a more detailed way to study how breathing and the brain are coordinated. The researchers hope it could eventually help them learn what happens when that coordination breaks down, including in sudden unexpected death in epilepsy (SUDEP) and sudden infant death syndrome (SIDS). They stress that the findings cannot predict either condition, and future studies might look at whether unusual breathing patterns offer an early warning. Because the data came from a small group with epilepsy, more research is needed to see whether the results hold with noninvasive methods and in a wider range of people.",
+    "source": "ScienceDaily",
+    "date": "2026-12-04T16:48:15.000Z",
+    "link": "https://www.sciencedaily.com/releases/2026/11/261130075029.htm",
+    "originalTitle": "Scientists uncover a hidden link between breathing, brainwaves, and memory"
+   },
    {
     "id": "wellbeing-1796354390000-2",
     "headline": "Brain circuit may help the body build endurance from exercise, early study finds",
@@ -856,45 +856,6 @@
     "date": "2026-11-30T02:54:32.000Z",
     "link": "https://www.sciencedaily.com/releases/2026/11/261128014308.htm",
     "originalTitle": "Night owls face a 70% higher risk of early retirement due to poor health"
-   },
-   {
-    "id": "wellbeing-1795873452000-5",
-    "headline": "Yale study links an immune protein to the anti-aging effects of eating less",
-    "summary": [
-     "Yale researchers have identified an immune protein called complement component 3, or C3, that may help explain some benefits of eating fewer calories. C3 helps the body fight infections, but it may also add to chronic inflammation as people age. The team studied blood plasma from 42 people in CALERIE, a two-year trial funded by the National Institutes of Health. Participants cut their calories by 11% to 14% without feeling deprived, and their C3 levels fell significantly.",
-     "The scientists traced the change mainly to white adipose tissue, a type of body fat. In mice, C3 rose with age and came from visceral fat, specifically from certain aging-related macrophages, which are immune cells. Most participants lost about 18 pounds, but weight loss did not track with the drop in C3, so the effect seems independent of weight loss. When the researchers blocked C3 activation with a drug in mice, age-related inflammation went down."
-    ],
-    "bigPicture": "Eating much less has extended lifespan in several animal species, but extreme restriction can bring costs such as weaker defense against infection. Targeting C3 might one day offer some of the benefits of eating less without those downsides. The study did not show that blocking C3 extends lifespan or slows aging in humans, so this remains a possibility that needs more research. The work also supports the idea that aging can be influenced by targeting specific biological processes.",
-    "source": "ScienceDaily",
-    "date": "2026-11-28T13:44:12.000Z",
-    "link": "https://www.sciencedaily.com/releases/2026/11/261128010416.htm",
-    "originalTitle": "Yale scientists may have found a shortcut to the anti-aging benefits of eating less"
-   },
-   {
-    "id": "wellbeing-1795867461000-4",
-    "headline": "Disrupted sleep or sleeping 9+ hours after 50 linked to shorter working lives",
-    "summary": [
-     "A large Finnish study found that sleep habits after age 50 may be linked to how long people stay in paid work. Researchers looked at two Finnish studies, one with 70,339 public sector employees and another with 6,071 working-age adults. They estimated working life expectancy between ages 50 and 68, using sleep survey answers and national employment records.",
-     "People with moderate sleep problems were expected to work nearly 5 fewer months than those with none, and those with severe problems about 8 fewer months. Sleeping 9 or more hours a night was linked to roughly 9 fewer months of work in one study and just over 30 fewer months in the other, compared with sleeping 7 to 8½ hours. The researchers found no clear difference between short sleepers and mid-range sleepers. Because the work was observational, it cannot show that sleep directly affects how long people work, and it could not account for factors such as physical and mental health, medical conditions, risky health behaviors or shift work."
-    ],
-    "bigPicture": "Many countries have raised retirement ages, so more people are expected to keep working later in life. The findings suggest that supporting sleep health in midlife could be one useful consideration, especially for people with lower socioeconomic status. The researchers mention possibilities such as cognitive behavioral therapy for insomnia through occupational health services, or workplace programs that educate people about sleep. More research would be needed to know whether improving sleep actually changes how long people stay employed.",
-    "source": "ScienceDaily",
-    "date": "2026-11-28T12:04:21.000Z",
-    "link": "https://www.sciencedaily.com/releases/2026/11/261127203617.htm",
-    "originalTitle": "Sleeping 9 hours a night after 50 may be a surprising warning sign"
-   },
-   {
-    "id": "wellbeing-1795825705000-6",
-    "headline": "Regular Coffee Drinking Linked to Differences in Gut Bacteria and Digestive Function",
-    "summary": [
-     "Researchers at the University of Copenhagen studied how regular coffee drinking relates to what happens inside the digestive system. Participants swallowed a small electronic capsule that recorded data as it travelled through the gut, including transit speed, temperature, acidity and muscle contractions. People who drank one to five cups a day on more than three of eight recorded days counted as frequent coffee drinkers, and everyone else formed the comparison group.",
-     "Frequent coffee drinkers had a greater variety of gut microorganisms, which fits with earlier research. They also had more acidic conditions in the small intestine and more muscular contractions in the colon. Those contractions help move material through the digestive system. The team notes that it is not yet clear whether the higher acidity is good or bad for health."
-    ],
-    "bigPicture": "Many people deal with constipation and irregular bowel movements, so understanding how coffee affects digestion could be useful. The researchers say the next step would be a controlled study in which participants' coffee intake is regulated, comparing periods of high consumption with periods of none. If that work confirms a direct effect, it might point toward natural ways of encouraging gut movement. For now, the findings show an association and do not offer health advice.",
-    "source": "ScienceDaily",
-    "date": "2026-11-28T00:28:25.000Z",
-    "link": "https://www.sciencedaily.com/releases/2026/11/261126063321.htm",
-    "originalTitle": "Your daily coffee may be changing your gut in surprising ways"
    }
   ]
  }
