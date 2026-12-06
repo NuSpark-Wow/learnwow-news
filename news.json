@@ -1,7 +1,33 @@
 {
- "updated": "2026-12-05T18:44:05.088Z",
+ "updated": "2026-12-06T18:39:08.159Z",
  "categories": {
   "science": [
+   {
+    "id": "science-1796542475000-7",
+    "headline": "Could the Force Inside Atoms Also Explain the Universe's Accelerating Expansion?",
+    "summary": [
+     "For almost 30 years, physicists have been trying to explain why the universe's expansion is speeding up. The effect is credited to dark energy, which makes up roughly 70 percent of the universe's total energy but remains poorly understood. Many proposed explanations rely on new particles or fields, and none of these has been detected in experiments.",
+     "Researchers at the University of British Columbia and the University of Sheffield now suggest a different route. Their idea, published in the Astrophysical Journal, draws on quantum chromodynamics, the established theory of the strong nuclear force that binds quarks into protons and neutrons. In this picture, the quantum vacuum has structural features that change their response as the universe expands, and the resulting energy shift could be enough to drive acceleration without any new particles."
+    ],
+    "bigPicture": "Dark energy is one of the biggest open questions in cosmology, so an explanation based on physics we already know would be a notable step. This work is still theoretical, and it is a promising direction rather than a settled answer. The researchers plan to refine their calculations and test the model against new data from future space telescopes. Those instruments are expected to map the universe's expansion history in much greater detail, which might help show whether this idea holds up.",
+    "source": "ScienceDaily",
+    "date": "2026-12-06T07:34:35.000Z",
+    "link": "https://www.sciencedaily.com/releases/2026/12/261201005902.htm",
+    "originalTitle": "The same physics that holds matter together could be driving the universe apart"
+   },
+   {
+    "id": "science-1796489391000-17",
+    "headline": "CT scans reveal the secret code of a 400-year-old shipwreck padlock",
+    "summary": [
+     "Researchers in Wales have worked out the combination of a brass padlock that has stayed locked since a ship was wrecked in 1583. Specialists from Museum Wales and Cardiff University used high-resolution CT scans to look inside the lock. They built a 3D picture of its inner mechanism and saw how the notches lined up with the letters. This showed them the four-letter code, ANCE, without harming the object.",
+     "The padlock belongs to the Ann Francis treasure hoard. The ship was returning from Spain on December 28, 1583, when a storm drove it onto Margam Beach near Port Talbot. Metal detectorist Peter Hughes recovered most of the hoard between 1996 and 2017, after dredging and storms exposed it. The lock's dials still turned easily when he found it. It is now on display at the National Waterfront Museum in Swansea as part of the exhibition Tides of Treasure, which runs until September 2027."
+    ],
+    "bigPicture": "The lock was found near Spanish silver coins and two coin weights, so researchers suspect it once secured a small chest holding valuables. The chest might also have held items that have since decayed, such as documents or textiles. Why the owner chose the code ANCE is still unknown, and the curator wonders whether it meant something to them. The work also shows that a scanning method normally used to study bones can be applied to fragile historic objects, which might help museums examine other artifacts without damaging them.",
+    "source": "ScienceDaily",
+    "date": "2026-12-05T16:49:51.000Z",
+    "link": "https://www.sciencedaily.com/releases/2026/12/261201005910.htm",
+    "originalTitle": "Scientists finally crack the secret code of a 400-year-old shipwreck lock"
+   },
    {
     "id": "science-1796448090000-10",
     "headline": "Two Tiny 40,000-Year-Old Ivory Birds Found in German Cave",
@@ -131,35 +157,35 @@
     "date": "2026-11-30T01:02:24.000Z",
     "link": "https://www.sciencedaily.com/releases/2026/11/261128014306.htm",
     "originalTitle": "Scientists discover something unexpected in 1,000-year-old melon seeds"
-   },
-   {
-    "id": "science-1795970401000-1",
-    "headline": "Bumblebee workers living alone outlast nestmates, lasting about three times as long",
-    "summary": [
-     "Earlier experiments found that ant and honeybee workers die sooner when they are separated from their nestmates. A new laboratory study found that buff-tailed bumblebees do the opposite. Workers given a box of their own typically lived about three times as long as workers that stayed in the nest.",
-     "Researchers at the University of East Anglia, led by Liliana Fischer, tagged newly emerged workers in four colonies. They gave every other bee a private box and returned the rest to the nest. All of the bees had plenty of pollen and artificial nectar. The median life span was about 130 days for the bees in boxes and just over 40 days for the nestmates whose deaths the team could date."
-    ],
-    "bigPicture": "The researchers suggest that buff-tailed workers have more chances than ant and honeybee workers to raise young of their own, sometimes away from the home nest. Over many generations, that may have favored bumblebees able to survive alone. They also note that living apart might spare a worker from aggressive interactions over egg-laying in older colonies. These are possible explanations rather than settled facts. The study shows that how social isolation affects an insect can differ a lot from one species to another.",
-    "source": "Phys.org",
-    "date": "2026-11-29T16:40:01.000Z",
-    "link": "https://phys.org/news/2026-11-bumblebee-workers-housed-longer-nestmates.html",
-    "originalTitle": "Bumblebee workers housed alone lived three times longer than their nestmates"
-   },
-   {
-    "id": "science-1795959424000-4",
-    "headline": "Ancient Souvenirs: Early Humans May Have Kept Special Objects to Hold Memories",
-    "summary": [
-     "Researchers at Tel Aviv University propose that people living around 500,000 years ago collected unusual objects as personal keepsakes. Sites in Israel have yielded colorful pebbles, fossils and old flint tools that seem to have had no practical use. The team suggests these items served as reminders of experiences or places. The work was published in the journal Evolutionary Anthropology.",
-     "At Qesem Cave, small colorful pebbles had been carried in from other locations. In the Sakhnin Valley, handaxes were made from flint containing fossils or distinctive features, and some were shaped so those features stayed visible and touchable at the center. Other flint tools, found at Revadim, Jaljulia and Qesem Cave, had been picked up after age had already changed their surfaces. The researchers think those signs of age may have made them valuable."
-    ],
-    "bigPicture": "The authors stress that this is a hypothesis, and the finds do not prove that every odd pebble, fossil or tool was kept as a souvenir. If the idea holds up, it could mean that simple keepsakes helped shape autobiographical memory, the ability to link life events into a personal story. That would suggest that everyday habits, like bringing home a shell from the beach, may connect to very old parts of how humans form identity and trust. Further research across archaeology, psychology and neuroscience could test whether this link is real.",
-    "source": "ScienceDaily",
-    "date": "2026-11-29T13:37:04.000Z",
-    "link": "https://www.sciencedaily.com/releases/2026/11/261128014244.htm",
-    "originalTitle": "Early humans collected strange stones 500,000 years ago. Scientists may know why"
    }
   ],
   "medical": [
+   {
+    "id": "medical-1796560314000-2",
+    "headline": "Shared DNA-folding mechanism found behind mutations in about one in five cancers",
+    "summary": [
+     "Researchers at Weill Cornell Medicine have identified a common way that a family of genetic mutations may drive tumor growth. These mutations affect the BAF complex, a group of proteins that helps control gene activity in the cell nucleus. They turn up in about 20% of human cancers, including lymphoma, breast, ovarian and liver cancer. The study was published in Nature.",
+     "The team found that when the BAF complex stops working properly, a regulatory protein called CTCF can reach many more places on the DNA. It attaches to thousands of extra locations and reshapes the loops and folds that give the genome its three-dimensional form. That shift disrupts how genes interact with the elements that control them, and cells begin dividing faster. In an animal model, removing CTCF reversed these harmful effects. Removing either of two partner protein complexes, PBAF or ISWI, also prevented the changes."
+    ],
+    "bigPicture": "Scientists had struggled to explain how the same kind of mutation could promote cancer in such different tissues, and this work offers one shared explanation. CTCF, PBAF and ISWI are now candidate targets for future treatments of cancers with BAF mutations. The research is still at an early stage, using animal and cellular models along with patient data, so it is not yet a treatment. The senior researcher says the team is studying the process further and hopes to eventually find a drug that blocks it.",
+    "source": "ScienceDaily",
+    "date": "2026-12-06T12:31:54.000Z",
+    "link": "https://www.sciencedaily.com/releases/2026/11/261130075014.htm",
+    "originalTitle": "One in five cancers may share the same hidden weakness"
+   },
+   {
+    "id": "medical-1796520603000-4",
+    "headline": "FDA Gives Breakthrough Status to Test Matching Children's Cancer Drugs to Their Own Tumor Cells",
+    "summary": [
+     "The U.S. Food and Drug Administration has given breakthrough device designation to xDRIVE, a system from First Ascent Biomedical. It is based on technology developed by scientists at Florida International University and licensed to the company. The FDA uses this designation for devices that may help treat or diagnose life-threatening diseases, and it is meant to speed their path to patients. This is the first such designation covering a proposed use across all pediatric cancer types, including solid tumors and blood cancers.",
+     "The system is meant for children whose cancer has come back or has not responded to treatment. It combines genetic information about the tumor with tests of more than 150 FDA-approved drugs on the child's own cancer cells. The goal is to give doctors a list of promising treatment options within days. An expanded study of about 100 children is showing encouraging early results, and a paper on the outcomes is being prepared. An earlier feasibility study appeared in Nature Medicine in spring 2024, and the material describes two patients who did well after study-guided treatment."
+    ],
+    "bigPicture": "Few cancer drugs are developed and tested specifically for children, so doctors often have limited guidance when a child's cancer returns. If the full study results hold up, tests like this could help doctors choose among existing drugs with less guesswork. The designation is meant to speed the path to patients, but it does not mean the system is approved, and the full results have not yet been published. Whether insurance would cover such testing and the medicines it identifies is something the company says it hopes for, not something already in place.",
+    "source": "Medical Xpress",
+    "date": "2026-12-06T01:30:03.000Z",
+    "link": "https://medicalxpress.com/news/2026-12-fda-grants-breakthrough-device-technology.html",
+    "originalTitle": "FDA grants breakthrough device designation to technology that tests cancer drugs on a child's own cancer cells"
+   },
    {
     "id": "medical-1796490001000-2",
     "headline": "New lab model tests both steps of an HIV 'shock and kill' strategy",
@@ -289,22 +315,22 @@
     "date": "2026-11-30T10:59:10.000Z",
     "link": "https://www.sciencedaily.com/releases/2026/11/261130004232.htm",
     "originalTitle": "New pill lowers stubborn high blood pressure and may protect the kidneys"
-   },
-   {
-    "id": "medical-1795958817000-0",
-    "headline": "Injectable gel could lubricate arthritic joints and release medicine for weeks",
-    "summary": [
-     "Researchers at the University at Buffalo have developed a gel that is injected as a liquid and turns into a slippery, semisolid gel once it reaches body temperature. Inside the joint, it acts as a reservoir that slowly releases medication over several weeks instead of all at once. The gel also works as a viscosupplement, meaning it may help improve lubrication in joints damaged by osteoarthritis.",
-     "Osteoarthritis is a leading cause of chronic pain and disability worldwide. It involves the gradual breakdown of cartilage and other joint tissues. Current injections, such as pain relievers, corticosteroids and viscosupplements, usually give only temporary benefits and do little to slow the disease. Many drugs are cleared quickly from the joint's natural fluid, and some dissolve poorly in water. The new gel holds tiny drug carriers called nanocarriers, which can carry large amounts of such hard-to-dissolve medicines. The team tested the platform with a compound that activates SIRT6, a protein involved in inflammation, cellular aging, DNA repair and metabolism."
-    ],
-    "bigPicture": "Osteoarthritis treatments that go directly into the joint tend to wear off, so a gel that stays in place and releases medicine over weeks could, in principle, mean fewer injections and fewer side effects from drugs spreading through the body. Because the gel can carry different poorly soluble drugs, it might be used with medicines aimed at slowing the disease, such as those targeting inflammation and aging cells. The developers also suggest it could be adapted for other conditions, including injury-related osteoarthritis, spinal disc degeneration and rotator cuff problems. For now, these are possibilities that depend on future studies in people.",
-    "source": "ScienceDaily",
-    "date": "2026-11-29T13:26:57.000Z",
-    "link": "https://www.sciencedaily.com/releases/2026/11/261128010154.htm",
-    "originalTitle": "A single injection could lubricate joints and fight osteoarthritis for weeks"
    }
   ],
   "technology": [
+   {
+    "id": "technology-1796510315000-0",
+    "headline": "MIT study links data center electricity use to hundreds of premature deaths",
+    "summary": [
+     "Researchers at MIT estimate that air pollution from the electricity used by U.S. data centers contributed to about 650 premature deaths in 2023. Of those, 513 were tied to fine particulate matter and 137 to smog. The team says this is roughly 5.3 percent of all premature deaths linked to electricity production in the country. The findings were published in Environmental Research Letters.",
+     "The places with the highest estimated death rates were not the places using the most power. Iowa, Nevada, South Dakota, and Kansas had the highest rates, while northern Virginia and Texas accounted for much of the electricity demand. Death rates in Virginia and Texas were only about half those of most Midwestern states. The researchers say the electrical grid is interconnected, so power for a data center in one state may come from plants in another region, such as older plants in the Ohio Valley. Weather patterns can carry pollution downwind, and ammonia from fertilizer in farming states may also play a role in how fine particles form."
+    ],
+    "bigPicture": "The study suggests that the health effects of data centers may reach far beyond the neighborhoods that host them. That could matter to planners who decide where to build new facilities and how to run them, since the same amount of electricity may have different health costs depending on which power plants respond. The researchers note that data center growth is continuing quickly, so the real figures may now be higher than those for 2023. Studies like this could help communities and decision-makers weigh health impacts alongside other factors, though that remains a possibility rather than a certainty.",
+    "source": "ScienceDaily",
+    "date": "2026-12-05T22:38:35.000Z",
+    "link": "https://www.sciencedaily.com/releases/2026/11/261130075012.htm",
+    "originalTitle": "MIT scientists reveal the hidden death toll of America’s data centers"
+   },
    {
     "id": "technology-1796482804000-0",
     "headline": "KAIST Team Builds Heat-Activated Liquid-Metal Tag to Help Spot Counterfeit Goods",
@@ -317,6 +343,19 @@
     "date": "2026-12-05T15:00:04.000Z",
     "link": "https://techxplore.com/news/2026-12-liquid-metal-device-hidden-thermal.html",
     "originalTitle": "Liquid-metal security device with a hidden thermal fingerprint resists physical and AI-based cloning"
+   },
+   {
+    "id": "technology-1796470802000-2",
+    "headline": "Quantum Computing Warning From U.S. Officials Sends Bitcoin Below $50,000 for First Time in Three Years",
+    "summary": [
+     "Bitcoin and other cryptocurrencies dropped sharply this week after the National Security Agency warned that some of the math protecting online data may not stay secure forever. The agency said AI models from OpenAI and Anthropic found weak spots in parts of that math. On Friday afternoon, bitcoin fell 8.1% to $48,260, its first dip under $50,000 in three years. It had been above $59,000 on Wednesday and around $97,000 earlier this year.",
+     "The NSA's concern is that a powerful enough quantum computer could break the cryptography much of the internet relies on, including the type bitcoin uses to verify transactions. The agency urged a faster move to newer methods built to resist quantum attacks. Federal officials also said the findings do not pose an immediate, widespread threat, and the NSA has not named bitcoin's cryptography as vulnerable. Even so, the warning has raised worries about bitcoin's long-term security."
+    ],
+    "bigPicture": "Bitcoin has no central authority, so a major security upgrade would need a coordinated global effort. Developers have already suggested changes, including requiring people to move holdings from older cryptographic methods into safer wallets or risk having them frozen. If bitcoin's protections were ever broken, stolen coins could not be reversed, which is why even longtime supporters say preparation should speed up. This episode could push more attention toward quantum-resistant security, both for cryptocurrencies and for other parts of the internet.",
+    "source": "Tech Xplore",
+    "date": "2026-12-05T11:40:02.000Z",
+    "link": "https://techxplore.com/news/2026-12-cybersecurity-bitcoin-cryptocurrencies-sharply.html",
+    "originalTitle": "Why a cybersecurity scare sent bitcoin and other cryptocurrencies down sharply"
    },
    {
     "id": "technology-1796409603000-0",
@@ -434,22 +473,22 @@
     "date": "2026-11-30T18:59:38.000Z",
     "link": "https://techxplore.com/news/2026-11-wolf-robot-natural-motions-reveal.html",
     "originalTitle": "Bringing out the wolf in a robot: Natural motions reveal how to move with less effort"
-   },
-   {
-    "id": "technology-1795957201000-0",
-    "headline": "Robot dog uses new AI system to hike Swiss Alps trails mostly on its own",
-    "summary": [
-     "A four-legged robot called ANYmal D has walked a 6.3-mile (10.1-kilometer) trail in the Swiss Alps with very little human help. It chose its own path and handled several kinds of terrain. The key was a new AI navigation system built by researchers at ETH Zurich and Apple, called ROAM.",
-     "The researchers say that legged robots already move well over rough ground, so the harder problem is deciding where to go. ROAM tackles this by pairing a vision-language model, which reads images and text, with two control systems. One picks the route and the other manages the robot's steps. Both were trained in computer simulations. The model looks at camera images, spots things like gravel, grass and water, and scores each for danger, safety and suitability as a path."
-    ],
-    "bigPicture": "The researchers suggest that the main obstacle for walking robots is no longer movement but decision-making. If that gap keeps closing, robots might one day work in unfamiliar or risky places with less constant human guidance. For now, the system still depends on an internet connection for its high-level reasoning and on a preplanned route for long trips. Humans also still had to step in during both hikes, so fully independent navigation remains a goal rather than a reality.",
-    "source": "Tech Xplore",
-    "date": "2026-11-29T13:00:01.000Z",
-    "link": "https://techxplore.com/news/2026-11-ai-robot-dog-solo-hike.html",
-    "originalTitle": "AI helps a robot dog go on a solo hike in the Swiss Alps"
    }
   ],
   "ai": [
+   {
+    "id": "ai-1796472001000-0",
+    "headline": "Amazon Pitches Safer, Cheaper AI Agents to Win Over Cautious Businesses",
+    "summary": [
+     "Amazon Web Services (AWS), the world's largest cloud provider, is trying to persuade businesses to trust AI agents with bigger jobs. Its chief executive, Matt Garman, said that if companies can't count on agents to behave as expected, they will only use them for small, limited tasks. At its annual conference in Las Vegas, AWS introduced Greenlight, guardrail software that checks every action an agent takes so that it follows company rules closely. One example given was an airline agent changing a family's booking while keeping parents and children on the same flight.",
+     "The company also announced Ergo, its first open model, which anyone can download and modify for free. AWS says it can do some tasks at a tenth of the cost of Anthropic's flagship model, Claude Opus 5.5. Analyst Jack Gold said security and cost worries are leading many AWS customers to hold back on large-scale AI deployments. Garman also said security is what gives most companies pause. AWS still leads the market, but in the third quarter Microsoft Azure grew 48% and Google Cloud more than doubled, compared with 39% for AWS."
+    ],
+    "bigPicture": "Whether businesses hand AI agents more responsibility may depend on how well tools like Greenlight and lower-cost models ease worries about security and spending. Rivals are building similar features, so trust and price could become a key area of competition among the biggest tech companies. Amazon is expected to spend at least $300 billion in 2027, more than its business brings in, so it may need new income. Its plan to sell Trainium chips to other companies in late 2027 could help, though analysts note the chips don't yet match Nvidia's best and buyers may want assurances about supply.",
+    "source": "Tech Xplore",
+    "date": "2026-12-05T12:00:01.000Z",
+    "link": "https://techxplore.com/news/2026-12-amazon-businesses-ai-agents.html",
+    "originalTitle": "Amazon bets on trust to get businesses using AI agents"
+   },
    {
     "id": "ai-1796407208000-2",
     "headline": "Researchers Teach Simulated Microrobots to Navigate Blood Vessels in Under Ten Minutes",
@@ -579,22 +618,22 @@
     "date": "2026-11-30T16:40:06.000Z",
     "link": "https://techxplore.com/news/2026-11-affect-ai-hidden-biases.html",
     "originalTitle": "Could the way you write affect how AI judges you? Study finds hidden biases"
-   },
-   {
-    "id": "ai-1795897201000-1",
-    "headline": "AI Teaches a Five-Ton Construction Loader to Balance and Maneuver on Two Wheels",
-    "summary": [
-     "Researchers from ETH Zurich, Blue River Technology, Gravis Robotics and Intel's Intelligent Systems Lab have developed AI control policies that let a five-metric-ton (11,000-pound) construction loader perform acrobatic moves on its own. Machines like this are usually run by people. Their complicated hydraulics and heavy loads make mistakes risky, which has made many of their tasks hard to automate.",
-     "The team trained the policies in a simulated environment using reinforcement learning, a method where a computer system learns by trying a task over and over and earning rewards for good results. They then moved the trained controls onto a real John Deere 332G skid-steer loader. The study appears in the journal Science Robotics."
-    ],
-    "bigPicture": "This work suggests that training in simulation and then transferring the results to a real machine could be a safer way to teach heavy equipment complex skills, since experiments on machines this large can be dangerous. The researchers say further tests are needed before these controllers could be used on loaders doing routine work at construction sites. If that goes well, the approach could possibly help automate some tasks in construction and mining. That might reduce hazards for workers and could speed up operations, though that remains a possibility rather than a certainty.",
-    "source": "Tech Xplore",
-    "date": "2026-11-28T20:20:01.000Z",
-    "link": "https://techxplore.com/news/2026-11-ai-metric-ton-loader-acrobatics.html",
-    "originalTitle": "AI teaches a 5-metric-ton construction loader to perform acrobatics"
    }
   ],
   "ourworld": [
+   {
+    "id": "ourworld-1796580002000-0",
+    "headline": "Seafloor Clues Show How Pacific Northwest Earthquakes May Reshape the Ocean Floor",
+    "summary": [
+     "Researchers from the USGS and MBARI have found signs of recent earthquake-related movement on the seafloor along the Cascadia Subduction Zone. This zone runs from Northern California through Oregon and Washington to British Columbia, and it has a history of large earthquakes. The team combined high-resolution seismic images taken from a ship with detailed seafloor maps made by MBARI's autonomous underwater robots. Their results were published in the journal AGU Advances.",
+     "The robot maps showed sharp steps or breaks in the seafloor called fault scarps, along with distinctive patterns of deformed sediment. Together with the seismic data, these features let the team link the deeper megathrust fault to faulting near the surface. The study focused on the shallow frontal thrust fault in the central and southern parts of the zone. Janet Watt of the USGS led the work, which is part of a collaboration with MBARI that began in 2020."
+    ],
+    "bigPicture": "Offshore parts of subduction zones are hard to study, yet how the shallow fault moves is key to estimating how far the seafloor might shift and how large a tsunami could be. The researchers describe this as the most detailed view so far of how the shallow Cascadia fault may slip during large earthquakes. Better estimates of seafloor movement could help improve tsunami hazard assessments and support coastal preparedness and planning. The findings might also help refine models of how subduction zone earthquakes work in other parts of the world.",
+    "source": "Phys.org",
+    "date": "2026-12-06T18:00:02.000Z",
+    "link": "https://phys.org/news/2026-12-mega-earthquakes-seafloor-pacific-northwest.html",
+    "originalTitle": "How mega-earthquakes alter the seafloor in the Pacific Northwest"
+   },
    {
     "id": "ourworld-1796488201000-0",
     "headline": "Gaia's biggest data release maps nearly 2 billion stars and finds new black holes",
@@ -607,6 +646,19 @@
     "date": "2026-12-05T16:30:01.000Z",
     "link": "https://phys.org/news/2026-12-gaia-unveils-billion-star-galaxy.html",
     "originalTitle": "Gaia unveils 2-billion-star map of our galaxy and beyond"
+   },
+   {
+    "id": "ourworld-1796468401000-4",
+    "headline": "Martian crater glaciers end in steep ice-and-rock cliffs, a first for Mars",
+    "summary": [
+     "Researchers studying the Alba Mons volcanic region on Mars have found an unusual feature in some glaciers covered with debris. Their lower ends form steep, cliff-like slopes, and the tallest rise more than 200 meters (about 650 feet). The team, led by Noé Le Becq at Nantes University in France, reports that this feature had not been documented before in Martian glaciers of this kind. They counted 29 such glaciers: 24 inside impact craters and five in other depressions.",
+     "To reach these results, the team looked at spacecraft images of 738 craters, searching for ice on north-facing slopes. They also built 3D terrain maps, used models of glacier flow and Martian climate, and studied a debris-covered glacier in northern Iceland for comparison. At 17 of the cliffs, the front has a smooth upper section above a rougher, steeper, boulder-strewn lower section. The researchers think the lower part is rocky debris carried downhill by ice, while the upper part is the glacier flowing over it. The Icelandic glacier showed a similar structure and slope angles."
+    ],
+    "bigPicture": "Glaciers like these may hold clues about Mars's climate history. The authors suggest the ice dates to a colder period when the planet was tilted more sharply on its axis, and that limited sunlight and a covering of rock and dust helped preserve it. Their modeling indicates the glaciers were once larger and have shrunk as ice at the lower ends turned directly into vapor, a process called sublimation. Understanding these ice deposits could also help identify possible water resources for future human missions to Mars.",
+    "source": "Phys.org",
+    "date": "2026-12-05T11:00:01.000Z",
+    "link": "https://phys.org/news/2026-12-hidden-glaciers-martian-craters-towering.html",
+    "originalTitle": "Hidden glaciers inside Martian craters end in towering walls of ice and rock"
    },
    {
     "id": "ourworld-1796398801000-26",
@@ -727,6 +779,32 @@
    }
   ],
   "wellbeing": [
+   {
+    "id": "wellbeing-1796530775000-0",
+    "headline": "Short workout may help protect memory after a night without sleep, study finds",
+    "summary": [
+     "Researchers led by McGill University tested whether a brief bout of exercise could reduce the memory effects of missing sleep. They studied 54 healthy young adults who stayed awake for 30 hours in a supervised laboratory. Afterward, the participants were split into three groups: one cycled for 20 minutes, one took a 90-minute nap, and one did neither.",
+     "Right after their activity, everyone viewed a series of images, and three days later their memory of those images was tested. Both the exercise group and the nap group remembered significantly more than the control group, scoring about 22 percent higher. Brain recordings suggested the two approaches worked differently: napping seemed to restore some of the brain's ability to process and keep new information, while exercise seemed to help the brain use its remaining resources more efficiently. Exercise also did not make participants feel more tired. The study appeared in PNAS."
+    ],
+    "bigPicture": "Many people cannot simply stop and sleep when they are short on rest, so a quick workout could be a practical option in some situations. The researchers suggest the findings might eventually help shape ways to manage fatigue in jobs such as health care, transportation and emergency response, where mistakes can be serious. They stress that exercise is not a replacement for enough sleep. The study was small and involved healthy young adults, so it remains to be seen how well the results apply to other groups and real-world settings.",
+    "source": "ScienceDaily",
+    "date": "2026-12-06T04:19:35.000Z",
+    "link": "https://www.sciencedaily.com/releases/2026/11/261129061059.htm",
+    "originalTitle": "Just 20 minutes of exercise may match a key brain benefit of sleep"
+   },
+   {
+    "id": "wellbeing-1796511493000-3",
+    "headline": "Swapping dairy for unfortified plant-based options could lower key nutrient intake, UK study suggests",
+    "summary": [
+     "Researchers at the University of Surrey and Queen's University Belfast looked at what might happen to nutrition in the UK if people replaced milk, yogurt and cheese with plant-based alternatives. They used dietary data from more than 3,500 people aged 18 months to 100 years, drawn from the National Diet and Nutrition Survey. Their modeling focused on four nutrients that dairy commonly provides: iodine, calcium, riboflavin (vitamin B2) and vitamin B12.",
+     "The team found that people did not need to give up dairy completely for intake to be affected. Even modest swaps led to substantial drops in estimated intake of all four nutrients, and iodine was the most vulnerable. At current fortification levels, replacing 20 to 35 percent of dairy raised the estimated share of adolescent girls with inadequate iodine intake from 54 to 65 percent. Among women aged 19 to 49, it rose from 32 to 42 percent. With a full swap, an estimated 80 percent of adolescent girls and 72 percent of adolescent boys would fall short on iodine."
+    ],
+    "bigPicture": "Iodine helps the body make thyroid hormones, which support metabolism, growth and brain development. The researchers note that the UK has no iodine fortification policy, such as universal salt iodization, and that many people may not realize dairy is a major source of iodine. In their modeling, requiring fortification of plant-based dairy alternatives prevented declines in nutrient intake, but 59 percent of adolescent girls would still have inadequate iodine intake. Adding iodine-fortified bread brought that figure down to 37 percent. The authors say government policy would be needed to make such changes happen, which could help sustainable eating shifts go hand in hand with public health, though this is based on modeling rather than real-world results.",
+    "source": "ScienceDaily",
+    "date": "2026-12-05T22:58:13.000Z",
+    "link": "https://www.sciencedaily.com/releases/2026/12/261201200723.htm",
+    "originalTitle": "Popular dairy alternatives could leave you short on four essential nutrients"
+   },
    {
     "id": "wellbeing-1796493011000-0",
     "headline": "Knee braces, water therapy and exercise top non-drug options for knee arthritis",
