@@ -1,7 +1,33 @@
 {
- "updated": "2026-12-06T18:39:08.159Z",
+ "updated": "2026-12-07T23:43:41.079Z",
  "categories": {
   "science": [
+   {
+    "id": "science-1796679604000-19",
+    "headline": "Fossil Tooth Enamel Reveals What Dinosaurs Ate and How Their Food Webs Worked",
+    "summary": [
+     "Researchers have found that tiny amounts of original organic material locked inside dinosaur tooth enamel can hold chemical clues about diet. This material can last for hundreds of millions of years. The team measured nitrogen isotopes, which show what an animal ate and where it sat in the food chain. In living animals, the heavier form of nitrogen builds up in body tissue, so meat eaters carry a stronger signal than plant eaters.",
+     "Until now, this kind of measurement usually relied on collagen from bone or dentin. Collagen rarely survives longer than about 100,000 years, so it is no help with dinosaur fossils that are 66 to roughly 230 million years old. Enamel is highly mineralized and tough, which helps protect the small organic residue inside. The team needed only 3 to 5 milligrams of enamel powder, an amount that can be taken from many dinosaur teeth."
+    ],
+    "bigPicture": "Scientists have long disagreed about how dinosaur food webs worked, including who ate whom and how many levels they had. This method gives them a chemical way to test those questions in fossils. The researchers suggest that three levels may be a natural limit for land-based food chains, though that remains a suggestion. They plan to look at whether tyrannosaurids ate each other and what prey they preferred. They also hope to explore whether more complex food webs, with mammals at higher levels, appeared soon after the dinosaurs died out.",
+    "source": "Phys.org",
+    "date": "2026-12-07T21:40:04.000Z",
+    "link": "https://phys.org/news/2026-12-fossil-tooth-enamel-capsule-dinosaur.html",
+    "originalTitle": "Fossil tooth enamel serves as a time capsule for dinosaur diets"
+   },
+   {
+    "id": "science-1796676004000-28",
+    "headline": "Chemical clues in animal bones show Roman army's food came from far away",
+    "summary": [
+     "Researchers from Cardiff University, Vianova Archaeology and the British Geological Survey studied how the Roman army in Britain was fed. They analyzed bones and teeth from 473 animals found at 15 sites. The sites were in three frontier regions: Hadrian's Wall, the Antonine Wall and South Wales. The animals date from the first 150 years after the conquest, and the team says it is the largest study of its kind in archaeology so far. The results appear in the book Feeding the Roman Army in Britain.",
+     "The chemical signals locked in bones and teeth reveal what animals ate, how they were managed and where they traveled. All the forts studied on Hadrian's Wall and the Antonine Wall showed strong signs of animals brought from northern Scotland, well beyond the empire's limits. At Caerleon, a fortress that could house more than 5,000 soldiers, the animals came from a wide mix of places, including the southwest peninsula and likely the chalklands of southern or southeastern England. Cattle were most often moved long distances. Sheep tended to graze on prime pasture, while pigs were raised in many different ways, with some eating only plants and others eating a lot of animal protein."
+    ],
+    "bigPicture": "The findings suggest that feeding the Roman army in Britain relied on flexible, improvised approaches rather than a single standard system. They also hint at how far military demand reached into the farming economy, including areas outside Roman control. The researchers describe the work as a new view of the logistics behind Roman imperialism. It could also encourage similar chemical studies at other sites, which might show how armies and farmers were connected elsewhere.",
+    "source": "Phys.org",
+    "date": "2026-12-07T20:40:04.000Z",
+    "link": "https://phys.org/news/2026-12-army-roman-food-networks-britain.html",
+    "originalTitle": "Enough to feed an army: Roman food supply networks stretched across Britain, even deep into highland Scotland"
+   },
    {
     "id": "science-1796542475000-7",
     "headline": "Could the Force Inside Atoms Also Explain the Universe's Accelerating Expansion?",
@@ -131,35 +157,35 @@
     "date": "2026-12-01T01:32:12.000Z",
     "link": "https://www.sciencedaily.com/releases/2026/11/261129014721.htm",
     "originalTitle": "Ancient skulls challenge decades of thinking about human evolution"
-   },
-   {
-    "id": "science-1796004181000-32",
-    "headline": "Deep-Sea Mollusk Has Newly Found Cell Structure That Houses Its Bacterial Partners",
-    "summary": [
-     "Researchers at The Hong Kong University of Science and Technology have identified a previously unknown organelle inside a deep-sea mollusk from the South China Sea. The animal, Chaetoderma shenloong (the Divine Dragon Glistenworm), looks like a worm but is a mollusk. It can grow longer than 150 mm, or about six inches. It lives buried in cold-seep sediment that holds almost no oxygen but plenty of hydrogen sulfide.",
-     "The team named the structure the dracosphera, Latin for \"dragon ball.\" Each sphere measures roughly 10 to 15 micrometers across and is wrapped in more than 20 layers of membrane. It can hold hundreds to thousands of sulfur-oxidizing bacteria, and a single host cell averages over 1,600 of them. These bacteria supply the animal with most of its energy and nutrients. The animal's own digestive system is much reduced: its feeding structure is greatly shrunk, and much of its intestine and its anus have nearly disappeared."
-    ],
-    "bigPicture": "Other deep-sea animals, such as mussels, tubeworms and clams, are already known to shelter helpful bacteria inside their cells. This is the first evidence that an animal may have evolved an organelle specifically to sustain such partners. That gives researchers a new way to study how animals adapt to extreme places and how the deep-ocean ecosystem works. It may also shed light on how complex cells evolved, since partnerships between organisms are thought to have driven major steps in the history of life. Mitochondria, for example, are believed to descend from ancient bacteria that formed lasting partnerships with their hosts.",
-    "source": "ScienceDaily",
-    "date": "2026-11-30T02:03:01.000Z",
-    "link": "https://www.sciencedaily.com/releases/2026/11/261128014301.htm",
-    "originalTitle": "Scientists discover a microscopic “dragon ball” inside a mysterious deep-sea creature"
-   },
-   {
-    "id": "science-1796000544000-33",
-    "headline": "Ancient DNA from medieval Chinese melon seeds shows a less sweet fruit with South Asian roots",
-    "summary": [
-     "Researchers at Washington University in St. Louis studied ancient DNA from melon seeds found at an archaeological site in southeastern China dating to the Song dynasty, roughly 960 to 1279. The results, published in Proceedings of the National Academy of Sciences, place these melons in the East Asian 'agrestis' lineage. Their ancestors most likely came from South Asia, although the team has not ruled out that melons were also domesticated independently in China.",
-     "The genes also offer clues about how the fruit looked and tasted. The melons probably had light-green flesh and yellow peel, traits linked to melons eaten as vegetables, as pickles, as mildly sweet fruit, or for their seeds, rather than as sugary dessert melons. Lead archaeology researcher Xinyi Liu notes that pickled and vegetable melon dishes are still part of cooking in the lower Yangtze region today."
-    ],
-    "bigPicture": "The study shows that ancient DNA can help answer questions that artifacts and visible plant remains cannot. Few crops have had their traits traced this way so far, and the researchers name barley, certain wheat varieties, cotton, corn and beans as examples. Liu suggests the melons' jade-like green may have matched the Song dynasty's taste for celadon ceramics, many of them made in melon shapes, so cultural preferences might have helped steer which melon traits people chose. This remains a possibility rather than a settled finding, and further evidence could clarify both how melons reached China and whether they were also domesticated there.",
-    "source": "ScienceDaily",
-    "date": "2026-11-30T01:02:24.000Z",
-    "link": "https://www.sciencedaily.com/releases/2026/11/261128014306.htm",
-    "originalTitle": "Scientists discover something unexpected in 1,000-year-old melon seeds"
    }
   ],
   "medical": [
+   {
+    "id": "medical-1796674810000-28",
+    "headline": "Early signs of heart attack and stroke risk may appear up to 30 years ahead",
+    "summary": [
+     "Researchers led by the University of Edinburgh have found that warning signs of cardiovascular disease can show up as much as 30 years before a heart attack or stroke. The work, published in JAMA Network Open, looked at data from more than 113,000 adults in the U.K., Norway and the U.S. On average, participants were in their mid-40s at the start and had no history of heart disease. Over about 19 years of follow-up, almost 17,000 of them had a heart attack or stroke, or died from cardiovascular disease.",
+     "Blood pressure was one of the clearest early signals. Women who later developed cardiovascular disease had an average systolic reading of 121 mmHg three decades earlier, compared with 117 mmHg in women who stayed free of it. Levels of cardiac troponin, a protein released when heart muscle cells are damaged, also differed up to 30 years beforehand. A second marker, NT-proBNP, which points to strain on the heart muscle, differed about 10 years beforehand."
+    ],
+    "bigPicture": "Heart disease often develops quietly over many years, so spotting risk earlier could give people more time to act, for example by managing blood pressure and cholesterol, stopping smoking, exercising and eating a balanced diet. The findings might eventually encourage earlier or longer-term risk checks, similar to the 30-year risk estimates in the American Heart Association's Prevent calculator. However, the study does not show that routinely testing healthy people for these blood markers would prevent heart attacks, and that question remains open. The American calculator has also not yet been tested in a U.K. population.",
+    "source": "Medical Xpress",
+    "date": "2026-12-07T20:20:10.000Z",
+    "link": "https://medicalxpress.com/news/2026-12-heart-years-advance.html",
+    "originalTitle": "Heart attack and stroke risk can be detected up to 30 years in advance, study finds"
+   },
+   {
+    "id": "medical-1796580273000-36",
+    "headline": "Early trial of experimental drug shows tumor shrinkage in hard-to-treat RAS-driven cancers",
+    "summary": [
+     "An experimental drug called ERAS-0015 has shown encouraging early results against some difficult cancers, including pancreatic and lung cancer. The findings come from AURORAS-1, a phase I trial, and were presented at a cancer research symposium in Barcelona, Spain. The drug targets cancers driven by mutations in the RAS gene, which scientists long thought could hardly be treated with drugs.",
+     "Among 25 pancreatic cancer patients who had previously had chemotherapy and received a 32 mg dose, 11 (44%) had significant tumor shrinkage. At the same dose, tumors shrank in three of five lung cancer patients (60%) who had earlier received an immune checkpoint inhibitor or platinum-based chemotherapy. The drug was generally well tolerated. Common side effects included skin rashes, diarrhea, nausea and inflammation of the lining of the mouth, and 12 patients (9.8%) had severe side effects related to treatment."
+    ],
+    "bigPicture": "Pancreatic and lung cancers with RAS mutations often have few treatment options, so any new approach is of real interest to patients and families. ERAS-0015 works by binding to RAS while it is active and blocking the growth signals it sends. If larger trials confirm these early results, it could become a new option for people with RAS-driven cancers. An independent expert said this work is part of a wider effort showing that drugs aimed at RAS mutations may be possible, though much more research is needed.",
+    "source": "ScienceDaily",
+    "date": "2026-12-06T18:04:33.000Z",
+    "link": "https://www.sciencedaily.com/releases/2026/12/261201005905.htm",
+    "originalTitle": "New cancer drug shrinks tumors by targeting a once “undruggable” mutation"
+   },
    {
     "id": "medical-1796560314000-2",
     "headline": "Shared DNA-folding mechanism found behind mutations in about one in five cancers",
@@ -289,35 +315,35 @@
     "date": "2026-12-01T10:21:03.000Z",
     "link": "https://www.sciencedaily.com/releases/2026/11/261130004245.htm",
     "originalTitle": "Scientists discover how Viagra may help stop cancer from spreading"
-   },
-   {
-    "id": "medical-1796065201000-22",
-    "headline": "Breast cancer survivors with obesity on GLP-1 drugs had lower recurrence and death rates",
-    "summary": [
-     "A new study from NYU Langone Health and its Perlmutter Cancer Center looked at women with obesity who had surgery for early-stage breast cancer that had not spread. Those who took a GLP-1 medication, the drug class that includes Ozempic, Wegovy and Mounjaro, had a 27% lower risk of their cancer returning. Their risk of dying from any cause was 23% lower than for women who did not take one. The drug users also lost more weight.",
-     "The team analyzed records from more than 350,000 patients, about 1,500 of whom were prescribed a GLP-1 shortly after surgery. There was no meaningful difference in serious heart problems between the groups, and no increase in bone fractures. Researchers had worried that these drugs might worsen the muscle loss and bone weakness that can follow cancer treatment. The findings appeared online on Nov. 30 in JACC CardioOncology."
-    ],
-    "bigPicture": "Obesity is known to raise the risk of breast cancer and of its return after surgery, but the effects of GLP-1 drugs in survivors were unclear until now. The study is observational, so it cannot show that the drugs caused the better outcomes. The authors say the results could help shape future clinical trials that test whether these drugs benefit people with obesity-linked breast cancers. The team also plans to keep following participants and to look at other obesity-related cancers, such as endometrial cancer.",
-    "source": "Medical Xpress",
-    "date": "2026-11-30T19:00:01.000Z",
-    "link": "https://medicalxpress.com/news/2026-11-weight-loss-drugs-linked-death.html",
-    "originalTitle": "Weight-loss drugs linked to reduced risk of death and cancer recurrence in breast cancer survivors with obesity"
-   },
-   {
-    "id": "medical-1796036350000-32",
-    "headline": "Experimental pill baxdrostat lowers stubborn blood pressure and cuts a kidney damage marker",
-    "summary": [
-     "An experimental medication called baxdrostat was tested in people who had chronic kidney disease and high blood pressure that stayed elevated despite treatment with an ACE inhibitor or an ARB. Of 195 people initially enrolled, 192 were randomly assigned to take a low dose, a high dose, or a placebo alongside their usual medicine. At the start, participants averaged a top blood pressure number of 151 mm Hg and showed clear signs of reduced kidney function. The results were published in the Journal of the American Society of Nephrology.",
-     "After 26 weeks, urine albumin levels were 55% lower in people taking baxdrostat than in those given a placebo. Albumin is a protein that leaks into urine when the kidneys are damaged, and higher levels predict heart disease and worsening kidney disease. The drug works by suppressing aldosterone, a hormone that makes the body hold on to sodium and water and can contribute to scarring in the kidneys. The researchers noted that the study did not show whether the drug can prevent kidney failure or slow long-term decline in kidney function."
-    ],
-    "bigPicture": "High blood pressure and chronic kidney disease can worsen each other, and both raise the risk of heart attack, stroke, heart failure and kidney failure. Baxdrostat belongs to an emerging group of drugs that reduce aldosterone, and researchers are exploring whether they could help with several linked conditions. Two large Phase 3 trials are now testing whether the drop in urine albumin leads to a slower progression of kidney disease. An outside expert, Jordana Cohen, called the drug class potentially a game changer for this patient group. For now, baxdrostat had not been approved by the U.S. Food and Drug Administration for any use at the time of the study report.",
-    "source": "ScienceDaily",
-    "date": "2026-11-30T10:59:10.000Z",
-    "link": "https://www.sciencedaily.com/releases/2026/11/261130004232.htm",
-    "originalTitle": "New pill lowers stubborn high blood pressure and may protect the kidneys"
    }
   ],
   "technology": [
+   {
+    "id": "technology-1796667601000-7",
+    "headline": "Two cheap salts once dismissed for batteries can now store energy together",
+    "summary": [
+     "Researchers led by Xiulei \"David\" Ji at Oregon State University have found a way to make two inexpensive salts, lithium carbonate and lithium sulfate, work as a battery cathode. Both had long been seen as poor choices. Lithium carbonate tends to break down and release gas during charging, and lithium sulfate is too chemically stable to take part in the needed reactions. The team added mobile copper ions to a composite of the two salts, and these ions activate the salts so they can store and release charge.",
+     "The work, done with collaborators from universities and national laboratories around the United States, was published in Nature Materials. The cathode is typically the most costly part of a battery. Nickel- and cobalt-based cathodes store a lot of energy but bring cost and supply concerns, while lithium iron phosphate is cheaper but holds less energy. Ji said the new chemistry could bridge the gap between the two. Ji also cofounded A-Next Batteries Inc., an OSU spinoff working on affordable, high-energy cathode materials for lithium-ion and sodium-ion batteries."
+    ],
+    "bigPicture": "Batteries are central to grid storage, renewable energy and electric vehicles, and the cost and supply of materials like nickel and cobalt are ongoing concerns. If this approach holds up beyond the research stage, it could lead to cheaper cathodes that rely less on those materials. The researchers also describe a wider family of oxygen-containing negative ions found in rocks and minerals that might be explored for batteries. For now this is a research finding, and the spinoff company is still working to bring the chemistry closer to commercial use.",
+    "source": "Tech Xplore",
+    "date": "2026-12-07T18:20:01.000Z",
+    "link": "https://techxplore.com/news/2026-12-salts-battery-electrodes-energy.html",
+    "originalTitle": "Two low-cost salts once ruled out for battery electrodes can store energy together"
+   },
+   {
+    "id": "technology-1796664010000-11",
+    "headline": "UN's first global battery report finds waste is growing faster than recycling can keep up",
+    "summary": [
+     "A new United Nations report says the world is making and using far more batteries as electric vehicles, renewable energy and digital technology spread. The Global Batteries Monitor, released by the UN Institute for Training and Research (UNITAR), estimates that 25.8 million metric tons of batteries were sold in 2024. That is 2.3 times the 11.1 million metric tons sold in 2010. Sales are projected to reach about 38 million metric tons by 2030, driven largely by electric vehicles.",
+     "Battery waste is rising too. The report puts it at 15.6 million metric tons in 2024 and expects it to pass 22 million by 2030. Only 57% of the 2024 total, or 8.9 million metric tons, was documented as handled in compliant treatment facilities. The other 43%, about 6.7 million metric tons, is unaccounted for. It may have been thrown out with household trash, processed informally, exported outside controlled channels or left unmanaged."
+    ],
+    "bigPicture": "Batteries are central to cleaner energy and transport, so what happens to them at the end of their life matters for both the environment and resources. The report says better collection and recycling could reduce dependence on mining and help supply future battery manufacturing. It also warns that hazardous substances in unmanaged batteries can contaminate ecosystems and pose risks to human health. Because the Monitor covers 193 countries and is meant to become a recurring reference, it could help governments and industry track whether progress is being made over time.",
+    "source": "Tech Xplore",
+    "date": "2026-12-07T17:20:10.000Z",
+    "link": "https://techxplore.com/news/2026-12-documents-huge-surge-batteries-evs.html",
+    "originalTitle": "UN documents huge surge in waste batteries as EVs, renewables, digital technologies boom"
+   },
    {
     "id": "technology-1796510315000-0",
     "headline": "MIT study links data center electricity use to hundreds of premature deaths",
@@ -447,35 +473,35 @@
     "date": "2026-12-01T16:00:12.000Z",
     "link": "https://techxplore.com/news/2026-12-printable-solar-technology-deployment-walls.html",
     "originalTitle": "Printable solar film technology allows deployment on walls and lightweight roofs"
-   },
-   {
-    "id": "technology-1796072412000-4",
-    "headline": "Antioxidant taurine helps experimental solar cells last over five times longer in tests",
-    "summary": [
-     "Researchers in South Korea have used taurine, a natural antioxidant found in fatigue-relief supplements, to make next-generation perovskite solar cells last longer. The work was led by Professor Jongmin Choi of DGIST's Department of Energy Engineering, together with a team led by Dr. Byung Joon Moon at the Korea Institute of Science and Technology. Their results were published as a cover article in Advanced Energy Materials.",
-     "Perovskite solar cells are seen as efficient candidates to replace conventional silicon cells, but they break down when exposed to light or heat. The team found that a tin oxide layer inside the cell produces superoxide, a reactive form of oxygen that damages the perovskite. They placed a thin taurine coating between the tin oxide and the perovskite, where it clears away the superoxide. It also helps bridge the two layers, fixes tiny defects at the boundary, and lets electrons move more smoothly."
-    ],
-    "bigPicture": "Short lifespan has been a major obstacle to bringing perovskite solar cells to market, so understanding why they degrade is a useful step. The study points to superoxide from the metal oxide layer as a cause and shows that an antioxidant coating can address it. The researchers say the approach could become a foundation for improving stability and speeding up commercialization. These are still lab results, and 130 hours is a long way from a working lifespan, so it remains to be seen how well the approach holds up beyond the lab.",
-    "source": "Tech Xplore",
-    "date": "2026-11-30T21:00:12.000Z",
-    "link": "https://techxplore.com/news/2026-11-taurine-perovskite-solar-cells-lab.html",
-    "originalTitle": "Taurine helps perovskite solar cells last more than five times as long in lab tests"
-   },
-   {
-    "id": "technology-1796065178000-7",
-    "headline": "Robots Could Move With Less Effort by Copying Nature's Built-In Motions",
-    "summary": [
-     "Researchers at the Technical University of Munich (TUM) report that the lightness seen in a trotting wolf is not unique to wolves. They say it can be found in every living body. A wolf's legs swing forward like pendulums, which saves a lot of energy. The team believes future robots could use the same idea.",
-     "In a recent paper in Nature Machine Intelligence, the team shows that a body can supply up to 80% of the energy needed for a movement. To tap into this, they first studied the design and mechanical properties of Bert, a four-legged robot, and built a software environment for simulating and controlling it. The newest version, called eBert, can walk, gallop, turn, nod and trot, and the researchers found six natural modes of motion in the robot. Dr. Annika Schmidt says the trick is to give the robot a push in the direction of its natural movements at just the right moment, after which much of the movement happens on its own. The team is now applying the approach to a gymnast simulation and a humanoid robot."
-    ],
-    "bigPicture": "Robots that use their own mechanics could, in principle, need less energy to move and be easier to control. The researchers also say the approach could cut down the huge amount of data involved in designing robots, because it narrows the range of options to search. Alin Albu-Schäffer describes this as a defined route for AI to follow, which might reduce the computing effort needed. How well this works for other kinds of robots remains to be seen as the research continues.",
-    "source": "Tech Xplore",
-    "date": "2026-11-30T18:59:38.000Z",
-    "link": "https://techxplore.com/news/2026-11-wolf-robot-natural-motions-reveal.html",
-    "originalTitle": "Bringing out the wolf in a robot: Natural motions reveal how to move with less effort"
    }
   ],
   "ai": [
+   {
+    "id": "ai-1796636401000-8",
+    "headline": "Anthropic CEO Open to Global AI Pause, But Only If China Joins",
+    "summary": [
+     "Anthropic chief executive Dario Amodei said on Sunday that the world should try for a \"truly global, verifiable pause\" in AI development, provided China takes part. He made the comments in a post on X, answering a question about a longer essay he had written on AI safety. He said Anthropic and the U.S. AI industry should not pause on their own.",
+     "Amodei described the chances of a worldwide pause as very low, especially one that lasts for a long time, but said it was still worth trying. He pointed to a more realistic path: a \"global slowdown\" built from several steps. These include strong regulation to pace development in democracies, export controls on chips, crackdowns on distillation, and faster improvements in lab security. He said these measures could slow China enough for democracies to afford a slower pace."
+    ],
+    "bigPicture": "The comments show that a leading AI company is openly discussing slowing down, while stressing that any pause would need to include China. Pressure for more oversight is growing, and Amodei and other top industry figures have called for models to be built more slowly. At the same time, U.S. President Donald Trump has repeatedly rejected broad international governance of AI, warning it could hold the country back in its race with China. Whether any of these ideas turn into real policy is uncertain, but the debate could shape how AI is regulated and how quickly it advances.",
+    "source": "Tech Xplore",
+    "date": "2026-12-07T09:40:01.000Z",
+    "link": "https://techxplore.com/news/2026-12-anthropic-boss-global-ai-china.html",
+    "originalTitle": "Anthropic boss backs global AI pause if China included"
+   },
+   {
+    "id": "ai-1796588922000-10",
+    "headline": "Anthropic and OpenAI AI Models Separately Spot Weak Points in Some Online Encryption Math",
+    "summary": [
+     "Two unreleased AI models, one from Anthropic and one from OpenAI, independently found weaknesses in some of the complex math problems that help keep information secure online. The companies said they found these issues in recent months while testing their models. They reported what they found to the U.S. government and shared a joint statement on Saturday. They also said the weaknesses are not an immediate threat to the public.",
+     "The companies explained that these weaknesses have always existed in the math behind cryptography, and were not created by the AI. They are also unrelated to a separate finding by Anthropic's models, which identified a new theoretical method that could one day be used to break the math problems behind encryption. Both companies said they test their models' cryptography skills before release, which gives time to deal with any problems found. They are also adding safeguards to stop their commercial and internal models from helping to build new attacks on widely used cryptography."
+    ],
+    "bigPicture": "Encryption helps protect things like online banking, private messages and hospital records, so any sign that AI can find weak spots in it draws attention. The news arrives as the National Security Agency urges organizations to prepare for powerful quantum computers, and as U.S. and British cybersecurity authorities aim to move to quantum-resistant encryption by the start of 2031. Anthropic and OpenAI said they are speeding up their own switch to the first half of 2027, with critical systems moving sooner. This could encourage other organizations to move faster too, though that remains to be seen.",
+    "source": "Tech Xplore",
+    "date": "2026-12-06T20:28:42.000Z",
+    "link": "https://techxplore.com/news/2026-12-ai-anthropic-openai-weaknesses-ways.html",
+    "originalTitle": "AI models from Anthropic and OpenAI found weaknesses in some of the ways data is protected online"
+   },
    {
     "id": "ai-1796472001000-0",
     "headline": "Amazon Pitches Safer, Cheaper AI Agents to Win Over Cautious Businesses",
@@ -592,35 +618,35 @@
     "date": "2026-12-01T09:20:01.000Z",
     "link": "https://techxplore.com/news/2026-12-uk-burnham-world-ai-technology.html",
     "originalTitle": "UK's Burnham warns the world is at an AI tipping point and the technology needs guardrails"
-   },
-   {
-    "id": "ai-1796062804000-4",
-    "headline": "AI System Finds Ways Around Government Internet Censorship Faster and More Cheaply",
-    "summary": [
-     "Researchers at the University of Massachusetts Amherst have built an automated system called CircumVolve. It uses large language model AI agents to work out how governments block internet traffic and to develop ways around those blocks. According to the team, it does this faster and at lower cost than traditional methods. The work was presented at the 2026 ACM SIGSAC Conference on Computer and Communications Security.",
-     "Amir Houmansadr, a professor who leads the university's SPIN research group, explained that finding gaps in a censorship filter has usually meant an expert working by hand for weeks or months. CircumVolve instead writes many small programs, each packaging internet traffic in a different way, and tests them against real filters. It keeps the ones that get through and asks the AI to improve on them, round after round. The researchers tested it on several network protocols in simulations and against real censors in China, Iran, Pakistan and Kazakhstan. It found effective techniques, including variants of known methods and brand-new strategies, and in some cases a workaround took only minutes. The team is now working with VPN providers to automate these approaches."
-    ],
-    "bigPicture": "Many people rely on tools like VPNs to read the news and speak freely online where governments filter the internet. The researchers say AI could give the small community building these tools more speed and scale than it has had before, and that this could help many millions of users regain access faster and more cheaply. The team's stated goal is a fully autonomous system covering the whole process of measuring censorship and getting around it. That is still a goal rather than a finished product, and how well it works outside these tests remains to be seen.",
-    "source": "Tech Xplore",
-    "date": "2026-11-30T18:20:04.000Z",
-    "link": "https://techxplore.com/news/2026-11-ai-outsmart-nation-state-internet.html",
-    "originalTitle": "AI used to outsmart nation-state internet censorship"
-   },
-   {
-    "id": "ai-1796056806000-5",
-    "headline": "Study finds AI models judge people differently based on the English dialect they write in",
-    "summary": [
-     "Researchers at Dalhousie University asked whether large language models (LLMs) form judgments about a person's identity and status based only on how they write. Their paper, by master's student Chowdhury Mohammad Abdullah and supervisor Dr. Rita Orji, was named best paper at the 2026 AAAI/ACM Conference on AI, Ethics, and Society. They looked at a housing scenario, using four varieties of English: Standard American English, African American Vernacular English, Nigerian Standard English and Nigerian Pidgin.",
-     "The team built 260 groups of sentences that had different wording but the same meaning, and tested 10 open-weight LLMs on them. The tests covered tenant screening, neighbor acceptance and roommate selection, and produced over half a million scored observations. Because the meaning was identical, any difference in the models' responses had to come from the dialect itself."
-    ],
-    "bigPicture": "LLMs are increasingly used in areas such as job screening, housing and health clinic triage, so hidden bias could affect who gets priority. The researchers say this kind of bias can go unnoticed in standard audits that only look at an AI's written answers. They suggest developers could test for it before release, publish what they find, and include a wider range of language in training data. They also say organizations using these systems should be able to explain how they are used, so a person who is turned down could ask whether their writing played a part.",
-    "source": "Tech Xplore",
-    "date": "2026-11-30T16:40:06.000Z",
-    "link": "https://techxplore.com/news/2026-11-affect-ai-hidden-biases.html",
-    "originalTitle": "Could the way you write affect how AI judges you? Study finds hidden biases"
    }
   ],
   "ourworld": [
+   {
+    "id": "ourworld-1796675829000-8",
+    "headline": "NASA Shares First Seven Images From Its New Roman Space Telescope",
+    "summary": [
+     "NASA has released the first images from its Nancy Grace Roman Space Telescope. The seven new views were unveiled on Monday at the American Geophysical Union Annual Meeting in San Francisco. NASA says they show what the telescope can do when it surveys the universe quickly and in high resolution.",
+     "The images also serve as a test of new technologies. NASA says these technologies will ultimately be used to take direct images of planets outside our solar system. NASA Administrator Jared Isaacman said the teams at Goddard and JPL have given the agency an extraordinary new capability, and that the first images are the initial proof of what the telescope can do. Related NASA articles mention views of the Orion Nebula, the heart of the Milky Way and a distant galaxy cluster."
+    ],
+    "bigPicture": "These first pictures give people an early look at how well the telescope performs. If the new technologies work as NASA expects, they could eventually help scientists directly image planets beyond our solar system. Fast, sharp surveys of the sky could also give researchers new ways to study star-forming regions, our galaxy's center and distant galaxy clusters. What comes next will depend on how the telescope's work continues.",
+    "source": "NASA",
+    "date": "2026-12-07T20:37:09.000Z",
+    "link": "https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/",
+    "originalTitle": "NASA Releases First Images From Nancy Grace Roman Space Telescope"
+   },
+   {
+    "id": "ourworld-1796671204000-19",
+    "headline": "Researchers reconstruct an ancient mountain range taller and longer than the modern Himalaya",
+    "summary": [
+     "A new paper from the Geological Society describes what its authors say is the longest, widest and highest mountain range of the last billion years. It may even be the largest in Earth's whole history. Called the East African Orogen, the range is now gone, but its remains are found in East Africa, Arabia, Turkey, Madagascar, Sri Lanka, southern India and East Antarctica.",
+     "The researchers estimate that the range ran for more than 6,000 kilometers (3,700 miles) and split the supercontinent Gondwana in two. At its center they think there was a Tibet-like plateau, roughly 7 to 8 kilometers (4.3 to 5 miles) high, just above the modern Himalaya. By comparison, the mountains of central Australia would have been about the size of the Alps or the Rockies."
+    ],
+    "bigPicture": "The authors argue that the wearing down of this huge range sent nutrients such as phosphorus and molybdenum into the oceans, which may have helped the first animals evolve. Other researchers have suggested that erosion may also have buried enough organic matter to raise oxygen to levels similar to today's. These ideas point to mountains being closely tied to how Earth became a planet that supports complex life. Mountains of Himalayan scale seem to be rare, but when they appear they may reshape climate, evolution and the chemistry of the oceans and air.",
+    "source": "Phys.org",
+    "date": "2026-12-07T19:20:04.000Z",
+    "link": "https://phys.org/news/2026-12-scientists-hidden-ancient-mountain-range.html",
+    "originalTitle": "Scientists find hidden traces of an ancient mountain range bigger than anything on Earth today"
+   },
    {
     "id": "ourworld-1796580002000-0",
     "headline": "Seafloor Clues Show How Pacific Northwest Earthquakes May Reshape the Ocean Floor",
@@ -750,35 +776,35 @@
     "date": "2026-12-01T13:26:31.000Z",
     "link": "https://www.sciencedaily.com/releases/2026/11/261130004243.htm",
     "originalTitle": "A star exploded nearly 850 years ago but somehow survived"
-   },
-   {
-    "id": "ourworld-1796052006000-9",
-    "headline": "Webb telescope data hint Uranus's rings and small moons may come from Kuiper Belt material",
-    "summary": [
-     "Astronomers have found signs that some of Uranus's rings and small moons may be made of material like that of icy objects in the Kuiper Belt, the region of frozen bodies beyond Neptune. A team led by Matthew Belyakov of the California Institute of Technology used the James Webb Space Telescope to study light from the rings and from four small moons: Puck, Perdita, Portia and Juliet. The results appear in The Astrophysical Journal Letters.",
-     "All four moons and the rings showed a strong feature in near-infrared light at 3.0 microns, which the team says matches what is seen on water-rich Kuiper Belt objects. The pattern points to water ice, or possibly minerals containing water. The moons' spectra also showed a signal consistent with carbon dioxide trapped in water ice. The rings looked weaker in some other water-ice features, which could mean less ice or smaller grains. The researchers suggest two possible explanations. A large impact on Uranus may have created a disk of Kuiper Belt-like material, or a water-rich Kuiper Belt object several hundred kilometers across may have been pulled apart by Uranus's gravity."
-    ],
-    "bigPicture": "Uranus is an odd planet. It spins on its side, and earlier research suggests a large impact long ago may have caused that. If these new results hold up, they could add to our picture of how the planet's rings and small moons came to be. They may also show that objects from the distant Kuiper Belt can end up shaping planetary systems closer to the Sun. Further observations could help test which of the two explanations fits better.",
-    "source": "Phys.org",
-    "date": "2026-11-30T15:20:06.000Z",
-    "link": "https://phys.org/news/2026-11-uranus-small-moons-early-collision.html",
-    "originalTitle": "Uranus's rings and small moons suggest a possible early collision with a Kuiper Belt object"
-   },
-   {
-    "id": "ourworld-1796048402000-11",
-    "headline": "Strong Alaska earthquake near remote Rat Islands brings no tsunami",
-    "summary": [
-     "A magnitude 7.4 earthquake shook Alaska's Rat Islands on Sunday evening, at about 6 p.m. According to the U.S. Geological Survey, it struck southwest of Kiska, an uninhabited island more than 700 miles (1,120 kilometers) from mainland Alaska. The quake was shallow, at a depth of about 6 miles (10 kilometers).",
-     "A tsunami warning was first issued for the Aleutian Islands and the Pribilof Islands, then downgraded to an advisory. By 8 p.m. it was canceled completely, and the National Tsunami Warning Center in Palmer, Alaska, said no tsunami had been observed. The rest of Alaska, the U.S. Pacific coast and British Columbia in Canada were never in danger."
-    ],
-    "bigPicture": "Events like this show how warning systems work in practice. Alerts can go out quickly, be adjusted as information comes in, and be lifted once no wave is seen. Because the quake struck far from mainland Alaska, it may be a useful reminder for people in coastal areas to know how to find official alerts. Whether any further analysis or follow-up comes from this quake is not something the report says.",
-    "source": "Phys.org",
-    "date": "2026-11-30T14:20:02.000Z",
-    "link": "https://phys.org/news/2026-11-magnitude-earthquake-islands-southwestern-alaska.html",
-    "originalTitle": "A magnitude 7.4 earthquake shakes islands in southwestern Alaska but doesn't cause a tsunami"
    }
   ],
   "wellbeing": [
+   {
+    "id": "wellbeing-1796618970000-4",
+    "headline": "Mouse study finds keto weight loss may stem from liver stress, not health gains",
+    "summary": [
+     "Researchers writing in Cell Metabolism looked at why studies of ketogenic diets, which are high in fat and very low in carbohydrates, give such mixed results. They suspected that two overlooked factors, the amount of protein in the diet and a person's genetics, might play a part. To test this, they fed mice keto diets with different protein and fat levels.",
+     "After four weeks, mice on a keto diet with 5 percent protein ate about 40 percent less food and lost weight. Mice on a nearly identical diet with 10 percent protein ate more and gained weight. Both groups made ketones, so ketosis alone did not explain the difference."
+    ],
+    "bigPicture": "The weight loss in these mice came with fatty liver, and much of the lost weight was lean tissue such as muscle, even though blood sugar handling improved. That suggests a lower body weight or better glucose control does not always mean a healthier metabolism. The authors caution that this was a mouse study, and the 5 percent protein diet had far less protein than most keto diets tested in human trials, so the results cannot be applied directly to people. The lead researcher suggests that future human trials could look more closely at protein intake and genetic differences among participants, which might help explain why results vary so much.",
+    "source": "ScienceDaily",
+    "date": "2026-12-07T04:49:30.000Z",
+    "link": "https://www.sciencedaily.com/releases/2026/12/261201200718.htm",
+    "originalTitle": "Keto diets may trigger weight loss for all the wrong reasons"
+   },
+   {
+    "id": "wellbeing-1796578037000-6",
+    "headline": "Long-Term Melatonin Use Tied to Higher Heart Failure Risk in Early Study",
+    "summary": [
+     "A large preliminary study looked at more than 130,000 adults with chronic insomnia. It found that people whose records showed melatonin use for a year or longer had about a 90% higher risk of heart failure over five years than people with no melatonin on record. They were also more likely to be hospitalized for heart failure and nearly twice as likely to die from any cause. The results were presented at the American Heart Association's Scientific Sessions 2025.",
+     "The researchers drew on five years of electronic health records from an international database. They matched the two groups on dozens of characteristics and left out anyone who already had heart failure or had been prescribed other sleep medicines. In absolute terms, about 46 in 1,000 melatonin users developed heart failure, compared with about 27 in 1,000 in the comparison group. Heart failure hospitalizations were 19.0% versus 6.6%, and deaths from any cause were 7.8% versus 4.3%. The study cannot show that melatonin caused these outcomes, and the countries in the database regulate melatonin differently."
+    ],
+    "bigPicture": "Melatonin is often seen as a gentle, natural sleep aid, yet little is known about what taking it for years does to the heart. The lead author said that, if the findings are confirmed, they could change how doctors counsel patients about sleep aids. An outside expert noted that in the U.S. melatonin is sold as an over-the-counter supplement and should not be taken long-term without a proper reason. For now, this is an early signal rather than proof, and people who use melatonin regularly may want to talk with a health professional about it.",
+    "source": "ScienceDaily",
+    "date": "2026-12-06T17:27:17.000Z",
+    "link": "https://www.sciencedaily.com/releases/2026/12/261203012508.htm",
+    "originalTitle": "Popular sleep supplement linked to a 90% higher risk of heart failure"
+   },
    {
     "id": "wellbeing-1796530775000-0",
     "headline": "Short workout may help protect memory after a night without sleep, study finds",
@@ -908,32 +934,6 @@
     "date": "2026-12-01T04:32:25.000Z",
     "link": "https://www.sciencedaily.com/releases/2026/11/261129014728.htm",
     "originalTitle": "Massive study of 8.8 million people links ultra-processed foods to eight major health risks"
-   },
-   {
-    "id": "wellbeing-1796041506000-1",
-    "headline": "Veteran happiness researchers say close relationships may matter most for a good life",
-    "summary": [
-     "Thirteen leading well-being scientists met over Zoom earlier this year. Together they bring about 600 years of experience studying happiness. They talked about what their research and their own lives have taught them, and where the field should head next. Their conclusions appeared in the Journal of Happiness Studies.",
-     "Lara Aknin, a social psychology professor at Simon Fraser University, says that if she had to name one secret, it might be relationships with other people. She says that having even one person you can count on matters a great deal, and that belonging to more communities adds to well-being. The group also described happiness as an ongoing process rather than a permanent state, so even generally satisfied people go through hard times. Some influential models suggest about 10 percent of happiness comes from life circumstances and up to 40 percent from activities people choose, such as meditation or practicing gratitude. These figures are theoretical estimates and do not apply the same way to everyone."
-    ],
-    "bigPicture": "The findings suggest that everyday choices, like making time for loved ones, may help shape how people feel, even when their circumstances are hard to change. Aknin also points out that people who are doing well tend to have more motivation to help others and look after their communities. She describes a possible cycle in which kindness received is passed on and returned, which could strengthen well-being for everyone involved. The researchers say they want future happiness findings to be tested rigorously and turned into practical strategies, though the field is also seen by some pioneers as having become fractured.",
-    "source": "ScienceDaily",
-    "date": "2026-11-30T12:25:06.000Z",
-    "link": "https://www.sciencedaily.com/releases/2026/11/261130004241.htm",
-    "originalTitle": "600 years of collective happiness research points to one surprisingly simple secret"
-   },
-   {
-    "id": "wellbeing-1796007272000-4",
-    "headline": "Finnish study links being a night owl to higher chance of disability retirement",
-    "summary": [
-     "A study published in Occupational & Environmental Medicine followed people in Finland for 12 years and looked at whether their natural sleep-wake preference was linked to later receiving a disability pension. At age 46, participants answered questions about how easily they woke up, how tired they felt soon after waking, when they preferred to work, and whether they saw themselves as morning or evening people. Those who were evening types were 70% more likely to receive a disability pension than morning types, for both men and women.",
-     "The work drew on a long-running population study that began in 1966 and covered 96% of people born that year in two northern Finnish provinces. The starting group had 5679 people, and researchers linked their answers to national employment and pension records. The higher risk held even after the team took education and occupation into account."
-    ],
-    "bigPicture": "In Finland, disability pensions are granted only after a long and serious decline in health, so the researchers suspect that night owls' generally poorer health is the main reason for the difference. They point to unhealthy lifestyle habits and disrupted body clocks that can lead to sleep problems as possible explanations. Because this was an observational study, it cannot show that being a night owl causes poorer health or early retirement, and later changes in people's health and circumstances were not measured. Still, the findings could prompt more discussion about how to support people with evening body clocks in staying healthy and working for longer, which the researchers describe as a challenge for sustainable economies.",
-    "source": "ScienceDaily",
-    "date": "2026-11-30T02:54:32.000Z",
-    "link": "https://www.sciencedaily.com/releases/2026/11/261128014308.htm",
-    "originalTitle": "Night owls face a 70% higher risk of early retirement due to poor health"
    }
   ]
  }
