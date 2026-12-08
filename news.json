@@ -1,7 +1,33 @@
 {
- "updated": "2026-12-07T23:43:41.079Z",
+ "updated": "2026-12-08T21:53:11.733Z",
  "categories": {
   "science": [
+   {
+    "id": "science-1796756417000-29",
+    "headline": "Pigeons Spot Predators Faster by Following Flockmates' Gaze, Study Finds",
+    "summary": [
+     "Researchers have shown that pigeons can pass along information about a predator just by looking at it. In an experiment with foraging flocks, birds that noticed a simulated predator gave away its location to their neighbors. Those neighbors followed the gaze and found the threat sooner. The work was done by scientists at the Max Planck Institute of Animal Behavior and the University of Konstanz in Germany, and it appears in PLOS Biology.",
+     "The team used a barn fitted with 32 motion-capture cameras. Flocks of 10 pigeons wore tiny reflective markers on their heads and backs while they searched for grain. Over 24 simulated attacks, a growing shadow appeared on one of two screens, followed by a plastic model hawk swooping across the room. Most birds noticed the predator on their own, but about a third of detections were triggered by a flockmate. When a bird that had already seen the threat was in view, its neighbor found it roughly two to five times faster. The birds mostly picked up these cues from the corner of their eye. Gaze was what mattered: birds looking at the blank screen did not help others, and head-lifting, walking, running or flying away did not explain the results."
+    ],
+    "bigPicture": "Scientists have long suspected that following another animal's gaze evolved to help groups spot danger, and this is the first experimental evidence for that idea. The findings suggest pigeons may not need an alarm call, since a bird looking at a threat can signal its location without meaning to. The researchers suggest this quick, low-cost way of sharing information could be common among other animals, though that remains a possibility to be explored. The study also shows how tracking exactly what each animal can see may help researchers understand how groups share information.",
+    "source": "Phys.org",
+    "date": "2026-12-08T19:00:17.000Z",
+    "link": "https://phys.org/news/2026-12-pigeons-predators-faster.html",
+    "originalTitle": "Pigeons warn each other of danger with a glance"
+   },
+   {
+    "id": "science-1796700021000-36",
+    "headline": "New Palladium-Based System Breaks Down PFAS 'Forever Chemicals' Instead of Just Capturing Them",
+    "summary": [
+     "Researchers at Arizona State University and partner institutions in the United States, China and Singapore have built a system that chemically breaks apart PFAS, the long-lasting compounds found in nonstick pans, waterproof fabrics and firefighting foam. Common treatment methods such as activated carbon, ion exchange and membrane filtration capture PFAS, but they leave behind used filters or concentrated waste that still needs disposal. The new approach aims to destroy the pollutants rather than move them somewhere else. The work was published in the Proceedings of the National Academy of Sciences.",
+     "The system uses tiny membrane fibers coated with palladium nanoparticles. Hydrogen gas travels through the fibers, and the palladium turns it into a highly reactive form that can snap the strong bonds between carbon and fluorine. PFAS molecules in the water stick to the palladium, which brings them next to the reactive hydrogen. In a 58-day continuous test with six PFAS compounds, the system removed more than 90% of each one and eliminated about 83% of the fluorine that had been locked inside them. The team says this showed the compounds were being broken down, not just trapped."
+    ],
+    "bigPicture": "PFAS have been found in water, soil, food and the human body, and they can persist long after the products that released them are gone. Exposure to certain PFAS has been linked to health problems, and many of the thousands of PFAS compounds have not been thoroughly tested. A technology that destroys these chemicals, rather than concentrating them into waste, could one day offer a new tool for cleanup. That depends on reducing the amount of palladium needed and on further development beyond the lab test, so it remains a possibility rather than a ready solution.",
+    "source": "ScienceDaily",
+    "date": "2026-12-08T03:20:21.000Z",
+    "link": "https://www.sciencedaily.com/releases/2026/12/261207182504.htm",
+    "originalTitle": "Scientists discover how to destroy nearly indestructible “forever chemicals”"
+   },
    {
     "id": "science-1796679604000-19",
     "headline": "Fossil Tooth Enamel Reveals What Dinosaurs Ate and How Their Food Webs Worked",
@@ -131,35 +157,22 @@
     "date": "2026-12-02T23:40:03.000Z",
     "link": "https://phys.org/news/2026-12-wood-strong-flexible-transparent-chemical.html",
     "originalTitle": "Wood becomes strong, flexible and transparent with a new chemical method"
-   },
-   {
-    "id": "science-1796128935000-32",
-    "headline": "Plant Crystals and an Engineered Protein Turn Ice Into a Concrete-Strength Material",
-    "summary": [
-     "Researchers at Hebrew University have made a tougher kind of ice called BioPykrete. Ordinary ice is cheap and can bear a lot of pressure, but it is brittle, so a small crack can spread fast and split a big piece apart. The new material withstands about 10 times more compressive stress than pure ice, which puts it close to conventional concrete. It can also absorb about 70 times more energy before breaking, and it tends to deform gradually instead of shattering suddenly.",
-     "The work, led by Professor Ido Braslavsky, revisits Pykrete, a World War II material that mixed ice with wood pulp. The team added cellulose nanocrystals, tiny rigid particles from plant cellulose, which formed a three-dimensional network as the ice froze. They also engineered a protein with two ends, one that grabs ice and one that grabs cellulose, so it works like molecular glue. In lab tests, this protein made the material twice as strong and twice as good at absorbing energy compared with an ice and cellulose mix without it. Cracks meeting the network can be stopped or pushed off course, which keeps damage in smaller areas."
-    ],
-    "bigPicture": "The researchers see possible uses in the Arctic and Antarctic, where shipping steel and concrete is difficult and costly. Because BioPykrete is mostly ice and plant-derived cellulose, it could offer a biodegradable option with a smaller carbon footprint for some structures in extremely cold places. It is still a proof of concept and is not ready for building homes or other structures. More research is needed on its long-term durability, how it handles repeated freezing and thawing, and whether steady pressure slowly changes its shape. The team also plans to study how cracks move through it and to test other proteins and freezing methods in hopes of making stronger versions.",
-    "source": "ScienceDaily",
-    "date": "2026-12-01T12:42:15.000Z",
-    "link": "https://www.sciencedaily.com/releases/2026/11/261129014726.htm",
-    "originalTitle": "A forgotten World War II invention inspires “super ice” that rivals concrete in strength"
-   },
-   {
-    "id": "science-1796088732000-33",
-    "headline": "Ancient Skull Study Questions Old Explanation for Bigger Brains and Smaller Faces",
-    "summary": [
-     "A new study in Nature Communications takes another look at two well-known trends in human evolution: brains getting larger and faces and jaws getting smaller. Researchers from the University of Tennessee-Knoxville and the University of Tübingen's Senckenberg Centre for Human Evolution and Palaeoenvironment examined 3D skull measurements from 87 fossils in the genus Homo. The fossils came from many species, including Homo habilis, Homo erectus, Neanderthals and early and modern Homo sapiens. The team compared the data with six evolutionary models to see which best explained the changes.",
-     "For decades, the common explanation was that natural selection steadily favored these changes. The study confirms the trends themselves, but finds that neutral evolutionary processes and long periods with little change explain the differences better. Natural selection was not ruled out as unimportant. The researchers suggest that big jumps, such as brain expansion in Homo heidelbergensis, may have happened when existing limits temporarily loosened. They see cultural innovation as an especially important factor, since culture can ease pressure on the body to match the environment."
-    ],
-    "bigPicture": "The work suggests that the question scientists ask may need to change, from why humans kept evolving bigger brains and smaller faces to when populations were able to break free from existing constraints. That could lead researchers to look more closely at particular periods when limits eased, and at roles for development, metabolism, energy supply and culture. It may also help explain why modern human faces differ from those of Neanderthals. These are ideas for future study rather than settled conclusions.",
-    "source": "ScienceDaily",
-    "date": "2026-12-01T01:32:12.000Z",
-    "link": "https://www.sciencedaily.com/releases/2026/11/261129014721.htm",
-    "originalTitle": "Ancient skulls challenge decades of thinking about human evolution"
    }
   ],
   "medical": [
+   {
+    "id": "medical-1796762401000-6",
+    "headline": "Enzyme drug extends survival in mouse model of rare childhood brain disease",
+    "summary": [
+     "Researchers at Yale School of Medicine tested an enzyme drug in mice with a model of Aicardi-Goutières syndrome, a rare neurologic disease that affects about 1 in 500,000 infants. Many children with the condition never sit independently or speak, and many need lifelong care or die before age 10. The disease stems from gene mutations that affect how cells handle DNA and RNA, which sets off an overactive autoimmune response. The study was published in Molecular Therapy.",
+     "The drug, called 1687, combines the enzymes DNase1 and DNase1L3 to help clear DNA found outside cells. It was first developed in 2024 for lupus. In the mice, 52% of treated animals survived to 250 days, when the experiment ended, compared with 19% of untreated animals. Senior author Demetrios Braddock said he and his colleagues had hoped for more survivors, but called the results preliminary and a sign that targeting this pathway helps."
+    ],
+    "bigPicture": "There is currently no treatment that can really help children with this disease, so any new approach draws interest. The results come from mice only, and the drug's safety and effectiveness in people have not been established. The researchers think it might one day be added to the JAK inhibitor medicines that patients are often prescribed off-label, since it works on a different pathway. They are also looking for ways to get the drug inside cells, and they hope patients could eventually get access through lupus development or the FDA's Expanded Access pathway once safety is shown in humans.",
+    "source": "Medical Xpress",
+    "date": "2026-12-08T20:40:01.000Z",
+    "link": "https://medicalxpress.com/news/2026-12-enzyme-drug-stave-deadly-brain.html",
+    "originalTitle": "An enzyme drug could stave off a deadly brain disease in children"
+   },
    {
     "id": "medical-1796674810000-28",
     "headline": "Early signs of heart attack and stroke risk may appear up to 30 years ahead",
@@ -172,6 +185,19 @@
     "date": "2026-12-07T20:20:10.000Z",
     "link": "https://medicalxpress.com/news/2026-12-heart-years-advance.html",
     "originalTitle": "Heart attack and stroke risk can be detected up to 30 years in advance, study finds"
+   },
+   {
+    "id": "medical-1796635221000-40",
+    "headline": "Experimental mRNA vaccine slows neuroblastoma tumors in early lab research",
+    "summary": [
+     "Researchers at RCSI University of Medicine and Health Sciences have reported the first preclinical evidence that an mRNA vaccine can target neuroblastoma, an aggressive childhood cancer. The team, led by Dr. Olga Piskareva, built an experimental vaccine that uses tiny self-assembling peptide particles to carry its instructions. These particles guide the immune system toward a protein called Glypican 2 (GPC2), which sits on the surface of neuroblastoma cells. In preclinical models, the vaccine delayed tumor development by 10 to 11 days and reduced tumor size by 70%.",
+     "Neuroblastoma accounts for about 15% of childhood cancer deaths. In Ireland, five to ten new cases are diagnosed each year, and 80% of patients show no significant response to the treatments now available. The disease can be especially hard to cure when it returns, because recurrent tumors often resist existing therapies. The work was done with Queen's University of Belfast and funded by several Irish research and health bodies and The Conor Foley Neuroblastoma Cancer Research Foundation."
+    ],
+    "bigPicture": "This is early-stage work, and the vaccine has not yet been shown to work in people. Dr. Piskareva described the study as the first milestone on a long road, and compared mRNA technology to LEGO bricks that could be combined to tailor a vaccine to an individual patient. Because GPC2 also appears in several other cancers, the same approach might one day be adapted for a wider range of tumors. If further research supports it, this kind of strategy could possibly help improve outcomes for children with neuroblastoma, including those whose cancer returns.",
+    "source": "ScienceDaily",
+    "date": "2026-12-07T09:20:21.000Z",
+    "link": "https://www.sciencedaily.com/releases/2026/12/261201005928.htm",
+    "originalTitle": "Breakthrough mRNA vaccine shrinks deadly childhood cancer tumors by 70%"
    },
    {
     "id": "medical-1796580273000-36",
@@ -302,22 +328,35 @@
     "date": "2026-12-01T23:30:01.000Z",
     "link": "https://medicalxpress.com/news/2026-12-dengue-infections-surge-world-falls.html",
     "originalTitle": "Dengue infections surge more than 12-fold as world falls behind on 2030 health targets"
-   },
-   {
-    "id": "medical-1796120463000-33",
-    "headline": "Viagra's Active Ingredient May Limit Cancer Spread by Restricting Cholesterol Access",
-    "summary": [
-     "Researchers at the Weizmann Institute of Science have found a previously unknown way that sildenafil, the active ingredient in Viagra, may interfere with cancer metastasis, which is when cancer spreads to other parts of the body. The work, published in Cancer Research, was led by Dr. Yarden Ariav in Prof. Ayelet Erez's lab. The team found that the drug reduces cancer cells' ability to access and use cholesterol, which cells need as a building block of their membranes.",
-     "Cancer cells rely heavily on cholesterol when they leave a tumor, travel, and invade distant organs. Sildenafil blocks an enzyme called PDE5, which raises levels of a molecule called cGMP. The researchers found that cGMP can attach to a protein that moves cholesterol around inside cells, disrupting that transport. Cancer cells seem especially sensitive to this. The team also found that combining drugs in Viagra's family with statins, which lower cholesterol production, may work even better against metastasis."
-    ],
-    "bigPicture": "The findings suggest that medicines people already take for other conditions might one day be studied as part of cancer care. Evidence came from mouse models, human patient cancer cells, and about two decades of medical records from roughly 5 million Clalit Health Services members. In those records, cancer patients who took sildenafil had notably better survival, especially those who also took statins. However, this was observational, so it does not prove the drugs improved survival. It does give researchers a reason to investigate further, and the lead researcher said the work shows the value of considering a patient's overall health, not just the cancer.",
-    "source": "ScienceDaily",
-    "date": "2026-12-01T10:21:03.000Z",
-    "link": "https://www.sciencedaily.com/releases/2026/11/261130004245.htm",
-    "originalTitle": "Scientists discover how Viagra may help stop cancer from spreading"
    }
   ],
   "technology": [
+   {
+    "id": "technology-1796764810000-1",
+    "headline": "New Solid Electrolyte Helps Solid-State Batteries Last Longer Without Heavy Pressure",
+    "summary": [
+     "Researchers at Seoul National University, working with a team at Fuzhou University in China, have created a new solid electrolyte for all-solid-state batteries. During manufacturing, the material melts and flows into tiny gaps inside the electrodes. As it cools, it hardens and stays in close contact with them. The work was published in the journal Science.",
+     "Many solid-state batteries need constant strong outside pressure to keep their parts touching. In tests, a cell using the new material with a lithium-metal anode and a high-voltage cathode kept about 80% of its starting capacity after 5,900 charge-discharge cycles, without strong external compression. The researchers say this cycle life is outstanding compared with earlier solid-state batteries using the same cathode material. The team has also filed an international patent application covering the material, how it is made, and batteries that use it."
+    ],
+    "bigPicture": "Solid-state batteries are seen as a promising next step for electric vehicles because they replace flammable liquid electrolytes and could store more energy. If this material also works in large batteries, it might reduce the need for bulky structures that hold cells under pressure. That could make battery packs lighter and smaller, and might help vehicles travel farther on a single charge. These results come from a lab cell, so it remains to be seen how well the approach works at larger scale.",
+    "source": "Tech Xplore",
+    "date": "2026-12-08T21:20:10.000Z",
+    "link": "https://techxplore.com/news/2026-12-gap-electrolyte-solid-state-batteries.html",
+    "originalTitle": "Gap-filling electrolyte helps solid-state batteries last longer without high pressure"
+   },
+   {
+    "id": "technology-1796750407000-13",
+    "headline": "Beetle's Tilted-Body Dive Trick Inspires Small Robots That Can Go Underwater",
+    "summary": [
+     "Whirligig beetles are the fastest-swimming insects on Earth, covering up to 100 body lengths per second. They can also dive below the surface in under a tenth of a second to escape predators. Researchers at Cornell have now worked out how they pull off such a quick dive. Their study appeared in Science Advances on Dec. 4.",
+     "Scientists had expected the beetles to change how they move their legs. Instead, high-speed footage showed the legs keep the same motion while the beetle bends its abdomen downward, a bit like a boat's rudder. Computer and lab models suggested 45 degrees would give the most turning force, but the beetles bend only about 30 degrees. That angle turned out to be the best trade-off, because a steeper bend adds drag. To test the idea, the team built a 3D-printed robot eight times larger than a real beetle, based on CT scans, and fitted it with propellers and remote controls. It was able to start a dive using the same strategy."
+    ],
+    "bigPicture": "The work shows how a small insect's body shape can solve a physics problem that engineers had calculated differently. The team says it will keep working on robots that move smoothly between the water's surface and underwater. Possible uses include better submarine designs and small aquatic robots that collect water quality data. The researchers are also looking at how the beetles seem to communicate through water waves, which could lead to further ideas.",
+    "source": "Tech Xplore",
+    "date": "2026-12-08T17:20:07.000Z",
+    "link": "https://techxplore.com/news/2026-12-fast-beetles-robots-beneath-surface.html",
+    "originalTitle": "Fast-diving beetles inspire robots that can slip beneath the water's surface"
+   },
    {
     "id": "technology-1796667601000-7",
     "headline": "Two cheap salts once dismissed for batteries can now store energy together",
@@ -447,35 +486,35 @@
     "date": "2026-12-02T18:40:12.000Z",
     "link": "https://techxplore.com/news/2026-12-electric-faster-potentially-cleaner-cement.html",
     "originalTitle": "New electric process offers a faster, potentially cleaner way to make cement"
-   },
-   {
-    "id": "technology-1796146806000-10",
-    "headline": "New flexible sensor separates stretch, bend and temperature, moving machines toward humanlike touch",
-    "summary": [
-     "Researchers at Rice University and Sungkyunkwan University in South Korea have built a flexible electronic sensor that can tell apart stretching, bending and temperature changes. In ordinary flexible sensors these sensations often get mixed into one electrical signal, which makes it hard to know what caused it. The team took a cue from human skin, which uses specialized receptors for different stimuli, and built the separation into the hardware itself. The work was published in Science Advances.",
-     "The sensor uses very thin silicon layers set in a soft, stretchable material. Silicon reacts to strain differently depending on its orientation, so the team angled the tiny sensing elements to favor either deformation or temperature, and used two layers to separate stretching from bending. The device stayed functional after 50,000 cycles of mechanical loading. Paired with a wireless link and a deep learning model, it identified eight objects and stimuli, such as a sponge, pen, eraser and heated or unheated metal plates, with over 95% accuracy. A model using a single mixed signal reached about 72%, and the system told heated from unheated plates in 98 of 100 measurements."
-    ],
-    "bigPicture": "Machines that can sense touch more like skin do could be useful wherever physical contact needs to be understood accurately. The researchers point to electronic skin, soft robotics, wearable health monitors and rehabilitation tools as possible areas. The results suggest that giving software cleaner information may help as much as building a more powerful algorithm. The team notes that more work is still needed to expand what the sensor can do.",
-    "source": "Tech Xplore",
-    "date": "2026-12-01T17:40:06.000Z",
-    "link": "https://techxplore.com/news/2026-12-flexible-sensor-machines-closer-humanlike.html",
-    "originalTitle": "Flexible sensor brings machines a step closer to humanlike touch"
-   },
-   {
-    "id": "technology-1796140812000-19",
-    "headline": "Printed Solar Film Sets Efficiency Record for Roll-to-Roll Manufacturing Method",
-    "summary": [
-     "British researchers have reported progress in making thin, flexible solar film that can go on surfaces too weak to hold ordinary glass-framed panels, such as building walls and lightweight industrial roofs. The film comes from a company called Power Roll. It is made in a process similar to newspaper printing, where the material is coated onto a moving roll. The work was done with the National Physical Laboratory, the University of Sheffield, Diamond Light Source and Durham University.",
-     "The film turned 12.5% of the sunlight reaching it into electricity. The research group says this is the highest efficiency reported for fully roll-to-roll perovskite solar film at this scale. In outdoor tests, the modules kept more than 80% of their starting performance for up to five months. The film also collects light from both sides and handles light arriving at wide angles better than silicon panels. It uses no indium or precious metals. The study appeared in Advanced Energy Materials."
-    ],
-    "bigPicture": "Many buildings and roofs cannot carry heavy solar panels, so a light, flexible film could open up surfaces that have been hard to use for solar power. The researchers and the company suggest that printing-style manufacturing could lower the cost and energy needed to make panels, though that is described as a possibility. The scientists also noted that the film's materials break down over time, and understanding how this happens could help guide future improvements. Longer outdoor testing would show whether the film can last long enough for wider use.",
-    "source": "Tech Xplore",
-    "date": "2026-12-01T16:00:12.000Z",
-    "link": "https://techxplore.com/news/2026-12-printable-solar-technology-deployment-walls.html",
-    "originalTitle": "Printable solar film technology allows deployment on walls and lightweight roofs"
    }
   ],
   "ai": [
+   {
+    "id": "ai-1796758808000-3",
+    "headline": "Microsoft's Brad Smith calls for legal limits on AI's most dangerous uses",
+    "summary": [
+     "Microsoft President Brad Smith said AI is advancing so fast that laws should now restrict its most dangerous capabilities. In a long online essay and a speech in Washington, he warned that AI is slipping out of human control and being misused more often. He pointed to a rise in cyberattacks, as AI models get better at finding software weaknesses and AI agents give individuals hacking abilities once limited to nation-states. He called for legal limits on both the development and the use of such capabilities.",
+     "Smith compared the idea to other high-risk fields, such as hospitals and nuclear power plants using radiological technology that ordinary people cannot, and laboratories handling dangerous pathogens under strict rules. He said uses like breaking encryption should be off limits to private parties. His other proposals include a bigger public-sector role in the riskiest AI research, and having cloud computing providers verify buyers and watch for misuse, much as banks know their customers. The AP report also says Senate Democratic leader Chuck Schumer called AI legislation a \"medium-term\" priority, while President Donald Trump has resisted steps that could hinder the AI industry."
+    ],
+    "bigPicture": "Smith's call adds a major technology company to the voices asking Congress to act on AI safety. The report notes that the CEOs of Anthropic and OpenAI have also said powerful models should be regulated and independently tested before release. Whether any of these ideas become law is unclear, since proposals are still under discussion in Congress and Schumer says writing legislation will take time. If rules do emerge, they could shape how AI is built, sold and monitored, though political disagreement over how far to go could also slow things down.",
+    "source": "Tech Xplore",
+    "date": "2026-12-08T19:40:08.000Z",
+    "link": "https://techxplore.com/news/2026-12-microsoft-industry-ai-safety-guardrails.html",
+    "originalTitle": "Microsoft president joins industry calls for AI safety guardrails and urges 'legal limits'"
+   },
+   {
+    "id": "ai-1796733059000-6",
+    "headline": "Brain cancer cells change identity by following rules, two new studies find",
+    "summary": [
+     "Glioblastoma is the most common and deadliest malignant brain tumor in adults. One reason it is so hard to treat is that its cells can differ widely from one another and switch between identities, which helps them escape treatments. Scientists had generally thought these switches happened mostly at random. Two studies published in Nature, by teams at EMBL, the German Cancer Research Center (DKFZ) and the Wellcome Sanger Institute, suggest otherwise.",
+     "The researchers built what they describe as the largest molecular atlas of glioblastoma so far, using DNA, RNA and epigenetic data from tumors of 12 patients. They found that cells tended to follow consistent pathways between states, and that cells in different states sat in distinct regions of the tumor. Lab models grown from patient tumor cells showed similar patterns. A separate analysis of more than 1 million patient cells pointed to molecular regulators that act as safeguards by limiting how easily cells can switch states."
+    ],
+    "bigPicture": "This work suggests that glioblastoma's flexibility may follow patterns that can be understood and perhaps influenced. Future treatments might aim not only to destroy tumor cells but also to limit their ability to adapt, for example with drugs or genetic approaches that activate these safeguards. The results so far come from patient samples, lab models and mice, so it is not yet known whether such an approach would work in people. Still, it points to a possible new direction for a disease that is almost always incurable.",
+    "source": "ScienceDaily",
+    "date": "2026-12-08T12:30:59.000Z",
+    "link": "https://www.sciencedaily.com/releases/2026/12/261202080923.htm",
+    "originalTitle": "AI reveals a hidden weakness in the deadliest form of brain cancer"
+   },
    {
     "id": "ai-1796636401000-8",
     "headline": "Anthropic CEO Open to Global AI Pause, But Only If China Joins",
@@ -592,35 +631,35 @@
     "date": "2026-12-02T16:00:48.000Z",
     "link": "https://techxplore.com/news/2026-12-anthropic-ai-holes-global-cybersecurity.html",
     "originalTitle": "Anthropic's AI has poked new holes in global cybersecurity. How worried should we be?"
-   },
-   {
-    "id": "ai-1796140104000-8",
-    "headline": "Anthropic Pushes Back Training of Its Newest AI Model by Six Weeks",
-    "summary": [
-     "Anthropic is postponing the training of its latest AI model by at least six weeks so it can check that the model meets safety standards. CEO Dario Amodei announced the change on Monday. He said the extra time will go toward strengthening security and improving alignment, which means making AI systems act in line with human values and intent.",
-     "Amodei said no specific security incident prompted the delay. He described it as a way to hold the company to a higher standard. The first stage of training, called pretraining, moves from November to January. He added that the delay will be extended if the company is not satisfied with its safety progress by January."
-    ],
-    "bigPicture": "Amodei called a six-week pause substantial in an industry where U.S. companies are rarely more than a few months apart. His essay also suggests what AI rules might look like, including mandatory testing by government agencies or licensed outside groups, and limits on training or deploying models that reach certain capability thresholds without matching safety gains. If ideas like these gain support, they could shape how AI companies and lawmakers approach safety checks in the future. For now, they are proposals from one company's CEO, and it remains to be seen how others in the industry will respond.",
-    "source": "Tech Xplore",
-    "date": "2026-12-01T15:48:24.000Z",
-    "link": "https://techxplore.com/news/2026-12-anthropic-delays-latest-ai-safety.html",
-    "originalTitle": "Anthropic delays the training of its latest AI model over safety concerns"
-   },
-   {
-    "id": "ai-1796116801000-15",
-    "headline": "UK Prime Minister Burnham Urges Global Guardrails as AI Nears a 'Tipping Point'",
-    "summary": [
-     "UK Prime Minister Andy Burnham said on Monday that AI development risks moving faster than humans can control it, and that the world urgently needs guardrails. He told Parliament's Liaison Committee that the UK's AI Security Institute believes, though it is not certain, that AI abilities could advance faster than our capacity to oversee them. Burnham added that the idea of AI building better models without human involvement has \"come a lot closer in recent months.\" He said controlling AI will be the main goal of Britain's year leading the G20 next year, with the aim of getting members to sign a \"Manchester compact\" at a November 2027 summit.",
-     "Burnham proposed four guardrails: humans must stay in control and be able to step in, developers must be open with governments and the public, independent experts must provide oversight, and the technology must be kept from \"bad actors.\" He also said a cyberattack that forced some Department for Work and Pensions services offline last week was enabled using AI tools, and that no one has yet been identified as responsible. His office said he spoke Saturday with Anthropic's Dario Amodei and Google DeepMind's Demis Hassabis, and plans to speak with OpenAI's Sam Altman. Amodei said Anthropic is delaying the next stage of its latest model by six weeks to strengthen safety."
-    ],
-    "bigPicture": "Burnham's remarks put AI oversight on the agenda of one of the world's major international forums, and the 2027 G20 summit could become a test of whether large economies can agree on shared rules. His stance contrasts with U.S. President Donald Trump, who has prioritized winning the AI race against China, so reaching agreement might prove difficult. Anthropic's delay hints that some developers may be willing to slow down for safety, though it is only one example. Whether any of this leads to firm international safeguards remains uncertain.",
-    "source": "Tech Xplore",
-    "date": "2026-12-01T09:20:01.000Z",
-    "link": "https://techxplore.com/news/2026-12-uk-burnham-world-ai-technology.html",
-    "originalTitle": "UK's Burnham warns the world is at an AI tipping point and the technology needs guardrails"
    }
   ],
   "ourworld": [
+   {
+    "id": "ourworld-1796765406000-0",
+    "headline": "NASA's Two Mars Rovers Set Distance and Longevity Records This Year",
+    "summary": [
+     "NASA's Perseverance rover is now the farthest-traveled vehicle on another world. On Oct. 11, its odometer reached 45.22 kilometers (28.10 miles), just past the 45.16 kilometers covered by the Opportunity rover over nearly 15 years. Perseverance got there about 5½ years after landing at Jezero Crater in 2021, and its self-driving software judged the terrain for more than 90% of the distance.",
+     "Curiosity, which landed in Gale Crater in 2012, climbed a vertical kilometer (0.62 miles) up Mount Sharp on Aug. 26. On Dec. 23, it is due to pass Opportunity's total of 5,111 Martian days, which would make it the longest-operating spacecraft on another planet. Details from both missions were shared at a news briefing at the American Geophysical Union meeting in San Francisco."
+    ],
+    "bigPicture": "The flakes suggest that the start of Mars' drier era was surprisingly wet, which could mean Gale Crater stayed habitable for longer than thought. Perseverance's next stops are expected to take it to some of the oldest and most varied rocks on Mars, which might offer new clues about the planet's volcanic and watery past. Curiosity is headed toward wind-carved cliffs it should reach within 18 months, and how that layer formed is still unknown. NASA's Mars program director said the science from these rovers helps with understanding the planet and planning future missions.",
+    "source": "Phys.org",
+    "date": "2026-12-08T21:30:06.000Z",
+    "link": "https://phys.org/news/2026-12-nasa-mars-rovers-year-milestones.html",
+    "originalTitle": "NASA's Mars rovers close out the year with new milestones"
+   },
+   {
+    "id": "ourworld-1796723567000-42",
+    "headline": "NASA's Roman Space Telescope Shares Its First Images of the Universe",
+    "summary": [
+     "NASA has released the first seven pictures from its Roman Space Telescope, which launched in August and cost $4.3 billion. The images were shown on Monday at the American Geophysical Union's annual meeting in San Francisco. They include glowing star-forming regions called nebulas and the Large Magellanic Cloud, a small companion galaxy to our Milky Way. Each picture was gathered in a matter of hours, whereas the telescope's predecessors needed years for comparable results.",
+     "One standout is a mosaic of the Milky Way's center, built from 28 Roman fields of view and holding 300 million stars. NASA's astrophysics director, Shawn Domagal-Goldman, picked it as his favorite and said of it, \"That's home.\" Senior project scientist Julie McEnery said you can zoom in again and again and find \"galaxies all the way down.\" The telescope is still being fine-tuned, and official science operations are set to begin next month."
+    ],
+    "bigPicture": "Roman will repeatedly survey the sky and look into dark energy and dark matter, which make up almost everything in the cosmos. The Hubble and Webb telescopes are expected to follow up on the most intriguing objects Roman finds, including many worlds that orbit other stars. Located 1 million miles from Earth, Roman has enough fuel to keep scanning for another two decades. That could give scientists a steady stream of new targets to study, and McEnery described these first images as only a small peek at what the telescope can do.",
+    "source": "Phys.org",
+    "date": "2026-12-08T09:52:47.000Z",
+    "link": "https://phys.org/news/2026-12-pictures-nasa-roman-space-telescope.html",
+    "originalTitle": "First pictures from NASA's Roman Space Telescope reveal the vast beauty of the universe"
+   },
    {
     "id": "ourworld-1796675829000-8",
     "headline": "NASA Shares First Seven Images From Its New Roman Space Telescope",
@@ -750,35 +789,35 @@
     "date": "2026-12-02T18:20:02.000Z",
     "link": "https://phys.org/news/2026-12-dart-minutes-dimorphos-orbit-hera.html",
     "originalTitle": "DART shaved 33 minutes off Dimorphos's orbit. Now Hera shows the crater"
-   },
-   {
-    "id": "ourworld-1796161801000-13",
-    "headline": "Study links human-caused warming to a much likelier, stronger 2026 El Niño",
-    "summary": [
-     "A new study in Environmental Research Letters finds that human-caused climate change made an El Niño as strong as the one forecast for 2026–27 about six times more likely. The researchers' estimate ranges from three to 18 times. The authors describe it as the first study to confidently attribute the strength of a single El Niño event to warming from human greenhouse gas emissions.",
-     "The team, led by the University of Melbourne and the ARC Center of Excellence for 21st Century Weather, compared climate model simulations of today's climate with simulations of a preindustrial world. They used a new measure, the Relative Oceanic Niño Index, which compares warmth in the central-eastern Pacific with the rest of the tropics so that general ocean warming is filtered out. The current event is forecast to reach 3.23°C on this index. If it does, it would pass the strong 1982–83 El Niño, which brought drought, flooding and severe tropical cyclones in many places."
-    ],
-    "bigPicture": "El Niño is part of a natural climate cycle that influences rainfall, temperature extremes and severe weather in Australia and many other regions, so changes in how strong it gets can matter widely. The researchers say planning for climate risks may need to be based on a shifting baseline of El Niño risk rather than on the historical record. Co-author Mandy Freund said that if greenhouse gas emissions keep rising, events once seen as exceptional could become more intense and more frequent. The 2026–27 forecast has not yet played out, so whether it sets a record remains to be seen.",
-    "source": "Phys.org",
-    "date": "2026-12-01T21:50:01.000Z",
-    "link": "https://phys.org/news/2026-12-climate-potentially-el-nio.html",
-    "originalTitle": "Climate change makes a potentially record-breaking El Niño about six times as likely, study finds"
-   },
-   {
-    "id": "ourworld-1796131591000-36",
-    "headline": "Telescope reveals 'pearl string' gas chains around a star that survived a 1181 explosion",
-    "summary": [
-     "Astronomers have taken the most detailed look yet at Pa 30, the remains of a stellar explosion that people recorded in the night sky in 1181. Using the Gemini North telescope in Hawaii, an international team found that the streaks of material spreading outward are not smooth. They are chains of huge gas knots, like pearls on a string. Each knot is more than ten times wider than Neptune's orbit, and the planetary region of our solar system would fit inside one about ten times. The results appeared in The Astrophysical Journal.",
-     "The team also found about ten times as many filaments as earlier images had shown, and the knots look strikingly similar in size. At the center sits a surviving 'zombie star' that the blast did not destroy. It is almost exactly in the middle of the nebula, which suggests it received very little push from the explosion and that the blast may have been highly symmetric. Pa 30 is about 7,500 light-years away and is the only known remnant of its kind in the Milky Way. A citizen scientist first spotted it in 2013, and it was later linked to records made in Japan, China and the Arab world."
-    ],
-    "bigPicture": "Pa 30 is close enough to study in fine detail, and it is the only example in our galaxy where the surviving star can be seen directly. That makes it a useful test case for a rare kind of explosion called a Type Iax supernova. One proposed explanation involves a collision between two white dwarfs. Researchers say they are keen to model the knots, and doing so could teach them more about how the nebula formed. Researchers also think that as telescopes survey more of the sky, similar remnants could turn up elsewhere in the Milky Way.",
-    "source": "ScienceDaily",
-    "date": "2026-12-01T13:26:31.000Z",
-    "link": "https://www.sciencedaily.com/releases/2026/11/261130004243.htm",
-    "originalTitle": "A star exploded nearly 850 years ago but somehow survived"
    }
   ],
   "wellbeing": [
+   {
+    "id": "wellbeing-1796704634000-4",
+    "headline": "Mouse study finds sucralose and stevia may leave effects that reach later generations",
+    "summary": [
+     "Researchers studied 47 mice split into three groups. One group drank plain water, and the other two drank water with sucralose or stevia, in amounts comparable to what people might consume in a typical diet. The mice were then bred for two generations, and the offspring were never given sweeteners. The work was published in Frontiers in Nutrition.",
+     "Both sweeteners changed the gut bacteria and lowered levels of short-chain fatty acids, which are helpful compounds made when gut bacteria break down fiber. The lower levels also appeared in both later generations. Sucralose had the stronger and more lasting effects. It was linked to more potentially disease-causing bacteria, fewer beneficial ones, and gene activity changes tied to inflammation and metabolism. Some of these were still seen two generations on. Stevia's effects on gene activity were weaker and did not last beyond the first generation of offspring."
+    ],
+    "bigPicture": "Sweeteners are widely used by people trying to cut sugar, so questions about their long-term effects are of broad interest. This was a study in mice, and the lead author said the findings do not show that sweeteners are responsible for rising obesity or metabolic problems. The results may point to a way that diet could influence how genes are regulated, possibly through gut bacteria. Further research would be needed to learn whether anything similar happens in people.",
+    "source": "ScienceDaily",
+    "date": "2026-12-08T04:37:14.000Z",
+    "link": "https://www.sciencedaily.com/releases/2026/12/261203013104.htm",
+    "originalTitle": "Popular sweeteners may have hidden effects that last for generations"
+   },
+   {
+    "id": "wellbeing-1796683171000-6",
+    "headline": "Iron-rich pearl millet may support toddlers' gut health, unlike some iron supplements",
+    "summary": [
+     "Researchers studied 223 toddlers aged 12 to 18 months in Mumbai's urban slums. Half ate meals made with a specially bred pearl millet that has nearly three times the iron of ordinary millet, plus more zinc. The other half ate regular pearl millet. The trial ran for nine months, and meals were served at 20 feeding sites.",
+     "Iron deficiency affects about one in four people worldwide, and iron supplements can upset the balance of gut microbes and cause symptoms such as constipation or diarrhea. In this study, the children who ate the iron-rich millet did not show those unwanted changes. Their gut microbes instead showed stronger signs of defending against germs, including making natural antibiotic-like substances, and changes linked to antioxidant activity. By the end, they also had lower levels of markers tied to harmful bacteria."
+    ],
+    "bigPicture": "Iron deficiency is a common problem, and it can be especially serious for young children. These results suggest that food-based approaches might one day offer a gentler alternative or complement to supplements. More research would be needed to confirm the findings and to see whether they hold in other groups of people. If they do, nutrient-rich crops could become one of several tools for improving nutrition while looking after gut health.",
+    "source": "ScienceDaily",
+    "date": "2026-12-07T22:39:31.000Z",
+    "link": "https://www.sciencedaily.com/releases/2026/12/261201200735.htm",
+    "originalTitle": "Ancient grain packed with iron reveals surprising gut health benefits"
+   },
    {
     "id": "wellbeing-1796618970000-4",
     "headline": "Mouse study finds keto weight loss may stem from liver stress, not health gains",
@@ -908,32 +947,6 @@
     "date": "2026-12-02T12:13:08.000Z",
     "link": "https://www.sciencedaily.com/releases/2026/11/261128193123.htm",
     "originalTitle": "Ultra-processed foods may change your brain in just two weeks"
-   },
-   {
-    "id": "wellbeing-1796126493000-2",
-    "headline": "Cochrane review finds little evidence turmeric supplements ease knee osteoarthritis pain",
-    "summary": [
-     "A new Cochrane review has looked again at whether turmeric supplements help with knee osteoarthritis pain. The international team analyzed nine studies with 1,245 participants. These trials compared turmeric products with a placebo, anti-inflammatory drugs such as ibuprofen and diclofenac, and acetaminophen. Overall, the researchers found no convincing evidence of a meaningful benefit, and the supplements were not shown to work better than a placebo or anti-inflammatory medicines.",
-     "The review also checked how trustworthy the available trials were, something earlier reviews had not done in the same way. Concerns were raised about 10 trials, and because they were not resolved, those trials were left out. The team also noted that earlier reviews included a broader mix of studies, which may help explain why their conclusions were more positive. The researchers say limits in the existing studies mean some uncertainty remains."
-    ],
-    "bigPicture": "For people living with knee osteoarthritis, this is a reminder that a popular spice-based supplement may not deliver the pain relief many hope for. The lead author, a rheumatologist, said he would not routinely recommend turmeric supplements, but would talk through what is known and unknown if a patient asked. The review also shows why checking the trustworthiness of trials matters when drawing conclusions about treatments. A better understanding of how osteoarthritis works could, in time, help researchers develop more effective treatments.",
-    "source": "ScienceDaily",
-    "date": "2026-12-01T12:01:33.000Z",
-    "link": "https://www.sciencedaily.com/releases/2026/11/261129014715.htm",
-    "originalTitle": "Turmeric supplements may not relieve arthritis pain after all"
-   },
-   {
-    "id": "wellbeing-1796099545000-4",
-    "headline": "Large review links higher ultra-processed food intake to greater chronic disease risk",
-    "summary": [
-     "Researchers combined the results of 51 long-term studies that followed about 8.8 million people in the Americas, Europe, Asia and Oceania. Ultra-processed foods are ready-to-eat or heat-and-serve products made with extensive industrial processing. They usually contain many additives and a lot of calories, sugar and salt, but little fiber, protein, vitamins or minerals. People who ate more of them were more likely to develop several chronic health problems, including digestive diseases, high blood pressure, metabolic syndrome and diabetes, and were more likely to die. In general, the risks rose as the amount of these foods increased.",
-     "For every extra 100 grams eaten per day, the review found a 14% higher risk of cardiovascular events, 4% for cancer, 3% for death from any cause, and 2% for metabolic syndrome and diabetes. Separately, each extra 10% of the diet made up of these foods was linked to a 16% higher risk of metabolic syndrome and diabetes. The authors note limits to the evidence. Food intake was self-reported, which can be inaccurate, and people under 18 were not included. Heavy consumers of these foods may also share other habits that affect health, so the findings cannot show that the foods directly cause the problems."
-    ],
-    "bigPicture": "Chronic conditions often occur together, so the researchers suggest that eating fewer ultra-processed foods and choosing minimally processed alternatives could help with prevention and with care in primary medicine. Lab research points to possible explanations, such as combined additives, disruption of gut bacteria, inflammation, insulin resistance, and compounds formed during heating. These ideas are still being explored, and this review cannot prove that the foods themselves are the cause. The findings may add to the discussion about how much of these foods is reasonable, but they do not set a safe limit.",
-    "source": "ScienceDaily",
-    "date": "2026-12-01T04:32:25.000Z",
-    "link": "https://www.sciencedaily.com/releases/2026/11/261129014728.htm",
-    "originalTitle": "Massive study of 8.8 million people links ultra-processed foods to eight major health risks"
    }
   ]
  }
