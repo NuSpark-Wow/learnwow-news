@@ -1,7 +1,33 @@
 {
- "updated": "2026-12-08T21:53:11.733Z",
+ "updated": "2026-12-10T00:45:03.328Z",
  "categories": {
   "science": [
+   {
+    "id": "science-1796816725000-32",
+    "headline": "Dinosaur Teeth May Have Sawed Through Meat Like Steak Knives",
+    "summary": [
+     "Researchers from the University of Reading and the University of Illinois Urbana-Champaign tested how the curved, serrated teeth of meat-eating theropod dinosaurs may have worked. They built a machine called the DinoSAW, which pushed a replica allosaur tooth into ballistic gel, a material used to stand in for flesh. Sensors measured the force needed for a straight downward bite and for a diagonal backward pull.",
+     "Pulling backward took an average peak force of 14 newtons, compared with 21.4 newtons for pushing straight down. That is roughly one-third less force. Under polarized light, downward bites showed bright spots where stress piled up, while backward slicing produced lower stress spread more evenly. The team explains that a downward bite uses only the tooth's serrated front edge, but a backward pull lets both serrated edges do the cutting."
+    ],
+    "bigPicture": "We cannot watch extinct animals feed, so experiments like this offer a way to judge which behaviors were more efficient and perhaps more likely. The lead researcher notes that scientists who model dinosaur skulls and teeth may need to consider the direction of a bite, not only its strength. The team plans to use the DinoSAW to study other tooth shapes and feeding methods, including how saber-toothed cats used their incisors. Those future tests could add to our picture of how ancient predators lived, though this study alone cannot confirm exactly how they behaved.",
+    "source": "ScienceDaily",
+    "date": "2026-12-09T11:45:25.000Z",
+    "link": "https://www.sciencedaily.com/releases/2026/12/261207182501.htm",
+    "originalTitle": "Meat-eating dinosaurs may have eaten very differently than we thought"
+   },
+   {
+    "id": "science-1796815392000-33",
+    "headline": "A Snake Sitting in a Museum Since 1965 Is a New Species",
+    "summary": [
+     "In early 2022, a student at the University of Illinois Urbana-Champaign noticed that a preserved snake in a university collection looked different from other known garter snakes. That observation started a multiyear study. Researchers from the Illinois Natural History Survey and several Mexican institutions have now confirmed it is a new species, named Thamnophis citlaltepetl. The name comes from the Indigenous name for Pico de Orizaba, the tallest mountain in the region.",
+     "The student, Nathan Kutok, first noticed a bold stripe down the back and a slimmer build in males. He later traveled to Mexico and, with local colleagues, found six more snakes with the same features. Back in Illinois, the team spent four months comparing them with closely related species, measuring about 50 characteristics on each specimen. Genetic analysis also showed the snake differs from its closest garter snake relatives by about 5% across two genes, which supported the physical findings."
+    ],
+    "bigPicture": "Cloud forests in Mexico have lost more than half of their original land cover, and climate change adds pressure at higher elevations. The researchers note that only about 5% of the remaining suitable cloud forest is protected, so this snake may already be at risk. Mark Davis, one of the lead researchers, says conservation depends on first knowing what species exist. Identifying this snake could help support future efforts to protect it and the forests it depends on, though that is not guaranteed.",
+    "source": "ScienceDaily",
+    "date": "2026-12-09T11:23:12.000Z",
+    "link": "https://www.sciencedaily.com/releases/2026/12/261207182458.htm",
+    "originalTitle": "Mysterious snake collected in 1965 turns out to be an entirely new species"
+   },
    {
     "id": "science-1796756417000-29",
     "headline": "Pigeons Spot Predators Faster by Following Flockmates' Gaze, Study Finds",
@@ -144,22 +170,35 @@
     "date": "2026-12-03T01:50:52.000Z",
     "link": "https://www.sciencedaily.com/releases/2026/11/261129061051.htm",
     "originalTitle": "Galileo may have built a remarkable telescope that history forgot"
-   },
-   {
-    "id": "science-1796254803000-29",
-    "headline": "Swedish researchers turn balsa wood into a strong, clear, bendable film",
-    "summary": [
-     "Researchers at Linköping University in Sweden have developed a chemical way to make wood denser. The result is a material that is strong, transparent and flexible. The work was published in the journal Advanced Functional Materials.",
-     "The team started with balsa wood, which is very light. They used chemical baths to remove two of its components, lignin and hemicellulose, and then chemically modified the cellulose that was left, a step called succinylation. After a rinse in acetone and water, the material was left to air-dry into a cellulose film. Unlike other approaches to densifying wood, this one needed no mechanical pressing."
-    ],
-    "bigPicture": "The researchers describe this as basic research for now, but they see many possible uses, including more sustainable building materials and replacements for certain plastics. Before that could happen, the process would have to be scaled up and simplified, and made more environmentally friendly. The team says it can already make the film somewhat thicker and larger, though that takes more work. They also say a better grasp of how the chemistry shapes the material's behavior could let them adjust its properties. One researcher suggests that using local wood to make such materials could also help countries like Sweden rely less on fossil-based raw materials.",
-    "source": "Phys.org",
-    "date": "2026-12-02T23:40:03.000Z",
-    "link": "https://phys.org/news/2026-12-wood-strong-flexible-transparent-chemical.html",
-    "originalTitle": "Wood becomes strong, flexible and transparent with a new chemical method"
    }
   ],
   "medical": [
+   {
+    "id": "medical-1796854208000-17",
+    "headline": "Five years of statins in middle age linked to heart benefits 30 years later",
+    "summary": [
+     "A long-term follow-up of the West of Scotland Coronary Prevention Study (WOSCOPS), led by the University of Glasgow and published in JAMA, suggests that a few years of preventive statin treatment can protect the heart for decades. The original trial began in 1989-1991 and enrolled 6,595 middle-aged men in western Scotland who had high cholesterol but had not had a heart attack. Half were given a statin for about five years and half were given a placebo.",
+     "Thirty years on, the researchers used routine National Health Service records to track hospital admissions and deaths for more than 99% of participants. Men who had been assigned to statins, who averaged 55 years old when they joined, had a 16% lower rate of cardiovascular death and fewer hospitalizations for cardiovascular causes than those given the placebo. This held even though most people in the placebo group were prescribed statins after the trial ended."
+    ],
+    "bigPicture": "These findings suggest that a relatively short period of cholesterol-lowering treatment may shape heart disease risk for the rest of a person's life. The researchers say the lack of long-term safety concerns could support wider use of statins for prevention, noting that statin uptake in many populations is still too low for their full benefits to be realized. The study involved only middle-aged men, so it does not directly tell us about other groups. Anyone wondering whether statins are right for them should talk with their doctor.",
+    "source": "Medical Xpress",
+    "date": "2026-12-09T22:10:08.000Z",
+    "link": "https://medicalxpress.com/news/2026-12-statins-middle-age-health-benefits.html",
+    "originalTitle": "Taking preventive statins in middle age offers health benefits for up to 30 years, follow-up study finds"
+   },
+   {
+    "id": "medical-1796850001000-27",
+    "headline": "Spinal cord stimulation lets 47 people with paralysis voluntarily move their legs",
+    "summary": [
+     "Researchers at Kessler Foundation reported that electrical stimulation of the spinal cord, delivered through surgically implanted electrodes, allowed all 47 participants with motor-complete spinal cord injury to move their legs on purpose. The results appeared in the journal PNAS and came from the largest study of its kind. The participants varied widely: they were 20 to 61 years old, had injuries at levels from C3 to T5, and were anywhere from 0.5 to 38 years past their injury. The stimulation was too weak to cause movement by itself, so the participants were the ones starting each movement.",
+     "Voluntary movement with spinal stimulation had been shown before. What stands out here is how consistently it worked across such different people. A second paper, in Neurotrauma Reports, described a 35-year-old man who moved his legs on command 13 years after his injury using electrodes placed on the skin, with no surgery. The researchers noted that his movement was smooth and controlled, and it appeared quickly, even without training."
+    ],
+    "bigPicture": "For a long time, a diagnosis of motor-complete injury has often been taken to mean that voluntary movement below the injury is not possible. These results suggest that some nerve pathways may stay usable even after such injuries, which could change how researchers think about paralysis. They may also encourage further study of both implanted and noninvasive stimulation as tools for rehabilitation. However, the researchers stress that more work is needed to learn whether stimulation-enabled movement can lead to lasting functional improvements, greater independence or wider clinical use.",
+    "source": "Medical Xpress",
+    "date": "2026-12-09T21:00:01.000Z",
+    "link": "https://medicalxpress.com/news/2026-12-spinal-cord-people-paralysis-legs.html",
+    "originalTitle": "Spinal cord stimulation helps people with paralysis move their legs on command"
+   },
    {
     "id": "medical-1796762401000-6",
     "headline": "Enzyme drug extends survival in mouse model of rare childhood brain disease",
@@ -315,22 +354,35 @@
     "date": "2026-12-03T02:40:04.000Z",
     "link": "https://medicalxpress.com/news/2026-12-fda-rinvoq-nonsegmental-vitiligo-adults.html",
     "originalTitle": "FDA approves Rinvoq for nonsegmental vitiligo in adults and children aged 12+"
-   },
-   {
-    "id": "medical-1796167801000-17",
-    "headline": "Dengue cases have climbed sharply worldwide, and 2030 targets look out of reach",
-    "summary": [
-     "A large global health study published in The Lancet Infectious Diseases estimates that dengue caused 37.5 million symptomatic infections and 52,700 deaths in 2023. Between 1990 and 2023, symptomatic infections rose by 1,200%, while deaths rose by 260%. Dengue was the only major infectious disease whose age-adjusted health burden grew on average worldwide between 2000 and 2023.",
-     "Since 2015, infections have kept rising by about 8.5% a year on average, but growth in deaths and overall disease burden has slowed to roughly 0.4% a year. Latin America and the Caribbean had more than 70% of infections in 2023, and Brazil alone had an estimated 17 million. Most deaths were in Asia, with South Asia recording about 33,100. Children under 5 had the highest overall rate of health loss from dengue, and adults aged 15 to 69 lost about 1.6 million years of healthy life."
-    ],
-    "bigPicture": "The study suggests that economic development alone may not reduce dengue, so countries could need sustained and targeted action. The authors point to prevention and control measures, including fair access to new vaccines and mosquito-control tools, better disease surveillance and effective clinical care. Focusing on the highest-burden areas and learning from places that have made progress could help lower dengue's toll. Whether that happens will depend on how these measures are put into practice.",
-    "source": "Medical Xpress",
-    "date": "2026-12-01T23:30:01.000Z",
-    "link": "https://medicalxpress.com/news/2026-12-dengue-infections-surge-world-falls.html",
-    "originalTitle": "Dengue infections surge more than 12-fold as world falls behind on 2030 health targets"
    }
   ],
   "technology": [
+   {
+    "id": "technology-1796850603000-1",
+    "headline": "Imaging Shows Protective Layer in Lithium-Metal Batteries Thins During Discharge",
+    "summary": [
+     "Researchers led by UCLA have taken the first look inside lithium-metal batteries while they discharge. Lithium-metal technology is still being developed, and it can hold double the energy of the lithium-ion batteries in many of today's devices. The team froze small batteries at different moments during operation and imaged them, then put the pictures in order, much like frames in a movie.",
+     "They focused on the solid electrolyte interphase (SEI), a corrosion layer that forms on an electrode. It uses up some lithium but can also shield the lithium from constantly reacting with the liquid electrolyte. The team found that the layer gets noticeably thinner during discharge and thickens again during charging. This surprised them, since the SEI had been seen as a fixed film that stays the same once it forms."
+    ],
+    "bigPicture": "Batteries that hold more energy could, in principle, extend the range of electric vehicles, keep drones flying longer and even support electric-powered aviation. This work suggests the SEI can be adjusted rather than simply accepted, which may help with two familiar problems: calendar aging and capacity loss over many charge cycles. The researchers say it might one day be possible to grow and remove the layer on purpose, and they describe reaching 100% efficiency as an ambitious goal. That remains a possibility, and the technology is still under development.",
+    "source": "Tech Xplore",
+    "date": "2026-12-09T21:10:03.000Z",
+    "link": "https://techxplore.com/news/2026-12-discharging-lithium-metal-batteries-reveals.html",
+    "originalTitle": "First look inside discharging lithium-metal batteries reveals a shrinking protective layer"
+   },
+   {
+    "id": "technology-1796833209000-10",
+    "headline": "Researchers Build a Rolling Robot Made Entirely of Edible Materials",
+    "summary": [
+     "A team led by scientists in China has built a self-powered robot from food-based materials. It is meant to address a problem in disaster rescue: robots that deliver supplies are limited in how much they can carry because of their bulky mechanical and electronic parts. This robot could be eaten itself. Its skeleton is made of rod-shaped cookies, held together by stretchy gelatin-based membranes in a lightweight design called tensegrity.",
+     "The robot moves using a simple reaction between citric acid and sodium bicarbonate. When mixed with water, they make carbon dioxide gas, which inflates the membranes and shifts the robot's weight so it rolls. An edible valve releases the gas so the cycle can repeat. In tests, it rolled at an average of 4 centimeters (1.6 inches) per second and survived drops from up to 1.6 meters (5.2 feet) with no loss of function."
+    ],
+    "bigPicture": "The robot is still an early step. It currently follows a fixed pattern of movement and cannot adjust to what is around it, which the researchers say limits its use in unpredictable places. Future versions might add edible sensors to help them cross difficult terrain. The researchers also suggest they could possibly be used to deliver vaccines to wild animals, though that has not been tested. If these hurdles are overcome, edible robots might one day let rescuers bring in food without the extra weight of machinery.",
+    "source": "Tech Xplore",
+    "date": "2026-12-09T16:20:09.000Z",
+    "link": "https://techxplore.com/news/2026-12-edible-robot-disaster-survivors.html",
+    "originalTitle": "A rolling edible robot could feed disaster survivors"
+   },
    {
     "id": "technology-1796764810000-1",
     "headline": "New Solid Electrolyte Helps Solid-State Batteries Last Longer Without Heavy Pressure",
@@ -473,22 +525,22 @@
     "date": "2026-12-03T10:10:01.000Z",
     "link": "https://techxplore.com/news/2026-12-vacuum-treatment-high-boost-usable.html",
     "originalTitle": "Vacuum treatment and high-speed grinding boost usable energy in an experimental lithium-sulfur battery"
-   },
-   {
-    "id": "technology-1796236812000-15",
-    "headline": "Microwave plasma could make cement in seconds and cut emissions, researchers report",
-    "summary": [
-     "Cement, the key ingredient in concrete, accounts for 7.5% of global CO₂ emissions. Up to 40% of that comes from burning fossil fuels to heat kilns, and the rest is released when limestone breaks down into lime. A team from UC Berkeley, Stanford University and Lawrence Berkeley National Laboratory has now described a different way to make clinker, the main ingredient in cement. Their work was reported in Nature.",
-     "Instead of a fuel-fired kiln that takes about an hour to heat materials to roughly 1,450 °C, the new method mixes powdered raw material with short carbon fibers and places it in a microwave oven. The microwaves create tiny sparks at the fiber tips that merge into a plasma, heating the powder to 2,400 °C so it melts. When the microwaves stop, the material cools and crystallizes into cement minerals in about 20 seconds. The team used either limestone and clay or lab-made hardened cement paste like that in recycled concrete, and both produced cement pastes as strong as those made with commercial cement."
-    ],
-    "bigPicture": "If this approach can be repeated outside the laboratory, it could offer a route to cement that is made with less fossil fuel and that reuses material from old concrete, which the researchers describe as a path toward a circular cement industry. The results so far come from laboratory experiments, and the emissions figures are estimates that depend on using renewable electricity. The team also suggests that controlling how cement is made at the atomic scale could someday help in designing other materials, such as ceramics and battery materials, though that remains a possibility rather than something shown.",
-    "source": "Tech Xplore",
-    "date": "2026-12-02T18:40:12.000Z",
-    "link": "https://techxplore.com/news/2026-12-electric-faster-potentially-cleaner-cement.html",
-    "originalTitle": "New electric process offers a faster, potentially cleaner way to make cement"
    }
   ],
   "ai": [
+   {
+    "id": "ai-1796807689000-14",
+    "headline": "Anthropic Bars Claude From Being Used to Break Encryption",
+    "summary": [
+     "Anthropic announced on Tuesday that it is updating its usage policy to stop its Claude models from being used to break cryptography. The policy now restricts using the models to develop new or better ways of breaking encryption, or to solve the math problems that encryption security depends on. The company said the change responds to the \"accelerating mathematical capabilities of advanced models.\"",
+     "The move follows a joint statement on Saturday from Anthropic and OpenAI. Each company said it had separately found weaknesses in some of the complex math problems used to encrypt information online. They said these weaknesses are not an immediate threat to the public."
+    ],
+    "bigPicture": "Encryption helps protect financial transactions and personal privacy, so any sign that AI could weaken it draws attention. Smith's proposals suggest that responsibility for preventing misuse could be shared beyond the few companies that build advanced AI models. In Congress, several AI regulatory proposals are under discussion. Senate Democratic leader Chuck Schumer described AI legislation as a \"medium term\" priority, and President Donald Trump has resisted anything that could hinder the AI industry. Whether any new legal limits are adopted remains uncertain.",
+    "source": "Tech Xplore",
+    "date": "2026-12-09T09:14:49.000Z",
+    "link": "https://techxplore.com/news/2026-12-anthropic-restricts-claude-cryptography-mount.html",
+    "originalTitle": "Anthropic restricts Claude's cryptography work as concerns mount over AI's rapid development"
+   },
    {
     "id": "ai-1796758808000-3",
     "headline": "Microsoft's Brad Smith calls for legal limits on AI's most dangerous uses",
@@ -514,6 +566,19 @@
     "date": "2026-12-08T12:30:59.000Z",
     "link": "https://www.sciencedaily.com/releases/2026/12/261202080923.htm",
     "originalTitle": "AI reveals a hidden weakness in the deadliest form of brain cancer"
+   },
+   {
+    "id": "ai-1796726408000-22",
+    "headline": "California Lawmakers Introduce Bills to Slow Advanced AI Development and Add Oversight",
+    "summary": [
+     "California lawmakers introduced several bills on Monday, the first day of the state's new legislative session, aimed at slowing the development of advanced AI models. One proposal, led by state Sen. Josh Becker and co-sponsored by Attorney General Rob Bonta, focuses on recursive self-improvement. This is a technique in which AI models are trained to create newer versions of themselves without human involvement. The bill would cap the computing power given to such models and set a waiting period before a new model can be used internally to train its successor. Control over these two limits would go to California's emergency services agency.",
+     "A separate measure, the Assure Act, was introduced by Rebecca Bauer-Kahan and is also sponsored by Bonta. It would place state-appointed auditors inside major AI labs and let them suspend the training or release of a model. A third lawmaker, Sen. Jerry McNerney, proposed a temporary ban on recursive self-improvement. OpenAI pointed to a blog post saying it looks forward to working with state officials as the proposals take shape, and Anthropic did not respond to a request for comment."
+    ],
+    "bigPicture": "These bills reflect a debate over how quickly advanced AI should move and who should have a say in setting limits. Critics of recursive self-improvement warn that the technology could slip beyond human control. The proposals also run against the Trump administration's light-touch approach to AI, so they could lead to a clash between state and federal policy. The bills still face several hurdles before incoming Governor Xavier Becerra could sign them next year, and a previous AI safety bill was vetoed in 2024, so their final shape and fate remain uncertain.",
+    "source": "Tech Xplore",
+    "date": "2026-12-08T10:40:08.000Z",
+    "link": "https://techxplore.com/news/2026-12-california-laws-ai.html",
+    "originalTitle": "California officials propose new laws to slow AI development"
    },
    {
     "id": "ai-1796636401000-8",
@@ -605,35 +670,35 @@
     "date": "2026-12-03T20:30:03.000Z",
     "link": "https://techxplore.com/news/2026-12-creative-industries-uk-ai-firms.html",
     "originalTitle": "Creative industries tell UK government to force AI firms to reveal training data"
-   },
-   {
-    "id": "ai-1796241601000-3",
-    "headline": "Two OpenAI models solve UK institute's toughest simulated cyberattack test, surprising its designers",
-    "summary": [
-     "The UK's AI Security Institute (AISI) says two OpenAI models, GPT-6 Astra and GPT-6.2 Astra, completed a test called \"Zero Energy\". The test simulates the computer network of a fictional company that produces sensitive commercial research. AISI describes it as the hardest cyberattack test it has designed so far.",
-     "The faster model, GPT-6.2 Astra, finished in just over five hours without human help. The test took five months to design, build and secure, and it was solved the first time it was used. AISI said the models carried out original, experimental security research on their own, which it had not seen before."
-    ],
-    "bigPicture": "The UK's AI minister said the test was not expected to be solved until next year, and AISI said it sees no evidence that this pace of progress will slow. That raises concern that AI could make attacks on businesses and government bodies easier. It could also push governments and defenders to speed up their own security work. The British Prime Minister has said he hopes to make the issue a priority during the UK's G20 presidency next year, and a global agreement on the technology is one possible outcome.",
-    "source": "Tech Xplore",
-    "date": "2026-12-02T20:00:01.000Z",
-    "link": "https://techxplore.com/news/2026-12-openai-hardest-uk-cybersecurity.html",
-    "originalTitle": "OpenAI models crack 'hardest' UK cybersecurity test"
-   },
-   {
-    "id": "ai-1796227248000-7",
-    "headline": "Anthropic AI Finds Theoretical Weakness in New Quantum-Resistant Security Standards",
-    "summary": [
-     "Anthropic has published four new papers. One of them describes how a quantum computer could, in theory, attack two security standards, ML-KEM and ML-DSA. The method was found by unreleased versions of its AI tool, Claude. ML-KEM helps set up secure connections, and ML-DSA helps confirm that messages and software are genuine.",
-     "Both standards were designed to withstand quantum attacks and are already widely used. Cloudflare says 73% of human traffic to its network uses post-quantum encryption. Anthropic says it could not turn the method into a practical attack and that there are no active risks now. Even so, the results lowered its long-term confidence in the kind of math both standards use."
-    ],
-    "bigPicture": "The research suggests that AI could one day help find weaknesses in security tools that are still being rolled out. Countries currently take different approaches. Some favor combining old and new protections, and some back alternatives based on different math. If a practical break were ever found, governments might need to revise their guidance quickly. The article's author argues that organizations should have more than one way to protect and verify information, and that systems should be built so security standards can be swapped through software updates instead of full replacement.",
-    "source": "Tech Xplore",
-    "date": "2026-12-02T16:00:48.000Z",
-    "link": "https://techxplore.com/news/2026-12-anthropic-ai-holes-global-cybersecurity.html",
-    "originalTitle": "Anthropic's AI has poked new holes in global cybersecurity. How worried should we be?"
    }
   ],
   "ourworld": [
+   {
+    "id": "ourworld-1796837634000-21",
+    "headline": "Europa Clipper Photographs Earth During Gravity-Assist Flyby on Way to Jupiter",
+    "summary": [
+     "NASA's Europa Clipper spacecraft flew past Earth on Dec. 3 and took pictures of our planet as it went by. The flyby used Earth's gravity to give the spacecraft a boost on its journey toward the Jupiter system.",
+     "One of the images comes from an instrument called E-THEMIS, which recorded dozens of frames that were combined into a single infrared picture. The image shows heat radiation from Earth at two wavelengths, and South America can be seen. A second version of the longer-wavelength image uses red for the warmest areas and blue for the coldest."
+    ],
+    "bigPicture": "Gravity assists like this one let a spacecraft change its path and speed using a planet's pull, which is part of how Europa Clipper is getting toward Jupiter. Looking back at Earth with its instruments may also give the team a chance to see how those tools perform. If the mission goes as planned, its many flybys of Europa could help scientists learn more about whether the moon could support life, though that is a question the mission is meant to investigate rather than one with a known answer.",
+    "source": "NASA",
+    "date": "2026-12-09T17:33:54.000Z",
+    "link": "https://www.nasa.gov/missions/europa-clipper/nasas-europa-clipper-snaps-earth-images-on-way-to-jupiters-icy-moon/",
+    "originalTitle": "NASA’s Europa Clipper Snaps Earth Images on Way to Jupiter’s Icy Moon"
+   },
+   {
+    "id": "ourworld-1796828404000-31",
+    "headline": "Webb telescope spots hints of three possible moons around a young world in Orion",
+    "summary": [
+     "Astronomers using NASA's James Webb Space Telescope have found signs of three possible moons orbiting a young object called STORM 58. It sits in the Orion Nebula, a star nursery about 1,500 light-years away. The object is about eight times as massive as Jupiter. The team reported the finding in The Astrophysical Journal Letters.",
+     "The signs are four small dips in brightness, the kind that appear when something passes in front of a bright object. The dips fit three candidate moons, but dust could also explain them, and more repeat passes are needed to confirm it. STORM 58 may be a free-floating planet, or it may orbit one or more nearby stars."
+    ],
+    "bigPicture": "Nearly 6,500 planets have been confirmed around other stars, yet none has a confirmed moon. This work tests a new approach: watching young, still-glowing planets in star-forming regions, where many can be studied at once. If repeat observations confirm these moons, the method might help astronomers find more moons beyond our solar system. For now, the result is a promising lead rather than a confirmed discovery.",
+    "source": "Phys.org",
+    "date": "2026-12-09T15:00:04.000Z",
+    "link": "https://phys.org/news/2026-12-star-nursery-earth-astronomers-newborn.html",
+    "originalTitle": "In a star nursery close to Earth, astronomers detect signs of three newborn moons"
+   },
    {
     "id": "ourworld-1796765406000-0",
     "headline": "NASA's Two Mars Rovers Set Distance and Longevity Records This Year",
@@ -776,22 +841,35 @@
     "date": "2026-12-03T09:57:38.000Z",
     "link": "https://phys.org/news/2026-12-crazy-november-2030s.html",
     "originalTitle": "'Crazy' November record heat was so far above normal that it hit levels not expected until the 2030s"
-   },
-   {
-    "id": "ourworld-1796235602000-31",
-    "headline": "Hera spacecraft sends first images of crater left on asteroid moon Dimorphos",
-    "summary": [
-     "Europe's Hera spacecraft has sent back its first close-up photos of Dimorphos, the small moon of the asteroid Didymos. The images show a clearly visible crater, roughly the size of the hemisphere that NASA's DART spacecraft struck in 2022. The European Space Agency (ESA) revealed them for the first time in Berlin. Hera arrived at the two-asteroid system just a few days ago, after a two-year journey.",
-     "In September 2022, DART hit Dimorphos on purpose, and the impact shortened the moon's orbit around Didymos by about 33 minutes. Hera was launched in 2024 to check the effects of that impact up close. It will keep collecting data for about nine months. One of the two small CubeSats travelling with it, called Milani, is due to be released in January 2027. Researchers from Politecnico di Milano helped design Milani's trajectory and navigation system and will handle the science from its camera."
-    ],
-    "bigPicture": "Hera and DART are part of AIDA, a joint ESA and NASA effort to test whether a high-speed impact can nudge an asteroid off its path. The new images and the data still to come will help researchers check their models of how the DART impact played out. Once those checks are done, the same technique could possibly be used on other asteroids that might threaten Earth. The researchers also say the observations may improve understanding of how asteroids form and change over time.",
-    "source": "Phys.org",
-    "date": "2026-12-02T18:20:02.000Z",
-    "link": "https://phys.org/news/2026-12-dart-minutes-dimorphos-orbit-hera.html",
-    "originalTitle": "DART shaved 33 minutes off Dimorphos's orbit. Now Hera shows the crater"
    }
   ],
   "wellbeing": [
+   {
+    "id": "wellbeing-1796818203000-0",
+    "headline": "Teen Salty Snack Habits and Childhood Fruit and Fish Intake Tied to Bowel Disease Risk",
+    "summary": [
+     "A large study published in the journal Gut looked at whether eating habits in later childhood and the teen years relate to inflammatory bowel disease (IBD), which includes Crohn's disease and ulcerative colitis. Researchers combined data from three long-running studies in Norway, Denmark and Sweden, covering 111,999 participants. Food questionnaires were completed twice between ages 7 and 15, and diagnoses were tracked through national patient registries up to 2024. Over follow-up periods of 12 to 17 years, 653 IBD cases were recorded.",
+     "Teenagers who ate a lot of salty snacks, such as potato chips, corn chips and popcorn, had a 32% higher risk of IBD than those who ate fewer, and a 51% higher risk of ulcerative colitis. In contrast, children who ate a lot of fruit had a 34% lower risk of Crohn's disease, and teenagers with high fruit intake had a 64% lower risk. High fish intake in childhood was linked to a 35% lower Crohn's risk, though not in adolescence. Children with high fruit intake also had a 54% higher risk of ulcerative colitis, which the researchers described as unexpected."
+    ],
+    "bigPicture": "The study was observational, so it cannot show that any food directly raises or lowers the risk of IBD. The researchers also could not account for factors such as physical activity or antibiotic use after early childhood, and they looked at single food groups rather than whole diets. They suggest fiber in fruit and healthy fats in fish might play a role, but more research is needed. If other studies confirm the results, encouraging healthy eating in childhood and adolescence could become one possible way to help prevent IBD.",
+    "source": "ScienceDaily",
+    "date": "2026-12-09T12:10:03.000Z",
+    "link": "https://www.sciencedaily.com/releases/2026/12/261208005144.htm",
+    "originalTitle": "Popular salty snacks linked to 32% higher risk of chronic bowel disease"
+   },
+   {
+    "id": "wellbeing-1796791705000-2",
+    "headline": "Chewable fish oil may be absorbed better than standard soft-gel capsules, small study finds",
+    "summary": [
+     "A small clinical trial looked at whether the form of a fish oil supplement changes how much omega-3 the body takes in. It compared a chewable fish oil emulsion with a conventional soft-gel capsule. The study was published in the European Journal of Lipid Science and Technology. Twelve healthy adults each took a single dose containing a combined 1.1 grams of the omega-3s EPA and DHA, once as a chewable and once as a capsule, with a week between the two.",
+     "Overall omega-3 uptake was 25% higher with the chewable, and peak blood levels of EPA and DHA were 50% higher. Participants also reached those peak levels more quickly. An emulsion splits oil into tiny droplets, which may give digestive enzymes more surface to work on and help the body absorb the fats more efficiently. The researchers note the study was small, used only one dose, and involved healthy adults, so more work is needed."
+    ],
+    "bigPicture": "Omega-3s help maintain cell membranes and support normal brain and cardiovascular function, and many people use supplements to get more of them. This study suggests the way a supplement is made could affect how much the body actually absorbs, not just what the label says. It is possible that people could take in more omega-3 without raising the amount of fish oil they consume. However, researchers still need to find out whether better absorption leads to real health benefits over time, and whether other emulsified fish oil products work the same way.",
+    "source": "ScienceDaily",
+    "date": "2026-12-09T04:48:25.000Z",
+    "link": "https://www.sciencedaily.com/releases/2026/12/261208005149.htm",
+    "originalTitle": "Taking fish oil? A simple switch could help you absorb 25% more omega-3s"
+   },
    {
     "id": "wellbeing-1796704634000-4",
     "headline": "Mouse study finds sucralose and stevia may leave effects that reach later generations",
@@ -921,32 +999,6 @@
     "date": "2026-12-03T10:22:30.000Z",
     "link": "https://www.sciencedaily.com/releases/2026/11/261129061037.htm",
     "originalTitle": "Just 20 minutes of exercise triggers a burst of brain waves linked to memory"
-   },
-   {
-    "id": "wellbeing-1796258626000-9",
-    "headline": "Higher vitamin D levels linked to longer, more restful sleep in older adults",
-    "summary": [
-     "Researchers at the Johns Hopkins Bloomberg School of Public Health, working with the National Institute on Aging, looked at whether vitamin D is tied to how well people sleep. They studied blood samples and sleep recordings from 460 adults with an average age of about 71. Instead of asking people how they slept, they used wrist-worn devices that track movement to estimate sleep and wake times.",
-     "People with the highest vitamin D levels slept nearly 20 minutes longer each night than those with the lowest levels, and they tended to spend less time awake during the night. Those classified as vitamin D deficient slept about 23 minutes less on average. The link looked especially strong among Black participants. The study also checked vitamin B12, but the results were inconclusive, so no firm conclusions were drawn."
-    ],
-    "bigPicture": "The researchers stress that this study shows an association only and cannot prove that raising vitamin D improves sleep. It also could not tell whether people got their vitamin D from food, supplements, or sunlight. Future work could look at whether the source matters and follow individuals' sleep over longer periods. If further research supports the link, maintaining adequate vitamin D might one day be considered a way to support healthier sleep with age, though that remains a possibility for now.",
-    "source": "ScienceDaily",
-    "date": "2026-12-03T00:43:46.000Z",
-    "link": "https://www.sciencedaily.com/releases/2026/11/261129061054.htm",
-    "originalTitle": "Low vitamin D levels may be costing you sleep every night"
-   },
-   {
-    "id": "wellbeing-1796213588000-8",
-    "headline": "Two weeks of ultra-processed eating linked to brain response changes in young adults",
-    "summary": [
-     "A small Virginia Tech study suggests that eating mostly ultra-processed foods for two weeks may change how the brain reacts to a tasty treat in adults aged 18 to 21. Researchers saw a lower response to a milkshake in the orbitofrontal cortex, a brain area that helps judge rewards, value food and guide decisions. When these younger participants ate a diet with no ultra-processed foods, activity in this area went up instead. Adults aged 22 to 25 showed no significant changes on either diet.",
-     "The 22 participants each followed both diets for two weeks, in random order, with a four-week break between them. Ultra-processed foods made up 81 percent of calories on one diet and none on the other, and the two were matched for carbohydrates, fat, protein, fiber, added sugars, saturated fat and sodium. Brain scans were done before and after each diet. An earlier result from the same experiment found that the 18 to 21 group also ate more calories at a meal after the ultra-processed diet, even when they were not hungry. The new findings appear in the journal Obesity."
-    ],
-    "bigPicture": "The orbitofrontal cortex is still maturing into the mid- to late 20s, so researchers wonder whether certain stages of life may be more sensitive to ultra-processed foods. The study has limits: it was small, only seven participants were 21 or younger, the age-group comparison was exploratory, and the brain changes were not linked to how much people ate. Because the diets were matched on nutrition, the team says something else, such as additives or processing itself, may be involved, though that remains an open question. If further research backs this up, it could eventually inform dietary guidelines, medical advice and policy, but that is not yet known.",
-    "source": "ScienceDaily",
-    "date": "2026-12-02T12:13:08.000Z",
-    "link": "https://www.sciencedaily.com/releases/2026/11/261128193123.htm",
-    "originalTitle": "Ultra-processed foods may change your brain in just two weeks"
    }
   ]
  }
