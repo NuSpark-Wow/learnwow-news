@@ -1,7 +1,33 @@
 {
- "updated": "2026-12-10T00:45:03.328Z",
+ "updated": "2026-12-11T03:13:03.651Z",
  "categories": {
   "science": [
+   {
+    "id": "science-1796943605000-21",
+    "headline": "Humpback whales use giant flippers and tails as radiators to stay cool in Hawaiʻi",
+    "summary": [
+     "Humpback whales travel from cold Alaskan waters to warm Hawaiʻi, where the water is about 25°C (77°F), to give birth. Researchers wanted to know how such huge animals avoid overheating there. A team based at the University of Hawaiʻi, led by Lars Bejder and William Gough, reports in the Journal of Experimental Biology that the whales' large flippers and tail flukes act like radiators that release heat.",
+     "Measuring a whale's heat loss directly is impossible, so the team used calculations based on almost 6,000 drone images taken around Hawaiʻi and Southeast Alaska. The images showed 1,159 calves and 4,731 adults. Body widths measured in the images were used to estimate each whale's mass, and the surface area of the flippers and flukes was worked out for 22 whales. Flippers made up 14.6% of body surface area and flukes 11.7%, yet together they accounted for almost 80% of the heat the whales could lose. The blubber-covered body accounted for about 20%."
+    ],
+    "bigPicture": "The work suggests that a whale's heat balance depends not only on its insulated body but also on its fins, which may help explain why humpbacks can live in such different water temperatures. It also points to a possible cost for calves. They could lose heat through their oversized flippers almost five times as fast as adults in cold northern waters. The researchers calculate that calves could raise their metabolism enough to stay warm, but they worry that spending energy on warmth might affect how well the calves grow. This may be useful for thinking about why whales migrate to warm waters to give birth, though the findings come from calculations rather than direct measurements.",
+    "source": "Phys.org",
+    "date": "2026-12-10T23:00:05.000Z",
+    "link": "https://phys.org/news/2026-12-humpback-whales-overheating-hawaii-colossal.html",
+    "originalTitle": "Humpback whales avoid overheating in Hawaiʻi thanks to colossal fin radiators"
+   },
+   {
+    "id": "science-1796817856000-38",
+    "headline": "New chip turns one laser color into three new colors, reliably",
+    "summary": [
+     "Researchers at the Joint Quantum Institute have built and tested a small chip that converts a single color of laser light into three additional colors. The results were published in the journal Science. Unlike a prism, which only splits out colors already present, this chip produces entirely new frequencies that were not in the original beam.",
+     "Earlier designs often needed active adjustments or lengthy optimization to work well. The new chips need neither. The team's approach builds on their previous work with arrays of hundreds of microscopic rings on a chip, which trap light and strengthen weak nonlinear effects. Past versions of those chips required repeated redesigns, and only some of the manufactured devices performed as intended."
+    ],
+    "bigPicture": "Light sources that sit directly on a chip could take up less space and energy than adding extra lasers, and lasers that directly produce many of these frequencies do not currently exist. A chip that works reliably without constant tuning could make such tools easier to build and use. The researchers point to possible uses in quantum computing, precision measurements of time and frequency, and optical computing. These are possibilities, and further development would be needed before they could become practical devices.",
+    "source": "ScienceDaily",
+    "date": "2026-12-09T12:04:16.000Z",
+    "link": "https://www.sciencedaily.com/releases/2026/12/261208005203.htm",
+    "originalTitle": "A tiny chip creates new colors of light and cracks a longstanding physics problem"
+   },
    {
     "id": "science-1796816725000-32",
     "headline": "Dinosaur Teeth May Have Sawed Through Meat Like Steak Knives",
@@ -157,22 +183,35 @@
     "date": "2026-12-04T17:13:56.000Z",
     "link": "https://phys.org/news/2026-12-wallabies-animals-humans-sea-years.html",
     "originalTitle": "Wallabies may be among the first animals humans carried across the sea 42,000 years ago"
-   },
-   {
-    "id": "science-1796262652000-18",
-    "headline": "1666 manuscript hints Galileo may have made an early four-lens telescope",
-    "summary": [
-     "A researcher at the University of Limerick in Ireland, Dr. José María Moreno Madrid, has found a description of a four-lens telescope in a manuscript from 1666. The text was written by a Spanish Dominican friar, Ignacio Muñoz, and is titled De Tellescopiis Stellarum. Muñoz stated that the instrument was made by Galileo. He described a terrestrial telescope, meant for viewing distant objects on Earth, and included detailed drawings and diagrams of how it was built.",
-     "Historians have so far placed the arrival of four-lens telescopes at roughly 1643 to 1645. If the manuscript's claim is correct, experiments with this design would go back to 1630 at the latest, and Galileo would get the credit. Muñoz examined the telescope because the viceroy of New Spain, the Marquis of Mancera, wanted to test the friar's scientific skills. Historical accounts say Galileo once gave King Philip IV and his wife three telescopes. Moreno Madrid suggests the Spanish royal family could later have passed one to the Marquis, though no other mention of the instrument has been found in letters between the Marquis and the court. The findings appear in the journal Annals of Science."
-    ],
-    "bigPicture": "Galileo left no technical analyses of his own telescopes, and none of the few surviving telescopes from the early 1600s can be tied to him with certainty. So this manuscript could, if the attribution holds, offer a rare detailed look at his work. The claim is not yet confirmed, and the researcher hopes new documents or physical evidence will turn up. Even if Galileo is ruled out, the manuscript still adds to what we know about how telescopes were built in the 1600s and how prized such instruments were.",
-    "source": "ScienceDaily",
-    "date": "2026-12-03T01:50:52.000Z",
-    "link": "https://www.sciencedaily.com/releases/2026/11/261129061051.htm",
-    "originalTitle": "Galileo may have built a remarkable telescope that history forgot"
    }
   ],
   "medical": [
+   {
+    "id": "medical-1796941206000-17",
+    "headline": "FDA Grants Accelerated Approval to Tirabrutinib for Hard-to-Treat Brain Lymphoma",
+    "summary": [
+     "On Dec. 3, 2026, the FDA gave accelerated approval to tirabrutinib, a targeted therapy for adults with primary central nervous system lymphoma (PCNSL) that has returned or has not responded to earlier treatment. PCNSL is a rare, aggressive form of non-Hodgkin lymphoma that affects the central nervous system. The drug is a type of BTK inhibitor, which blocks a signaling pathway that helps cancerous B cells survive and grow. Unlike earlier drugs in its class, it passes more easily through the blood-brain barrier, the protective layer that keeps harmful substances out of the brain.",
+     "The approval rests on the phase 2 PROSPECT trial, led by Tracy Batchelor of Mass General Brigham. More than 60% of patients saw their tumors shrink by more than half, and about 44% had a complete response, meaning no tumor could be seen on imaging. Many patients who responded were also able to stop taking corticosteroids used to control brain swelling. The results were published in the journal Blood in October."
+    ],
+    "bigPicture": "PCNSL has historically been very difficult to treat, partly because many lymphoma drugs struggle to reach the brain, so a new option for people whose disease has returned is notable. A larger randomized phase 3 trial, called IGNITE, is still underway and compares tirabrutinib with a combination of temozolomide and rituximab. Researchers are also exploring whether the drug could help people who are newly diagnosed, and further studies of combination approaches are being planned. If that work goes well, targeted therapies might eventually play a bigger role in treating this cancer, though that remains to be seen.",
+    "source": "Medical Xpress",
+    "date": "2026-12-10T22:20:06.000Z",
+    "link": "https://medicalxpress.com/news/2026-12-phase-trial-results-fda-brain.html",
+    "originalTitle": "Phase 2 trial results lead to FDA approval of new brain cancer treatment"
+   },
+   {
+    "id": "medical-1796934010000-28",
+    "headline": "Cancer drug shrinks brain metastases in some patients with HER2-low breast cancer",
+    "summary": [
+     "Researchers led by MedUni Vienna have reported that the drug trastuzumab deruxtecan (T-DXd) can shrink cancerous spots in the brain in people with HER2-low breast cancer. This type makes up roughly half of all breast cancer cases, yet little research had looked at drug treatments for its brain metastases. The findings were published in the Journal of Clinical Oncology.",
+     "The study followed 28 women with advanced HER2-low breast cancer and brain metastases at nine centers in Austria and Spain. In 12 of them the brain metastases were new and untreated, while in 16 they had grown despite earlier treatment. Everyone received T-DXd by intravenous infusion every three weeks, and the brain metastases shrank in 39.3% of the patients, which the study's summary describes as 11 of the 28."
+    ],
+    "bigPicture": "Brain metastases are a common complication of advanced breast cancer and carry a heavy disease burden and a high risk of death. They are mainly treated locally, for example with radiation, so a drug-based option that works throughout the body could add to the choices doctors have. T-DXd is already authorized in the EU for HER2-low breast cancer, which may be relevant for how it is considered. The study was small, and the researchers describe the results as a contribution to more personalized treatment, with hopes that the drug could also be useful against brain metastases from other cancers.",
+    "source": "Medical Xpress",
+    "date": "2026-12-10T20:20:10.000Z",
+    "link": "https://medicalxpress.com/news/2026-12-drug-brain-tumors-her2-patients.html",
+    "originalTitle": "Drug works against brain tumors in HER2-low patients"
+   },
    {
     "id": "medical-1796854208000-17",
     "headline": "Five years of statins in middle age linked to heart benefits 30 years later",
@@ -328,35 +367,35 @@
     "date": "2026-12-04T07:36:17.000Z",
     "link": "https://www.sciencedaily.com/releases/2026/12/261202040430.htm",
     "originalTitle": "Scientists discover a hidden bone-building switch that could fight osteoporosis"
-   },
-   {
-    "id": "medical-1796270237000-11",
-    "headline": "Long-Term Study: Opening Blocked Arteries Did Not Lower Heart Attack or Death Risk",
-    "summary": [
-     "Researchers led by Neel Butala at the University of Colorado Anschutz looked at what happens over time to people with stable coronary artery disease. They followed 959 participants from the earlier COURAGE trial using linked health records. The typical follow-up was 15 years, and some people were tracked for up to 25 years.",
-     "In COURAGE, one group received medication and other medical therapy plus an initial angioplasty, often with a stent. The other group received medical therapy alone. The new analysis found no statistically significant difference between the groups in the combined risk of heart attack or death. By 25 years, the estimated rate was 93.3% for the angioplasty group and 91% for the medical therapy group."
-    ],
-    "bigPicture": "Many people assume that opening a blocked artery will also protect them from future heart attacks, and this study suggests that may not be true for stable coronary artery disease. The results could help doctors and patients weigh procedures by their long-term effects as well as their ability to ease symptoms. There are limits, though. This was an analysis of past trial data rather than a new randomized trial, and it involved veterans who had higher underlying health risks than the wider trial group. More research would be needed to know how widely the findings apply.",
-    "source": "ScienceDaily",
-    "date": "2026-12-03T03:57:17.000Z",
-    "link": "https://www.sciencedaily.com/releases/2026/11/261128014252.htm",
-    "originalTitle": "Heart stents may not prevent heart attacks or help patients live longer"
-   },
-   {
-    "id": "medical-1796265604000-13",
-    "headline": "FDA approves Rinvoq pill as first systemic treatment for vitiligo in ages 12 and up",
-    "summary": [
-     "The U.S. Food and Drug Administration has approved AbbVie's Rinvoq (upadacitinib), taken as a 15 mg pill once a day, for people aged 12 and older with nonsegmental vitiligo. Rinvoq is an oral Janus kinase (JAK) inhibitor. It is described as the first and only FDA-approved systemic therapy for this form of vitiligo in the United States.",
-     "The approval rests on two Phase III trials in the Viti-Up program. At week 48, significantly more people taking Rinvoq 15 mg than placebo had at least 75% repigmentation of facial vitiligo and at least 50% repigmentation across the whole body. Reaching at least 90% facial repigmentation was also more common with Rinvoq: 16% and 12% in the two trials, compared with 2% and 3% on placebo. Among people who stayed on the 15 mg dose in an open-label extension, improvements were seen at week 76."
-    ],
-    "bigPicture": "Nonsegmental vitiligo is a chronic, unpredictable autoimmune condition. According to Seemal R. Desai, president of the Global Vitiligo Foundation and a trial investigator, its burden goes beyond visible loss of pigment and affects people physically and emotionally. A pill that can restore color to the face and body may give patients and families a new treatment option to discuss with their doctors. The trial results suggest systemic treatment could be a meaningful approach for this condition, though the material does not say how it will fit alongside other care.",
-    "source": "Medical Xpress",
-    "date": "2026-12-03T02:40:04.000Z",
-    "link": "https://medicalxpress.com/news/2026-12-fda-rinvoq-nonsegmental-vitiligo-adults.html",
-    "originalTitle": "FDA approves Rinvoq for nonsegmental vitiligo in adults and children aged 12+"
    }
   ],
   "technology": [
+   {
+    "id": "technology-1796948401000-1",
+    "headline": "Full-Size Power Grid Transformer Put Through Earthquake Tests on UC San Diego Shake Table",
+    "summary": [
+     "This fall, researchers at the University of California San Diego shook a large power transformer on the campus's outdoor shake table, using earthquake simulations that grew steadily stronger. The transformer stands about 30 feet (9 meters) tall, handles 230 kilovolts and weighs more than 500,000 pounds. It was the first time a transformer of this kind was tested for earthquake safety while fully assembled.",
+     "Transformers are the point where high-voltage transmission power is stepped down to safer levels for delivery to customers. Researchers said that if one failed, communities could be without power for months until a temporary fix was in place, and a replacement could take up to five years to obtain. The table can move in six directions, and the tests included a replay of the 1994 Northridge earthquake as well as synthetic quakes built from several computer models. Results are still pending."
+    ],
+    "bigPicture": "Because a failed transformer could affect hospitals, water systems and other services, the project's lead investigator said the aim is to protect equipment that is hard to replace. The tests looked at questions that current standards do not cover, including whether a decoupler or base isolation could reduce the forces on the equipment. The plan is to publish the results, with the goal of making the data public to support future industry standards. If the findings hold up, they could help utilities in earthquake-prone places such as the U.S. West Coast, Chile and Japan, who are watching the work closely, prepare their equipment better.",
+    "source": "Tech Xplore",
+    "date": "2026-12-11T00:20:01.000Z",
+    "link": "https://techxplore.com/news/2026-12-critical-component-power-grid-uc.html",
+    "originalTitle": "Critical component of the power grid tested on the UC San Diego shake table"
+   },
+   {
+    "id": "technology-1796912404000-22",
+    "headline": "MIT Rover Finds Its Position Without GPS, Using Only Aerial Images and a Camera",
+    "summary": [
+     "Engineers at MIT have built a new algorithm called Meridian that lets a robot work out where it is without GPS. In a recent test, a briefcase-sized rover drove around the MIT campus carrying only an aerial image of the area and an onboard camera. As it moved along a sidewalk and then doubled back, it correctly identified its coordinates by comparing what it saw on the ground with the view from above.",
+     "Meridian turns an aerial image into a simple map of lines and dots. Lines stand for continuous borders such as the edge of a field or a trail, and dots stand for distinct objects such as a bench or a tree. The algorithm does the same with the robot's camera images and tracks the distance the robot has driven and the turns it has made. It then looks for the place on the aerial map where those patterns line up with the robot's own motion. Unlike many similar methods, it needs no prior training and is meant to work in natural, undeveloped places as well as cities."
+    ],
+    "bigPicture": "GPS is not always available, and a robot that can match what it sees to aerial pictures might be able to keep navigating when signals are blocked, restricted or missing. The researchers suggest Meridian could help robots travel in remote regions or on the moon and Mars, where satellites have photographed the surface over many years. One of the researchers says it could support meter-level navigation in places no person or ground vehicle has visited. These uses are possibilities the team envisions, not results that have been shown so far.",
+    "source": "Tech Xplore",
+    "date": "2026-12-10T14:20:04.000Z",
+    "link": "https://techxplore.com/news/2026-12-gps-problem-rover-meters.html",
+    "originalTitle": "No GPS? No problem: Rover pinpoints its location within about 2 meters without GPS"
+   },
    {
     "id": "technology-1796850603000-1",
     "headline": "Imaging Shows Protective Layer in Lithium-Metal Batteries Thins During Discharge",
@@ -512,22 +551,35 @@
     "date": "2026-12-04T10:00:00.000Z",
     "link": "https://www.technologyreview.com/2026/12/04/1150807/air-breathing-electric-propulsion-race-for-very-low-earth-orbit/",
     "originalTitle": "Air-breathing engines are in a race for the lowest Earth orbits"
-   },
-   {
-    "id": "technology-1796292601000-3",
-    "headline": "Two simple steps help experimental lithium-sulfur battery deliver more usable energy",
-    "summary": [
-     "Researchers led by Stanford University and the SLAC National Accelerator Laboratory report two simple processing steps that raised the usable energy in a prototype solid-state lithium-sulfur battery by about 25% compared with the best similar results reported by others. The work, by a team of 19 researchers, appears in Nature Materials. The tests used fast charging, though not what is considered superfast charging.",
-     "The first step was storing the sulfur in a vacuum. Sulfur reacts with oxygen and water in the air, forming a very thin sulfur oxide layer that gets in the way of electrons. After 48 hours in a vacuum, that layer disappeared and stayed away as long as the sulfur was not stored in the open. The second step was grinding the cathode material at high speed, which improved lithium-ion movement. Together, the steps raised sulfur utilization to about 90%."
-    ],
-    "bigPicture": "Lithium-sulfur batteries use cheap, plentiful sulfur instead of cobalt and nickel, and they are expected to cost about half as much per kilowatt-hour as traditional lithium-ion batteries. They could also be lighter, which might matter for electric cars, drones and small airplanes. This prototype still falls well short of the lifespan needed for most commercial uses, so it is an early step rather than a finished product. The researchers say the results may help lay the groundwork for practical, stable batteries that could be commercially viable, but that remains a possibility, not a promise.",
-    "source": "Tech Xplore",
-    "date": "2026-12-03T10:10:01.000Z",
-    "link": "https://techxplore.com/news/2026-12-vacuum-treatment-high-boost-usable.html",
-    "originalTitle": "Vacuum treatment and high-speed grinding boost usable energy in an experimental lithium-sulfur battery"
    }
   ],
   "ai": [
+   {
+    "id": "ai-1796929801000-4",
+    "headline": "AI Researchers Reportedly Find Undisclosed Flaw in Widely Used Internet Encryption Math",
+    "summary": [
+     "Researchers at Anthropic, using artificial intelligence, reportedly found a weakness in elliptic curve cryptography in October 2026, according to The New York Times. This math helps secure websites and authorize payments. OpenAI researchers largely reproduced the finding in November, according to the paper's sources.",
+     "Both companies confirmed that researchers using unreleased AI models found a vulnerability, but neither has said what it is or published their methods. They briefed U.S. officials, including the National Security Agency, and say there is no immediate threat to the public. Because of the lack of detail, organizations cannot yet tell whether their systems use the affected math. Mozilla said on Dec. 3 that it was speeding up Firefox upgrades, and the NSA has urged operators to remove outdated versions of Diffie-Hellman. The companies say the finding does not affect the post-quantum standards NIST finalized in 2024."
+    ],
+    "bigPicture": "The report is a reminder that encrypted data recorded today could be a problem later if the math protecting it is broken. That matters most for information that must stay private for years, such as medical records. It could encourage organizations to find which systems use older encryption and to start upgrading the highest-risk ones first, as NIST advises. For now, the disclosures offer no evidence that anyone's private data has actually been read this way.",
+    "source": "Tech Xplore",
+    "date": "2026-12-10T19:10:01.000Z",
+    "link": "https://techxplore.com/news/2026-12-ai-weakness-internet-digital-privacy.html",
+    "originalTitle": "AI helped find a weakness in internet security—what it means for your digital privacy"
+   },
+   {
+    "id": "ai-1796905201000-10",
+    "headline": "OpenAI Shares First Detailed Figures on ChatGPT's Electricity and Water Use",
+    "summary": [
+     "OpenAI has published its first detailed study of how much electricity and water ChatGPT uses. The company counted an average query as one request plus everything needed to process it, including cooling and backup equipment. By that measure, the average query used 2.9 watt-hours of electricity, about the same as a little over two minutes of television viewing.",
+     "On average, each query also used nearly one milliliter of water at the data center, roughly one-fifth of a teaspoon. Generating the electricity for OpenAI's U.S. facilities took another 11 milliliters per query, or 0.37 fluid ounces. OpenAI says the amount varies by task: overhauling code takes far more resources than asking for recipe advice. The report also showed a large gap between median and average figures."
+    ],
+    "bigPicture": "Energy and water use by AI data centers is a contentious issue. Some communities are angry about rising utility bills, and there are concerns about carbon footprints. Sasha Luccioni of Sustainable AI Group called the report the most comprehensive disclosure from any AI developer so far, noting it includes median, average and 90th-percentile figures. Alex de Vries-Gao of Digiconomist said that AI has become more energy efficient in recent years, but its total energy use has still grown rapidly. He added that the full size of OpenAI's footprint remains unknown, so this report may be one step toward clearer reporting rather than the final word.",
+    "source": "Tech Xplore",
+    "date": "2026-12-10T12:20:01.000Z",
+    "link": "https://techxplore.com/news/2026-12-openai-reveals-extent-chatgpt-electricity.html",
+    "originalTitle": "OpenAI reveals extent of ChatGPT's water, electricity consumption"
+   },
    {
     "id": "ai-1796807689000-14",
     "headline": "Anthropic Bars Claude From Being Used to Break Encryption",
@@ -657,22 +709,35 @@
     "date": "2026-12-04T09:16:39.000Z",
     "link": "https://techxplore.com/news/2026-12-tech-companies-digital-ai-mount.html",
     "originalTitle": "Tech companies back US call to upgrade digital security systems as AI fears mount"
-   },
-   {
-    "id": "ai-1796329803000-15",
-    "headline": "UK creative industries urge government to make AI firms disclose training data",
-    "summary": [
-     "A new Cambridge University report suggests that writers, artists and performers in the U.K. still know little about how their work is used to train generative AI. Most have not given permission or received fair payment, if they were paid at all. Representatives of the creative industries say AI companies should be required to share detailed information on which copyrighted works they use to train models, and how.",
-     "The report's author, Dr. Clementine Collett, interviewed 19 representatives of creative industry bodies and held a workshop with 35 practitioners, policy experts and government officials. Many of them say the government's lack of clarity on copyright and scraping has held back a market for AI licensing. In March, the government stepped back from favoring AI text and data mining unless copyright holders opted out. It has not yet formally ruled out a copyright exception for commercial text and data mining. The few deals that are public include HarperCollins, which allows some nonfiction titles to be used for AI training with author permission, and Bloomsbury, which reportedly offers authors the option to opt in for a 20% royalty."
-    ],
-    "bigPicture": "The report argues that AI developers and creators both need a fair licensing system. Models need a steady supply of quality human-made content, and creators want consent and fair pay. If the government backs clear transparency rules and licensing, the U.K. could build a strong licensing market. Some professional bodies think it could even export that expertise abroad. If the question of a copyright exception stays unresolved, the market could remain uncertain, and creators' worries about their work and livelihoods could continue.",
-    "source": "Tech Xplore",
-    "date": "2026-12-03T20:30:03.000Z",
-    "link": "https://techxplore.com/news/2026-12-creative-industries-uk-ai-firms.html",
-    "originalTitle": "Creative industries tell UK government to force AI firms to reveal training data"
    }
   ],
   "ourworld": [
+   {
+    "id": "ourworld-1796936413000-12",
+    "headline": "ESA's Hera spacecraft changes course on its own near asteroid pair",
+    "summary": [
+     "The European Space Agency's Hera spacecraft has carried out a course change without step-by-step instructions from Earth. It used its own camera images to work out and perform a 90-degree turn about 25–30 km from the asteroids Didymos and Dimorphos. ESA says this is a first for a European deep-space mission. Until now, ESA's deep-space missions have been steered by engineers who send navigation commands in batches.",
+     "Hera's antenna is fixed to the spacecraft, so contact with Earth is lost whenever it manoeuvres. The team could only confirm success a few hours later, when scheduled communication resumed. Hera is flying a rectangular path around the pair and shifts direction by 90 degrees every three to four days. It also already uses the same system routinely to point its cameras back at Didymos after sending images home. Hera is studying the aftermath of NASA's 2022 DART impact, which left a stadium-sized crater on Dimorphos."
+    ],
+    "bigPicture": "Spacecraft that can navigate themselves could be useful when signals from Earth are delayed or interrupted, as happens with Hera's fixed antenna. The real test is expected later, once Hera's main goals are met and the team can accept more risk. At that stage Hera and its two CubeSats, Juventas and Milani, could use the system to calculate their position in real time and react if they get too close to the asteroids. If it works well, it may offer a model for how future deep-space missions are flown, though that remains to be seen.",
+    "source": "Phys.org",
+    "date": "2026-12-10T21:00:13.000Z",
+    "link": "https://phys.org/news/2026-12-deep-space-hera-asteroid-mission.html",
+    "originalTitle": "Deep-space first: Hera asteroid mission learns to fly itself"
+   },
+   {
+    "id": "ourworld-1796907164000-37",
+    "headline": "Astronomers Find a Giant Planet That Vanished From View as Its Orbit Tilted",
+    "summary": [
+     "A team led by UCLA has reported what it calls the first known \"disappearing planet.\" The planet, TOI-2535 b, is a hot Jupiter about 1,000 light-years away. It is a gas giant about the size of Jupiter that sits very close to its star and circles it every 8.25 days. NASA's TESS satellite watched the system from April 2019 to March 2026 and saw the planet cross in front of its star, which slightly dims the starlight. Over those seven years the crossings grew shorter and blocked less light, and by 2026 they had stopped.",
+     "The planet has not gone anywhere. The researchers say an unseen neighboring planet is pulling on it with gravity, which slowly changes the tilt of its orbit, a bit like a wobbling spinning top. As a result, the planet no longer lines up with our view from Earth. Astronomers estimate it will not cross its star again, from our perspective, for another 30 to 50 years. The hidden neighbor could start producing visible crossings sooner. The study appears in Astrophysical Journal Letters."
+    ],
+    "bigPicture": "Hot Jupiters puzzle astronomers because giant planets are thought to form far from their stars, in colder regions, so it is unclear how they end up so close. The team is looking at two ideas: a violent encounter that flings a planet inward, or a slower, gentler drift inward. Because TOI-2535 b has a close neighbor, lead researcher Samuel Yee suggests it probably spiraled in slowly, which may be an uncommon but interesting path. If further study backs this up, systems like this one could help show how some of the most extreme planets came to be where they are.",
+    "source": "ScienceDaily",
+    "date": "2026-12-10T12:52:44.000Z",
+    "link": "https://www.sciencedaily.com/releases/2026/12/261209060225.htm",
+    "originalTitle": "Astronomers discover the first known “disappearing planet”"
+   },
    {
     "id": "ourworld-1796837634000-21",
     "headline": "Europa Clipper Photographs Earth During Gravity-Assist Flyby on Way to Jupiter",
@@ -828,22 +893,35 @@
     "date": "2026-12-04T09:19:27.000Z",
     "link": "https://phys.org/news/2026-12-nasa-europa-clipper-earth-jupiter.html",
     "originalTitle": "NASA's Europa Clipper buzzes Earth on its way to Jupiter and its icy moon"
-   },
-   {
-    "id": "ourworld-1796291858000-2",
-    "headline": "November's global heat hit a record, years ahead of most climate models",
-    "summary": [
-     "Europe's Copernicus climate service reports that Earth's average temperature in November was about 2.05°C (3.69°F) above preindustrial levels. That is a monthly record, beating the previous high from December 2023 by more than a quarter of a degree Celsius. A single month above 2°C does not mean the Paris Agreement's long-term limit has been broken, since that goal concerns longer-term warming. Still, the figure surprised scientists. A Texas A&M researcher checked 45 mainstream climate models from about seven years ago and found their midpoint estimate for a 2°C month was 2034.",
-     "Researchers point to two causes: long-term warming from burning fuels such as oil and gas, and a very strong El Niño, a natural warming of the tropical Pacific. A typical El Niño adds about 0.2°C to global temperatures, and this one could add roughly twice that. Temperatures in the Arctic this autumn have run 12 to 16°C above normal. Daily ocean temperatures have been setting records since June."
-    ],
-    "bigPicture": "El Niño usually peaks between November and February, so some scientists say more months at or above 2°C would not surprise them, and 2027 could become the hottest year on record. Warmer air can also make storms, floods, heat waves and droughts more likely or more intense, and officials linked recent heavy rain in California to this mix. Scientists disagree about whether long-term warming is speeding up, though many think the new data support that idea. If it is, the milestones once expected in the 2030s may arrive sooner than planned for.",
-    "source": "Phys.org",
-    "date": "2026-12-03T09:57:38.000Z",
-    "link": "https://phys.org/news/2026-12-crazy-november-2030s.html",
-    "originalTitle": "'Crazy' November record heat was so far above normal that it hit levels not expected until the 2030s"
    }
   ],
   "wellbeing": [
+   {
+    "id": "wellbeing-1796906604000-1",
+    "headline": "Preschoolers Who Eat More Ultra-Processed Foods Show More Behavior Difficulties by Age Five",
+    "summary": [
+     "A University of Toronto-led study found a link between how much ultra-processed food children ate at age three and their emotional and behavioral health two years later. Children who ate more of these foods were more likely to show anxiety, fearfulness, aggression and hyperactivity. The work was published in JAMA Network Open. In Canada, nearly half of preschoolers' calories come from these manufactured foods.",
+     "The researchers drew on the CHILD Cohort Study, which began enrolling pregnant women between 2009 and 2012. They looked at the diets of more than 2,000 children at age three, then assessed behavior at age five with the Child Behavior Checklist. For every 10 percentage point rise in calories from ultra-processed foods, children scored higher on behavioral difficulties. Sugary or artificially sweetened drinks and convenience foods such as French fries and macaroni and cheese showed especially strong links. Models also suggested that swapping 10% of calories from ultra-processed foods for minimally processed foods, like fruits and vegetables, was associated with lower scores."
+    ],
+    "bigPicture": "The study shows an association and does not prove that ultra-processed foods cause behavior problems. Still, the findings hint that small, manageable changes, such as adding a serving of whole fruit or choosing water over a sugary drink, might support children's development. The lead researcher noted that many families face limits on access, time and tools, so any change would need to be gradual and realistic. The authors say the results could point toward support for parents and caregivers, public health campaigns, nutrition standards for child-care providers and reformulated packaged foods, though those steps remain possibilities rather than outcomes.",
+    "source": "ScienceDaily",
+    "date": "2026-12-10T12:43:24.000Z",
+    "link": "https://www.sciencedaily.com/releases/2026/12/261208005155.htm",
+    "originalTitle": "Scientists link popular childhood foods to anxiety, aggression, and hyperactivity"
+   },
+   {
+    "id": "wellbeing-1796904899000-3",
+    "headline": "Sleep history suggests people have always struggled to rest, and worrying may not help",
+    "summary": [
+     "A new six-volume work, A Cultural History of Sleep and Dreaming, looks at 3,000 years of beliefs, customs, myths and remedies around sleep. It brings together 56 historians, literary scholars and social anthropologists. The editors say people have never simply drifted off and woken with the sun. How we sleep has always reflected our society, values and beliefs.",
+     "The research shows that sleeplessness troubled well-known figures such as Caligula, Queen Elizabeth I, Karl Marx and William Gladstone. Past remedies ranged from odd to dangerous. They included animal parts tied to the head, scented cloths, protective charms, and plants such as wild lettuce, poppy and mandrake. Some writers of the time warned that too much of certain remedies could cause death. In the 1860s, new insomnia drugs were introduced, sometimes with tragic results. During the early part of World War II, major combatants also tested amphetamines to keep soldiers awake."
+    ],
+    "bigPicture": "Knowing that people have struggled with sleep for thousands of years may help some readers feel less alone with their own restless nights. The researchers suggest this history offers both reassurance and cautionary tales. It could also encourage people to question online sleep hacks and the pressure to sleep perfectly. Understanding how bedtime routines and social beliefs shape sleep might, in time, help people approach their own habits with a little more calm.",
+    "source": "ScienceDaily",
+    "date": "2026-12-10T12:14:59.000Z",
+    "link": "https://www.sciencedaily.com/releases/2026/12/261209235634.htm",
+    "originalTitle": "Our obsession with perfect sleep may be what’s keeping us awake"
+   },
    {
     "id": "wellbeing-1796818203000-0",
     "headline": "Teen Salty Snack Habits and Childhood Fruit and Fish Intake Tied to Bowel Disease Risk",
@@ -986,19 +1064,6 @@
     "date": "2026-12-04T03:19:50.000Z",
     "link": "https://www.sciencedaily.com/releases/2026/11/261129061039.htm",
     "originalTitle": "Scientists discover a hidden brain circuit that makes exercise more effective"
-   },
-   {
-    "id": "wellbeing-1796293350000-2",
-    "headline": "Short Bike Ride Boosts Memory-Linked Brain Activity, Small Study of Patients Finds",
-    "summary": [
-     "Researchers led by the University of Iowa found that a single 20-minute workout increased a type of brain activity tied to learning and memory. The activity comes in brief, fast bursts called ripples, which start in the hippocampus, a brain region central to memory. These ripples interact with other areas that help with learning and recall.",
-     "The team studied 14 patients with epilepsy, aged 17 to 50. After a short warm-up, each person cycled on a stationary bike for 20 minutes at a sustainable pace. Electrodes implanted inside the brain recorded activity before and after the ride, and ripples were more frequent afterward. The authors say this is the first time this memory-related activity has been directly observed in humans after exercise. Earlier work in humans relied mostly on indirect methods, such as imaging that tracks oxygenated blood."
-    ],
-    "bigPicture": "For years, exercise has been linked to better memory, and this work offers a possible explanation by showing a change in brain rhythms right after a workout. It is an early step, though, and the study was small and involved people with epilepsy. The team hopes to secure more funding for future experiments in which participants take memory tests after exercising while their brain activity is recorded. If that work goes ahead, it could show whether these brain-wave changes are connected to better memory in everyday life.",
-    "source": "ScienceDaily",
-    "date": "2026-12-03T10:22:30.000Z",
-    "link": "https://www.sciencedaily.com/releases/2026/11/261129061037.htm",
-    "originalTitle": "Just 20 minutes of exercise triggers a burst of brain waves linked to memory"
    }
   ]
  }
