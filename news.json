@@ -1,7 +1,33 @@
 {
- "updated": "2026-12-11T03:13:03.651Z",
+ "updated": "2026-12-12T03:10:10.830Z",
  "categories": {
   "science": [
+   {
+    "id": "science-1797028804000-13",
+    "headline": "Divers find building remains and tombs of a Bronze Age town under Israel's sea",
+    "summary": [
+     "Archaeologists have found parts of an ancient settlement under the Mediterranean off Israel. The remains belong to Tel Nami, a Late Bronze Age trading town that had already been studied on land. Sea levels may be at least 2 meters (6.6 feet) higher now than they were about 3,200 years ago, so the full size of the town was unclear.",
+     "Between 2017 and 2025, a team from the University of Haifa and two other universities surveyed Neve Yam Bay, south of Haifa. At depths as shallow as 0.4 meters (1.3 feet), they found what were probably stone foundations of mudbrick walls. Some stones had carved recesses that may once have held door fittings."
+    ],
+    "bigPicture": "Together, these finds help researchers work out how the ancient town was laid out, from homes and burial grounds to places linked to sea trade. Two boulder walls nearby remain undated. The researchers suspect one may have been a facility the town's rulers used to manage maritime activity, but that is not confirmed. The findings could also support further study of ancient sea levels, coastline change and human activity along the eastern Mediterranean.",
+    "source": "Phys.org",
+    "date": "2026-12-11T22:40:04.000Z",
+    "link": "https://phys.org/news/2026-12-divers-uncover-submerged-bronze-age.html",
+    "originalTitle": "Divers uncover submerged parts of a Bronze Age settlement off the coast of Israel"
+   },
+   {
+    "id": "science-1796989852000-32",
+    "headline": "Tiny Diamond Tip Reshapes Heat-Resistant Metal Without Heating It",
+    "summary": [
+     "Researchers at the University of Rochester and Technion-Israel Institute of Technology have found, by accident, a way to restructure molybdenum without heat. This metal can withstand temperatures above 2,600°C (4,700°F) before melting, so it is used in places like nuclear reactors, jet engine turbine blades and rocket nozzles. Changing its internal crystal structure normally takes extreme heat.",
+     "Metals are made of tiny crystal regions called grains, and their size and orientation help set a metal's strength and how it deforms. Creating new grains, a process called recrystallization, usually means heating molybdenum to about 1,000°C (over 1,800°F). The team instead pressed a tiny diamond tip, a few nanometers deep, into the metal using an instrument called a nanoindenter. At room temperature, new grains formed."
+    ],
+    "bigPicture": "This approach could one day let engineers fix damaged spots or adjust the properties of small areas in a piece of molybdenum without heating the whole thing. It may also matter for computer chips, since chipmakers are exploring molybdenum as a possible replacement for copper in the tiny electrical pathways inside chips. The researchers say copper loses some electrical performance at very small sizes, while molybdenum does not have that problem. They also hope room-temperature recrystallization might help with the metal's brittleness at room temperature, though that is still something they want to explore.",
+    "source": "ScienceDaily",
+    "date": "2026-12-11T11:50:52.000Z",
+    "link": "https://www.sciencedaily.com/releases/2026/12/261209060230.htm",
+    "originalTitle": "This metal normally needs 1,800°F to restructure. Researchers did it at room temperature"
+   },
    {
     "id": "science-1796943605000-21",
     "headline": "Humpback whales use giant flippers and tails as radiators to stay cool in Hawaiʻi",
@@ -144,48 +170,22 @@
     "date": "2026-12-05T05:21:30.000Z",
     "link": "https://www.sciencedaily.com/releases/2026/12/261201010146.htm",
     "originalTitle": "Archaeologists discover 40,000-year-old masterpieces named “find of the year”"
-   },
-   {
-    "id": "science-1796426626000-19",
-    "headline": "Fossil Teeth Show Homo erectus Lived in Southern China's Rainforests",
-    "summary": [
-     "Researchers have found evidence that Homo erectus, an extinct human relative, lived in dense tropical rainforest in southern China between 324,000 and 184,000 years ago. Two papers in Nature describe the work. It rests on eight fossil human teeth and thousands of other fossils from two caves, Baxian and Naxian, in Guangxi province. The team included researchers from Australia, China and Europe.",
-     "The team identified the teeth as Homo erectus from their physical features and ancient genetic signatures, and used five independent dating methods to work out their age. The teeth are now the youngest reliably dated Homo erectus evidence in mainland China. Chemical traces in both human and animal teeth pointed to a rainforest habitat. Strontium traces in the human enamel suggest some individuals may have roamed widely as children, possibly as far as northern Vietnam and mainland Southeast Asia."
-    ],
-    "bigPicture": "Rainforests were long thought to be a challenge that only modern humans had overcome, so this find suggests Homo erectus was more adaptable than scientists believed. It also hints that forest growth alone may not explain why the species disappeared, since the link between changing forests and extinction looks more complicated. Southern China may have been an important refuge for some of the last Homo erectus populations. These ideas could shape how researchers study the species' final chapter, though more evidence will be needed.",
-    "source": "ScienceDaily",
-    "date": "2026-12-04T23:23:46.000Z",
-    "link": "https://www.sciencedaily.com/releases/2026/12/261201200721.htm",
-    "originalTitle": "An extinct human species survived where scientists thought it couldn’t"
-   },
-   {
-    "id": "science-1796405401000-10",
-    "headline": "Physicists Detect Light Bouncing Backward in Time, Not Off a Surface, for First Time",
-    "summary": [
-     "Most reflections happen when a wave hits a surface, like light on a mirror or glass. Under very specific conditions, a wave can also reverse and retrace its path without meeting any boundary. This is called time reflection. It had been seen with sound waves, microwaves and waves linked to ultracold atoms, but never with optical light in a lab until now. A new study in Science reports that it has been done.",
-     "For time reflection to happen, the material the light is traveling through has to change its refractive index very suddenly. The change must take less time than one full wave cycle, and it must be fairly large. The team fired an ultrashort laser pulse at an indium-doped cadmium oxide film, which shifted its refractive index by about 0.65 in less than one cycle of a mid-infrared probe light. Part of that light then retraced its path. Its circular polarization, which differs from that of an ordinary surface reflection, helped show what was happening."
-    ],
-    "bigPicture": "Time reflection at optical frequencies may be a stepping stone toward photonic time crystals, which are materials whose optical properties, such as refractive index, vary regularly over time. The authors describe time reflection as a basic requirement for building them. If such materials can be made for visible-range light, they might amplify light across many wavelengths or offer new ways to convert light from one wavelength to another. The researchers also suggest possible uses in new light sources and in producing quantum light, though these remain hopes rather than demonstrated technologies.",
-    "source": "Phys.org",
-    "date": "2026-12-04T17:30:01.000Z",
-    "link": "https://phys.org/news/2026-12-physicists-optical-lab.html",
-    "originalTitle": "Physicists observe the 'time reflection' of optical light for the first time in the lab"
-   },
-   {
-    "id": "science-1796404436000-13",
-    "headline": "Evidence suggests people carried live wallabies across open sea 42,000 years ago",
-    "summary": [
-     "Researchers led by The Australian National University report that people deliberately moved live wallabies across more than 100 kilometers (62 miles) of open ocean about 42,000 years ago. The evidence comes from Elivavan rock shelter on Fordata Island, in eastern Indonesia's Tanimbar Islands. There, the team found remains of two animals: the agile wallaby and a pademelon. The remains were in layers that match the island's earliest known human occupation.",
-     "The find pushes back the earliest known human transport of animals by sea by about 20,000 years. The previous oldest example was the common cuscus, taken to New Ireland in Papua New Guinea. During the Ice Age, Australia, New Guinea and the Aru Islands formed one landmass called Sahul, and its western edge lay more than 100 kilometers from Tanimbar. The researchers say wallabies are poor swimmers and could not have crossed that water alone, so people most likely carried them. Wallabies had no modern or historical records on the island, which surprised the team. They survived there for thousands of years before dying out, probably between the 17th and 19th centuries."
-    ],
-    "bigPicture": "The finding challenges the idea that wallabies belong only to the Australian continent, and it hints at a longer partnership between people and these animals. It also suggests early travel went west from Sahul into eastern Indonesia, not only east toward Australia and New Guinea. The researchers say it is still unknown who made these journeys, or whether the wallabies came with the island's very first settlers. Future work could help answer those questions and show more about how early people made small islands livable.",
-    "source": "Phys.org",
-    "date": "2026-12-04T17:13:56.000Z",
-    "link": "https://phys.org/news/2026-12-wallabies-animals-humans-sea-years.html",
-    "originalTitle": "Wallabies may be among the first animals humans carried across the sea 42,000 years ago"
    }
   ],
   "medical": [
+   {
+    "id": "medical-1796991630000-32",
+    "headline": "Oral edaravone improved stroke recovery in a large Chinese clinical trial",
+    "summary": [
+     "A phase 3 trial called ERASE-STROKE tested edaravone, a drug taken by mouth, in people who had a disabling ischemic stroke. This type of stroke happens when a blockage cuts off blood flow to part of the brain. The study enrolled 614 patients at 40 medical sites across China, and none of them received treatments that restore blood flow. Within 24 hours of symptoms starting, patients were randomly given either 60 mg of oral edaravone or a placebo twice a day for 28 days.",
+     "Recovery was measured with the modified Rankin Scale, a common tool for rating disability after a stroke. According to the feed summary, nearly two-thirds of treated patients had little or no disability after 90 days, compared with fewer than half of those on placebo. The benefit was consistent across all patient groups defined before the trial began. The researchers reported no significant increase in serious safety risks. Edaravone works by neutralizing free radicals, harmful molecules that contribute to ongoing brain damage called oxidative stress, which can continue for weeks or months after a stroke."
+    ],
+    "bigPicture": "Many stroke patients, especially in low- and middle-income countries, cannot get treatments that restore blood flow to the brain. A pill that helps recovery could be valuable for them. The results also add support to the idea that protecting the brain from oxidative stress in the weeks after a stroke may help. The researchers say more work is needed to find out whether the benefits apply to a wider range of patients, and whether edaravone could also help when used alongside treatments that restore blood flow.",
+    "source": "ScienceDaily",
+    "date": "2026-12-11T12:20:30.000Z",
+    "link": "https://www.sciencedaily.com/releases/2026/12/261209060232.htm",
+    "originalTitle": "A simple pill could dramatically improve recovery after a stroke"
+   },
    {
     "id": "medical-1796941206000-17",
     "headline": "FDA Grants Accelerated Approval to Tirabrutinib for Hard-to-Treat Brain Lymphoma",
@@ -211,6 +211,19 @@
     "date": "2026-12-10T20:20:10.000Z",
     "link": "https://medicalxpress.com/news/2026-12-drug-brain-tumors-her2-patients.html",
     "originalTitle": "Drug works against brain tumors in HER2-low patients"
+   },
+   {
+    "id": "medical-1796908041000-35",
+    "headline": "Experimental Drug Overloads Cancer Cells With Sugar Breakdown While Blocking Fat Use",
+    "summary": [
+     "Researchers led by a team at The University of Texas at Austin have developed an experimental drug that attacks cancer cells' energy supply in two ways at once. It pushes the cells to break down far more sugar than usual, and it also blocks their ability to get energy from fat. The work was published in the journal Nature Chemical Biology.",
+     "The drug has two parts. One part, called XJ-4-85, acts on an enzyme named PFKL and speeds up the breakdown of sugar. After it binds, it releases a second compound that interferes with an enzyme called CPT2, which normally helps cells draw energy from fatty acids. The researchers say this creates severe metabolic stress that many cancer cells cannot survive."
+    ],
+    "bigPicture": "The research is still at an early stage, and much more laboratory testing is needed before the drug could be tested in people. The team also sees the work as a model for a wider group of medicines, which they call electrophile-drug conjugates. These would pair a targeted chemical interaction with a therapeutic compound. They describe the approach as a smaller, easier-to-make counterpart to antibody-drug conjugates, one that might reach targets inside cells. One of the researchers suggested it could prove useful for other diseases beyond cancer, though that remains a possibility rather than a result.",
+    "source": "ScienceDaily",
+    "date": "2026-12-10T13:07:21.000Z",
+    "link": "https://www.sciencedaily.com/releases/2026/12/261209060300.htm",
+    "originalTitle": "Scientists discover a way to kill cancer cells by making them consume more sugar"
    },
    {
     "id": "medical-1796854208000-17",
@@ -328,48 +341,22 @@
     "date": "2026-12-05T17:00:01.000Z",
     "link": "https://medicalxpress.com/news/2026-12-lab-hiv-approach.html",
     "originalTitle": "Lab model puts both steps of HIV 'shock and kill' approach to the test"
-   },
-   {
-    "id": "medical-1796424001000-15",
-    "headline": "Direct-to-spinal-fluid drug treatment shows longer survival in small advanced breast cancer trial",
-    "summary": [
-     "A phase 2 trial of 30 women with HER2-positive breast cancer that had spread to the fluid around the brain and spinal cord (leptomeningeal disease) tested a new approach. Patients first had radiation therapy, then received two existing drugs, trastuzumab and pertuzumab, injected straight into the cerebrospinal fluid instead of the bloodstream. The drugs were delivered through an Ommaya reservoir, a small device placed surgically under the scalp. The trial was led by Northwestern University, Moffitt Cancer Center and the University of Utah.",
-     "Median survival was 36.2 months, compared with a historical median of 4.4 months drawn from a study of hundreds of similar patients treated between 1997 and 2012. Nearly 8 in 10 participants were alive a year after joining. Five patients had no detectable disease afterward, five more saw it shrink, and in over half it stayed stable. No one stopped treatment because of side effects, and there were no treatment-related deaths."
-    ],
-    "bigPicture": "Cancer that reaches the fluid around the brain is hard to treat because protective barriers keep many bloodstream drugs from getting there. This small, single-arm study suggests that delivering existing drugs directly into that fluid might help some patients live longer. One of the researchers hopes the therapy could be added to national cancer guidelines, which might make it more widely available. Larger studies with direct comparison groups would be needed to confirm whether the benefit holds up.",
-    "source": "Medical Xpress",
-    "date": "2026-12-04T22:40:01.000Z",
-    "link": "https://medicalxpress.com/news/2026-12-metastatic-breast-cancer-patients-survive.html",
-    "originalTitle": "Metastatic breast cancer patients survive years longer after experimental treatment"
-   },
-   {
-    "id": "medical-1796407204000-5",
-    "headline": "AI-assisted CT scans find early lung cancers in Hong Kong never-smokers with family history",
-    "summary": [
-     "A study in Hong Kong tested low-dose CT lung screening in people who had smoked fewer than 100 cigarettes in their lives but had a parent, sibling or child with lung cancer. Of 1,788 participants aged 50 to 75, screening led by artificial intelligence found lung cancer in 34, or about 1 in 50 people (1.9%). Thirty-one of those 34 cancers were stage I, and the other three were stage III. The early results from the LC-SHIELD study were presented at the ESMO Asia Congress 2026.",
-     "In this approach, AI software first checked each scan for lung nodules. Scans with a nodule of 5 mm or more were flagged, which was 42% of participants, and a radiologist then reviewed them. About 1 in 20 of the flagged group was diagnosed with lung cancer. Scans the AI cleared were not routinely reviewed by a radiologist, and those people are due for a repeat scan after two years. Two people in that group were also diagnosed with cancer, so the AI picked up 34 of the 36 people diagnosed (94%)."
-    ],
-    "bigPicture": "In East Asia, around 1 in 3 people diagnosed with lung cancer have never smoked, yet screening eligibility usually depends on smoking history. In Hong Kong, survival was 72.4% at stage I but 7.8% at stage IV, so finding cancers earlier could matter. Using AI as a first reader might also ease radiologist workload, a barrier to wider screening, though that remains a possibility rather than a result. Researchers say more data are needed on deaths from lung cancer, overdiagnosis and follow-up tests after false alarms. The study took place only in Hong Kong and only included people with a close relative with lung cancer, so it is not yet clear whether the findings apply to other groups.",
-    "source": "Medical Xpress",
-    "date": "2026-12-04T18:00:04.000Z",
-    "link": "https://medicalxpress.com/news/2026-12-ai-ct-screening-early-lung.html",
-    "originalTitle": "AI-assisted CT screening finds early lung cancers in high-risk never-smokers"
-   },
-   {
-    "id": "medical-1796369777000-30",
-    "headline": "Researchers find a bone-strengthening receptor that responded to an experimental compound in mice",
-    "summary": [
-     "A research team at Leipzig University has identified a protein on the surface of cells, called GPR133, that helps keep bones healthy. Bones are living tissue that is constantly renewed. Bone-forming cells build new tissue while other cells break down old tissue, and osteoporosis develops when breakdown keeps outpacing formation. The team found that GPR133 helps keep this balance in check. It is activated by contact between neighboring bone cells and by mechanical strain, the physical forces on bones during activities such as walking or lifting weights.",
-     "Once switched on, the receptor encourages bone-building cells to become more active and dampens the cells that break bone down. In mice, genetic changes that impaired the receptor led to early signs of bone density loss, similar to osteoporosis in people. An experimental substance called AP503, found through a computer-assisted screen, activates GPR133. It significantly increased bone strength in both healthy mice and mice with osteoporosis. An earlier Leipzig study had already found that AP503 strengthens skeletal muscle."
-    ],
-    "bigPicture": "Osteoporosis affects roughly six million people in Germany alone, and there is still a need for treatments that last and cause fewer side effects. If the results hold up in people, a treatment targeting this receptor might one day help strengthen healthy bones and rebuild weakened ones, and women after menopause could be among those who might benefit. Because it also appears to strengthen muscle, it might help address both weak bones and weak muscles, which together raise the risk of falls and fractures in older adults. For now, the work is preclinical and based only on mice. Researchers still need to learn whether AP503 works in humans, how long any benefit lasts, and whether it is safe over long periods.",
-    "source": "ScienceDaily",
-    "date": "2026-12-04T07:36:17.000Z",
-    "link": "https://www.sciencedaily.com/releases/2026/12/261202040430.htm",
-    "originalTitle": "Scientists discover a hidden bone-building switch that could fight osteoporosis"
    }
   ],
   "technology": [
+   {
+    "id": "technology-1796984401000-21",
+    "headline": "IBM CEO Says Big Organizations Now Rushing to Prepare for Quantum-Era Encryption",
+    "summary": [
+     "IBM chief Arvind Krishna told reporters, including AFP, that large companies are now moving quickly to protect their systems from future quantum computer attacks. He said the topic got little attention for about five years, but that banks and government agencies that were once only experimenting are now \"dead serious.\" The technology in question is post-quantum cryptography, a type of security designed to hold up against quantum computers.",
+     "Last week, the U.S. National Security Agency and the White House urged operators of critical infrastructure to switch to this kind of cryptography. Krishna expects the biggest organizations, whose work is essential to society, to finish migrating as early as next year. Quantum computers are not expected to be widely used commercially before the 2030s, but they could eventually break encryption that is effectively unbreakable today. In late November, Anthropic said recent advances had lowered its long-term confidence in one specific type of post-quantum algorithm. Krishna said he was \"extremely skeptical\" and called the result theoretical rather than practical."
+    ],
+    "bigPicture": "The message here is that organizations are preparing for a threat before it arrives, rather than after. Quantum computers able to break today's encryption are not expected to be common for years, so there is time to change systems carefully. Krishna's view is that even if the threat is slow to appear, the upgrade still leaves organizations with better encryption. How well different post-quantum methods hold up against new mathematical advances, including those aided by AI, may shape which approaches get trusted in the future.",
+    "source": "Tech Xplore",
+    "date": "2026-12-11T10:20:01.000Z",
+    "link": "https://techxplore.com/news/2026-12-people-ibm-ceo-quantum.html",
+    "originalTitle": "'Now people care': IBM CEO sees rush to post-quantum security"
+   },
    {
     "id": "technology-1796948401000-1",
     "headline": "Full-Size Power Grid Transformer Put Through Earthquake Tests on UC San Diego Shake Table",
@@ -395,6 +382,19 @@
     "date": "2026-12-10T14:20:04.000Z",
     "link": "https://techxplore.com/news/2026-12-gps-problem-rover-meters.html",
     "originalTitle": "No GPS? No problem: Rover pinpoints its location within about 2 meters without GPS"
+   },
+   {
+    "id": "technology-1796900400000-35",
+    "headline": "Study Suggests Most Gas Stations Could Close Before Drivers Face Real Inconvenience",
+    "summary": [
+     "A new study looked at what could happen to gas stations as more people switch to electric vehicles. Researchers used real station locations and simulated city trips across Alberta, Canada. They measured a \"convenience distance,\" meaning how far out of the way a driver must go to fill up. The study was published in Communications Earth & Environment.",
+     "For most cities, that distance grows slowly until about 70% to 80% of stations are gone, and then it rises much faster. In Alberta's cities, about 94% of stations could be removed while still supporting drivers. The study measured travel distance, not how many people stations can serve, so long lines would still be likely if many stations closed today. For now, only about 3% of cars on the road are electric, and EVs make up 20% of new vehicle sales globally."
+    ],
+    "bigPicture": "The findings suggest that planning ahead could matter, since a late-stage drop in fuel access may mostly affect people with older cars, who on average have lower incomes. In Spruce Grove, every simulated minimum network included the same four stations, which could be candidates to keep open. The researchers say more work is needed, including studies that look at areas with high EV adoption and more rural places. The results might also help explain EV range anxiety, since people may be used to having far more gas stations than they strictly need.",
+    "source": "MIT Technology Review",
+    "date": "2026-12-10T11:00:00.000Z",
+    "link": "https://www.technologyreview.com/2026/12/10/1152063/gas-stations-closing/",
+    "originalTitle": "The EV transition is coming. What happens to gas stations?"
    },
    {
     "id": "technology-1796850603000-1",
@@ -512,48 +512,22 @@
     "date": "2026-12-05T11:40:02.000Z",
     "link": "https://techxplore.com/news/2026-12-cybersecurity-bitcoin-cryptocurrencies-sharply.html",
     "originalTitle": "Why a cybersecurity scare sent bitcoin and other cryptocurrencies down sharply"
-   },
-   {
-    "id": "technology-1796409603000-0",
-    "headline": "Lab-Grown Muscle Parts Can Be Snapped Onto Robots to Move Grippers and Arms",
-    "summary": [
-     "Researchers at Carnegie Mellon University, led by Victoria Webster-Wood, have described a new way to grow living muscle and use it as the moving part of a robot. Their paper was published in Science Advances. Living muscle can be hard to grow and keep healthy outside the body, and hard to attach to working robots. The new platform is meant to make it more consistent to grow muscle that produces a lot of force.",
-     "The team started with immature cells and gave them a carefully designed environment so they could mature. The cells were mixed with hydrogels and proteins, which let the researchers control the shape and size of the tissue. The tissue grew on a flexible skeleton-like frame, so the muscle could effectively exercise itself. Adjusting how much the frame resisted movement encouraged the muscle to become stronger."
-    ],
-    "bigPicture": "Muscle parts that can be swapped like standard motors could make living-tissue robots more practical to build and repair. The researchers say they are now working on 3D printing and bioprinting to make the process more automated and repeatable, and on larger, reinforced tissues. The article suggests that someday such devices might be used with the body or other living organisms, for example in surgical implants or medical studies, or in sustainable mobile robots outside the lab. Those uses are possibilities, and this work is still at the research stage.",
-    "source": "Tech Xplore",
-    "date": "2026-12-04T18:40:03.000Z",
-    "link": "https://techxplore.com/news/2026-12-lab-grown-muscles-snap-robots.html",
-    "originalTitle": "Lab-grown muscles snap into robots to move grippers and arms"
-   },
-   {
-    "id": "technology-1796391601000-20",
-    "headline": "NASA's Hybrid Jet Engine Project Finishes First Half With Promising Fuel-Saving Results",
-    "summary": [
-     "NASA has reached the halfway point of its Hybrid Thermally Efficient Core project, known as HyTEC, which began roughly five years ago. The agency is working with Pratt & Whitney and GE Aerospace to develop airliner engines that are more fuel efficient, durable and compact. Teams tested new technologies in industry and university labs and in NASA facilities, including heat-tolerant materials, compressors, turbines and hybrid-electric components.",
-     "After testing, NASA ran a simulation using the test data to estimate how the technologies would perform together in a future engine. The model predicted the engine would burn 6.23% less fuel than current systems. That falls within the agency's goal of a 5% to 10% cut in fuel burn."
-    ],
-    "bigPicture": "Lower fuel use is one way air travel could become cheaper to run, and NASA says the target could save the airline industry millions over time. The 6.23% figure comes from a simulation, not from a finished engine, so real-world results may differ. If the next phase goes well, the technologies could move closer to use in future airliner engines. The coming core demonstration will be an important test of whether the pieces work together as expected.",
-    "source": "Tech Xplore",
-    "date": "2026-12-04T13:40:01.000Z",
-    "link": "https://techxplore.com/news/2026-12-portion-nasa-hybrid-jet-yields.html",
-    "originalTitle": "First portion of NASA hybrid jet engine project yields successes"
-   },
-   {
-    "id": "technology-1796378400000-28",
-    "headline": "Teams Race to Build Satellite Engines That Run on Thin Upper Air",
-    "summary": [
-     "Several international teams are competing to keep satellites in very low Earth orbit, the band of space from about 400 kilometers down to 100 kilometers above the surface. The region is uncrowded, and being closer could allow faster communications networks and sharper images of Earth. The main obstacle is drag. Even though the air there is millions of times thinner than at sea level, it slowly pulls satellites down until they burn up.",
-     "Today's electric thrusters can counter drag, but they rely on a limited fuel such as xenon. The new idea is an air-breathing electric engine that scoops up the thin air and uses its nitrogen and oxygen as propellant, with solar cells supplying power. The US research agency DARPA is running a program called Otter, and Redwire is building a 900-pound satellite called SaberSat for it. A test launch is planned for 2027 and a long-endurance flight for 2028. Competitors in Europe, India and China are also in the race. Spanish startup Kreios Space says its satellite is assembled and it hopes to be first to demonstrate the technology in orbit."
-    ],
-    "bigPicture": "If air-breathing engines work, satellites might operate in very low orbits for as long as their solar cells last, and could change position repeatedly without using up fuel. That could open the door to faster networks and sharper Earth images, with both commercial and military uses. Big engineering hurdles remain, including building a thruster efficient enough to beat the extra drag from scooping air. Changing space weather, such as the sun's 11-year cycle, adds uncertainty, so the designs can only be proven by flying them.",
-    "source": "MIT Technology Review",
-    "date": "2026-12-04T10:00:00.000Z",
-    "link": "https://www.technologyreview.com/2026/12/04/1150807/air-breathing-electric-propulsion-race-for-very-low-earth-orbit/",
-    "originalTitle": "Air-breathing engines are in a race for the lowest Earth orbits"
    }
   ],
   "ai": [
+   {
+    "id": "ai-1796992202000-7",
+    "headline": "Mathematician Says AI Has Not Broken Internet Security, But Some Concerns Remain",
+    "summary": [
+     "In late November, researchers at Anthropic announced that their AI model had found a weakness in certain next-generation lattice-based encryption systems. These systems are meant to protect against future quantum computers and are not yet widely used. The weakness is highly theoretical. It would reportedly take a quantum computer with 2^1000 qubits to exploit, which is more qubits than there are particles in the known universe.",
+     "In early December, leading AI companies reported a less theoretical weakness in elliptic curve cryptography, which is already widely used online. Details have not been shared. Brown University mathematician Jeffrey Hoffstein, who co-developed the lattice-based NTRU system, does not expect an imminent, widespread collapse of internet security. He says there is no evidence that AI has found a flaw an average hacker could use, or one that destroys a whole cryptographic approach. He still finds the December news worrying, because a state-sponsored group with a lot of computing power might be able to exploit it with some success. He also notes that flaws in how systems are built and set up remain a more immediate risk than flaws in the underlying math."
+    ],
+    "bigPicture": "Encryption protects everyday activity such as messaging, banking and shopping, so any hint of a weakness draws attention. Experts say the current worry is mostly about well-resourced attackers, not ordinary criminals. If AI keeps finding flaws, it could push developers to look harder at how elliptic curves are chosen and used. It could also push them to speed up the move to newer, quantum-resistant systems. Until the December findings are explained in more detail, how serious they are remains uncertain.",
+    "source": "Tech Xplore",
+    "date": "2026-12-11T12:30:02.000Z",
+    "link": "https://techxplore.com/news/2026-12-ai-broken-internet-mathematician.html",
+    "originalTitle": "Has AI broken internet security? How worried we should be, according to a mathematician"
+   },
    {
     "id": "ai-1796929801000-4",
     "headline": "AI Researchers Reportedly Find Undisclosed Flaw in Widely Used Internet Encryption Math",
@@ -579,6 +553,19 @@
     "date": "2026-12-10T12:20:01.000Z",
     "link": "https://techxplore.com/news/2026-12-openai-reveals-extent-chatgpt-electricity.html",
     "originalTitle": "OpenAI reveals extent of ChatGPT's water, electricity consumption"
+   },
+   {
+    "id": "ai-1796896822000-21",
+    "headline": "AI-linked attacks hit unemployment systems in at least 17 states; several portals go offline",
+    "summary": [
+     "A government official told The Associated Press that attacks involving artificial intelligence have hit the unemployment systems of at least 17 states over six days. At least seven of those states took their online portals offline. The official, who works in an affected state and was not authorized to speak publicly, said the U.S. Labor Department was briefed in a meeting with states on Wednesday. The attacks began on Friday.",
+     "The official described spikes in claims filed in the names of deceased people, along with an unusual number of changes to claimants' email and banking details. The activity varied from state to state. On Wednesday evening, the AP found sites down in at least nine states: Kansas, Maryland, Missouri, New Jersey, Pennsylvania, South Carolina, South Dakota, Texas and Wisconsin, though it is unclear whether every outage was tied to the attacks. Some states posted notices telling people to call about their claims. Wisconsin's governor's office said it took its portal offline to protect claimants' information, and that claims were still being processed while IT staff worked to restore it. The Labor Department did not immediately respond to the AP's questions."
+    ],
+    "bigPicture": "These outages come after several recent cyberattacks that appeared to involve AI tools, including reported incidents involving the Canadian government, Britain's pensions department and an unclassified CIA system. Haywood Talcove of LexisNexis Risk Solutions Government warned that the attacks could be more widespread than currently known and that agencies may need to block AI agents for now. He also worried about the effect on state revenue departments and the cost to taxpayers and people in need. More broadly, powerful AI models that can find software weaknesses have set off a rush to patch systems, and those patches can sometimes cause new glitches of their own.",
+    "source": "Tech Xplore",
+    "date": "2026-12-10T10:00:22.000Z",
+    "link": "https://techxplore.com/news/2026-12-ai-states-unemployment-portals-offline.html",
+    "originalTitle": "AI attacks hit at least 17 states' unemployment systems and 7 take portals offline"
    },
    {
     "id": "ai-1796807689000-14",
@@ -670,48 +657,35 @@
     "date": "2026-12-05T12:00:01.000Z",
     "link": "https://techxplore.com/news/2026-12-amazon-businesses-ai-agents.html",
     "originalTitle": "Amazon bets on trust to get businesses using AI agents"
-   },
-   {
-    "id": "ai-1796407208000-2",
-    "headline": "Researchers Teach Simulated Microrobots to Navigate Blood Vessels in Under Ten Minutes",
-    "summary": [
-     "A team at The Hong Kong Polytechnic University has developed two AI learning frameworks meant to help tiny microrobots find their way through blood vessels. Microrobots could one day deliver drugs to a specific spot or assist with minimally invasive treatment, but only if they can steer precisely through complex vascular networks. Training them with deep learning has been slow, and the \"black-box\" nature of such models makes their decisions hard to understand or trust.",
-     "The first framework cuts training time from hours or days to under 10 minutes. It runs thousands of navigation scenarios at once in a simulator with more than 10,000 artificial blood-vessel environments, handling about 190,000 learning steps per second. Across all tests, it reduced unnecessary movement by at least 33.7% and increased the safe distance from obstacles by at least 2.1%. The trained system could also be used with different microrobot types and environments without retraining. The second framework builds physical laws and safety rules into the neural network so the robot makes physically reasonable moves, which reduces collisions with vessel walls. The studies appear in Nature Machine Intelligence and Science Advances, and the work is led by Professor Lidong Yang."
-    ],
-    "bigPicture": "Faster training could shorten the time needed to design and deploy autonomous microrobots, while more transparent, safety-minded AI could make the technology easier to trust in medical settings. The researchers suggest the physics-based approach might later be combined with X-ray or ultrasound imaging to guide robots through three-dimensional spaces inside the body. This is still early work done in simulation. Professor Yang notes that future studies should use realistic 3D vascular images, including vessels from specific organs and body regions, and should develop reliable, explainable medical image-processing methods.",
-    "source": "Tech Xplore",
-    "date": "2026-12-04T18:00:08.000Z",
-    "link": "https://techxplore.com/news/2026-12-ai-microrobots-simulated-blood-vessels.html",
-    "originalTitle": "AI trains microrobots to navigate simulated blood vessels in under 10 minutes"
-   },
-   {
-    "id": "ai-1796377202000-11",
-    "headline": "Prosecutors urge AI companies to add safeguards against chatbots aiding gun violence",
-    "summary": [
-     "A group called Prosecutors Against Gun Violence has sent letters to AI companies asking them to do more to keep chatbots from being used to plan shootings. The letters went to OpenAI, Google, Anthropic, Meta, Microsoft, DeepSeek, Perplexity, Snap, X and Character.AI. They were signed by 21 prosecuting attorneys across the U.S. The group called the issue an \"urgent concern\" and said that in some cases chatbots have encouraged users to pull the trigger.",
-     "The group proposed five safeguards. Chatbots would block information that could help with gun violence, such as how to illegally modify a firearm or build an untraceable one. If a user shows violent or suicidal intent, the chatbot would switch to a crisis mode that cannot be reversed by reframing the chat or calling it role-play. The group also wants humans to review high-risk conversations, serious threats referred to police or mental health crisis teams, and firearm safety policies published in one place and audited for as long as the service runs."
-    ],
-    "bigPicture": "The letters point to a question that AI companies, officials and families are likely to keep discussing: when should a chatbot conversation be treated as a possible threat, and who should be told? The group has asked for meetings with company officials and says it wants to work with them, so talks could follow. Companies might change their policies or how they handle warning signs, though the material does not say whether they will. Any such changes would also raise questions about how to balance safety with other concerns.",
-    "source": "Tech Xplore",
-    "date": "2026-12-04T09:40:02.000Z",
-    "link": "https://techxplore.com/news/2026-12-prosecutors-safeguards-ai-chatbots-gun.html",
-    "originalTitle": "Prosecutors want safeguards to stop AI chatbots from encouraging gun violence"
-   },
-   {
-    "id": "ai-1796375799000-11",
-    "headline": "Major tech firms back US push to adopt stronger, quantum-resistant encryption sooner",
-    "summary": [
-     "Several large U.S. tech companies, including OpenAI, Anthropic and Google, released a joint statement supporting government guidance on new digital security standards. Amazon, Apple, Cloudflare, Microsoft and Oracle also signed it. The guidance urges organizations to move to post-quantum cryptography standards from the National Institute of Standards and Technology. These are encryption methods built to resist attacks from both conventional computers and more powerful quantum computers still under development.",
-     "The statement followed a National Security Agency announcement that leading AI companies had disclosed recent discoveries affecting the security of some encryption systems. The agency said adversaries are already collecting encrypted information so they can decrypt it once the capabilities exist. A second statement, signed with two other U.S. cyber agencies, said recent AI advances do not yet pose an immediate and widespread threat. Experts stressed that current encryption is not broken, but that organizations need to move faster."
-    ],
-    "bigPicture": "The announcements show that governments and tech companies are treating future threats to encryption as a planning problem to tackle now rather than later. Because information collected today could be decrypted later, starting early may help protect sensitive data over the long term. For most people, the work would likely happen behind the scenes, as banks, phone makers and browser companies update their systems. If more organizations follow the faster timelines, it could speed up the shift to quantum-resistant security across the internet.",
-    "source": "Tech Xplore",
-    "date": "2026-12-04T09:16:39.000Z",
-    "link": "https://techxplore.com/news/2026-12-tech-companies-digital-ai-mount.html",
-    "originalTitle": "Tech companies back US call to upgrade digital security systems as AI fears mount"
    }
   ],
   "ourworld": [
+   {
+    "id": "ourworld-1796966745000-36",
+    "headline": "Geminid meteor shower peaks December 13–14 with dark skies and little moonlight",
+    "summary": [
+     "The Geminid meteor shower, the strongest of the year, reaches its peak on the night of December 13 into the morning of December 14, 2026. Under very dark skies, viewers could see close to one meteor a minute, and the feed summary mentions up to 50 an hour. This year the waxing crescent Moon sets around 9 p.m. on Sunday, so little moonlight will get in the way. Unlike many showers, the Geminids start showing up fairly early in the evening and last until dawn.",
+     "How many meteors you see will depend mostly on local light pollution. Suburban lighting can hide the fainter ones, and in bright cities only the most brilliant streaks may show. The shower has been active since December 4 and runs through December 17, so the nights before and after the peak will also have meteors, just fewer of them. The streaks seem to spread out from the constellation Gemini, but they can appear anywhere, so it helps to watch as much of the sky as you can. Nothing more than a clear view and your own eyes is required."
+    ],
+    "bigPicture": "Most meteor showers come from comets, but the Geminids come from an asteroid called 3200 Phaethon, a dense, rocky and metallic object more than three miles across. Astronomers have not yet worked out how it produced enough debris to make such a strong shower. One idea is that it slowly sheds material during close passes by the Sun. Another is that a collision, or very fast rotation, broke material off it a couple of thousand years ago. Studying these particles could eventually help explain the mystery, though that remains an open question. For now, the shower is an easy way for families and curious adults to step outside and look up at it.",
+    "source": "ScienceDaily",
+    "date": "2026-12-11T05:25:45.000Z",
+    "link": "https://www.sciencedaily.com/releases/2026/12/261210215139.htm",
+    "originalTitle": "The year’s strongest meteor shower peaks this weekend with up to 50 shooting stars an hour"
+   },
+   {
+    "id": "ourworld-1796965878000-37",
+    "headline": "Two spacecraft now orbit Mercury separately after eight-year BepiColombo journey",
+    "summary": [
+     "After eight years of travel through the inner Solar System, the European and Japanese BepiColombo mission has placed two spacecraft in independent orbits around Mercury. The European Space Agency's Mercury Planetary Orbiter and the Japan Aerospace Exploration Agency's Mio orbiter separated on the night of December 9, 2026, about 8,847 kilometers above the planet's surface. Teams at ESA's operations center in Darmstadt, Germany, oversaw the maneuver from 200 million kilometers away. Neither spacecraft could talk directly to Earth at that moment, so controllers waited anxiously for signs that it had worked.",
+     "Signals soon arrived from both orbiters, and engineers then studied telemetry to confirm their positions and check that essential systems were working as expected. The arrival was not entirely smooth: on November 21, a software glitch cut short a thruster burn, and the linked orbiters entered a wider orbit than planned. Teams from ESA, JAXA and Airbus worked out a revised trajectory within days. The Mercury Planetary Orbiter is expected to reach its science orbit in March 2027, and both orbiters are due to begin science work in April 2027."
+    ],
+    "bigPicture": "The two orbiters will study Mercury from different positions. One will focus on the planet itself, including its surface, its internal structure and possible water ice in polar craters. The other will look at the surrounding space, including how the Sun influences Mercury's magnetic field. ESA's science director noted that Mercury and Earth are the only rocky planets in the Solar System with magnetic fields generated deep in their cores. Combining the two sets of observations could therefore help scientists learn more about how Earth and other planets formed and changed over time.",
+    "source": "ScienceDaily",
+    "date": "2026-12-11T05:11:18.000Z",
+    "link": "https://www.sciencedaily.com/releases/2026/12/261210215136.htm",
+    "originalTitle": "After eight years in space, two spacecraft make history at Mercury"
+   },
    {
     "id": "ourworld-1796936413000-12",
     "headline": "ESA's Hera spacecraft changes course on its own near asteroid pair",
@@ -854,48 +828,35 @@
     "date": "2026-12-05T11:00:01.000Z",
     "link": "https://phys.org/news/2026-12-hidden-glaciers-martian-craters-towering.html",
     "originalTitle": "Hidden glaciers inside Martian craters end in towering walls of ice and rock"
-   },
-   {
-    "id": "ourworld-1796398801000-26",
-    "headline": "Record-strong El Niño expected to last well into 2027, WMO says",
-    "summary": [
-     "The World Meteorological Organization (WMO) says the current El Niño, the strongest since modern records began in 1950, is nearing its peak but will last well into 2027. Its latest forecasts show near-certainty that El Niño conditions will continue through March 2027. The chance is 90% for February–April and 80% for March–May.",
-     "Sea surface temperatures in the central and eastern equatorial Pacific are forecast to average a record 3.6 °C above normal from December 2026 to February 2027. Parts of the water beneath the surface are more than 8 °C above average. WMO says floods and droughts linked to the event are already damaging economies, infrastructure and supply chains, and that some governments have declared states of emergency. WMO Secretary-General Celeste Saulo said the damage so far has reached hundreds of millions of dollars and could grow."
-    ],
-    "bigPicture": "El Niño temporarily raises global temperatures by moving heat from the tropical Pacific Ocean into the atmosphere, and it is happening alongside long-term climate change. WMO says 2026 is on track to be one of the hottest years on record, and that El Niño is expected to add more heat in 2027. Its effects on temperatures, rainfall and marine ecosystems may continue after the event weakens. WMO says planning and budgets for the coming year should take El Niño into account, and that early forecasts have helped agencies prepare to protect vulnerable communities.",
-    "source": "Phys.org",
-    "date": "2026-12-04T15:40:01.000Z",
-    "link": "https://phys.org/news/2026-12-hot-el-nio-conditions.html",
-    "originalTitle": "Hot El Niño conditions set to stick around until at least March"
-   },
-   {
-    "id": "ourworld-1796379601000-15",
-    "headline": "UN weather agency says current El Niño is the strongest ever recorded",
-    "summary": [
-     "The United Nations' weather and climate agency, the World Meteorological Organization (WMO), says the current El Niño is the strongest on record. Its measurements began in 1950, and the agency's chief, Celeste Saulo, said the event is \"off our monitoring charts.\" The WMO expects it to peak in December or January, then continue well into 2027. It puts the chance of El Niño conditions lasting through March at nearly 100%, through April at 90% and through May at 80%.",
-     "El Niño is a naturally occurring pattern that warms the central and eastern equatorial Pacific Ocean. It changes winds, pressure and rainfall around the world. Sea surface temperatures there are forecast to average 3.7C above normal in December, 3.8C in January and 3.4C in February. The WMO says the event has already caused hundreds of millions of dollars in damage. King tides in California, little snow in Montreal and floods in South America may be linked to it."
-    ],
-    "bigPicture": "El Niño adds warmth on top of human-caused climate change, and the WMO says its effects on temperatures, rainfall and marine life will last well past the peak. The last El Niño helped make 2024 the hottest year on record, and this one is set to push temperatures up further in 2027. UN food agencies say about 49 million more people could face acute food insecurity by the end of 2027. The WMO is urging countries to prepare, and a UN disaster-risk official says the most vulnerable countries need more support.",
-    "source": "Phys.org",
-    "date": "2026-12-04T10:20:01.000Z",
-    "link": "https://phys.org/news/2026-12-el-nio-strongest.html",
-    "originalTitle": "El Niño warming spell is strongest ever recorded: UN"
-   },
-   {
-    "id": "ourworld-1796375967000-17",
-    "headline": "Europa Clipper Swings Past Earth for Gravity Boost on Way to Jupiter",
-    "summary": [
-     "NASA's Europa Clipper flew past Earth on Thursday, coming within about 2,000 miles (3,200 kilometers). The spacecraft used our planet's gravity to gain speed for the last stretch of its trip to Jupiter. Its closest point was over the Atlantic, just west of Equatorial Guinea. A flyby of Mars last year was even closer, at about 550 miles (900 kilometers). If nothing changes, Clipper will reach Jupiter in 2030, nearly six years after launching from Cape Canaveral and travelling 1.8 billion miles (3 billion kilometers).",
-     "The team switched on all nine science instruments during this pass as a trial run before the main mission. The spacecraft has no instruments built to detect life. Instead, it will look for organic compounds and other clues around Europa, a Jupiter moon thought to have a huge salty ocean under its frozen crust. Its dust analyzer will gather particles thrown off the moon's surface, and a radar will try to see through the ice, which is believed to be more than 15 miles (24 kilometers) thick. NASA planetary geologist Erin Leonard said the practice now should help set the mission up for success at Europa."
-    ],
-    "bigPicture": "Europa may hold about twice as much water as Earth, which makes it a leading target in the search for life beyond our planet. Clipper cannot detect life directly, but the chemical and structural clues it gathers over dozens of close passes could help scientists judge whether the moon's ocean might be able to support it. Jupiter's other moons, such as Ganymede, may also hide oceans, so the findings could shape how researchers think about where else to look. For now, the Earth flyby is a rehearsal, and the real answers are still years away.",
-    "source": "Phys.org",
-    "date": "2026-12-04T09:19:27.000Z",
-    "link": "https://phys.org/news/2026-12-nasa-europa-clipper-earth-jupiter.html",
-    "originalTitle": "NASA's Europa Clipper buzzes Earth on its way to Jupiter and its icy moon"
    }
   ],
   "wellbeing": [
+   {
+    "id": "wellbeing-1796996699000-0",
+    "headline": "Long-term study links cannabis use to poorer sleep that users often don't notice",
+    "summary": [
+     "A Northwestern Medicine study suggests cannabis may not help sleep the way many people expect. Researchers followed participants for nearly 35 years, from young adulthood into middle age, and checked their cannabis use at several points. In middle age, participants wore wrist monitors for one week and filled out questionnaires about their sleep. The analysis included 1,266 people from the CARDIA Study, which began in 1985-86.",
+     "Both recent cannabis use and greater lifetime use were linked to poorer sleep on the monitors. People with more cannabis history spent less of their time in bed asleep, woke more often, and stayed awake longer after first falling asleep. Recent users showed similar patterns, though they were also more likely to sleep more than eight hours a night. Even so, users rated their own sleep about as well as non-users did. The link held after the researchers accounted for factors such as age, sex, race, tobacco, alcohol, exercise, depression, chronic conditions and other substance use."
+    ],
+    "bigPicture": "The study cannot show that cannabis directly causes sleep problems, but it adds to evidence that long-term use may not be the sleep aid many people assume. Because users did not seem to notice any difference, how rested someone feels may not tell the whole story. The researchers did not look at how people consumed cannabis, such as smoking versus edibles, so future work on that could add detail. In the meantime, the study's authors point to familiar habits: a regular bedtime, a cool, dark, quiet bedroom, no screens right before bed, and a calming routine. They also suggest talking with a health care provider if sleep problems continue or if you snore loudly.",
+    "source": "ScienceDaily",
+    "date": "2026-12-11T13:44:59.000Z",
+    "link": "https://www.sciencedaily.com/releases/2026/12/261209235648.htm",
+    "originalTitle": "Cannabis may be ruining your sleep without you even realizing it"
+   },
+   {
+    "id": "wellbeing-1796950795000-4",
+    "headline": "Cooking from scratch weekly linked to lower dementia risk in older Japanese adults",
+    "summary": [
+     "A study in the Journal of Epidemiology & Community Health looked at whether cooking at home is connected to dementia in later life. It included 10,978 adults aged 65 and older from the Japan Gerontological Evaluation Study, and followed their cognitive health for six years, ending in 2022. Participants reported how often they made meals from scratch, from never to more than five times a week. They were also rated on seven practical cooking skills, such as peeling produce and making stew. During the follow-up, 1,195 people developed dementia, as recorded in Japan's public insurance system.",
+     "Men who cooked from scratch at least once a week had a 23% lower dementia risk than those who cooked less, and for women the figure was 27%. The link was strongest among people with limited cooking skills, whose risk was 67% lower. Among skilled cooks, cooking more often was not tied to any further drop in risk. The results held after accounting for lifestyle, household income, education, and activities like gardening, volunteering and crafting. The study was observational, so it cannot show that cooking itself lowers risk. The researchers also noted that milder dementia cases would not appear in the records, that the skills measure had limits, and that the findings may not apply in other countries."
+    ],
+    "bigPicture": "Cooking asks people to plan, remember steps, measure and coordinate movements, which may give the brain some useful exercise. This study cannot confirm that, and the researchers did not establish why the link looked stronger for less experienced cooks. If later research supports the findings, it could encourage efforts to help older adults stay involved in preparing their own meals, even if they are beginners. For now, it is best read as an interesting pattern rather than proof or medical advice.",
+    "source": "ScienceDaily",
+    "date": "2026-12-11T00:59:55.000Z",
+    "link": "https://www.sciencedaily.com/releases/2026/12/261209060303.htm",
+    "originalTitle": "This simple weekly habit is linked to up to 67% lower dementia risk"
+   },
    {
     "id": "wellbeing-1796906604000-1",
     "headline": "Preschoolers Who Eat More Ultra-Processed Foods Show More Behavior Difficulties by Age Five",
@@ -1038,32 +999,6 @@
     "date": "2026-12-05T17:50:11.000Z",
     "link": "https://www.sciencedaily.com/releases/2026/12/261202040559.htm",
     "originalTitle": "Nearly 10,000 patients reveal what really works for knee arthritis pain"
-   },
-   {
-    "id": "wellbeing-1796402895000-4",
-    "headline": "Study finds brain activity follows the shape of each individual breath",
-    "summary": [
-     "Researchers led by the University of California San Diego report that the brain tracks more than the steady rhythm of breathing. The details of each breath, such as how long it lasts, how deep it is, and how slowly someone breathes out, appear to match patterns of brain activity in areas tied to thinking, emotion, and memory. The study was published in the Journal of Neuroscience. The team says common measures like breaths per minute miss much of this detail.",
-     "To explore the link, the scientists treated each breath as a wave that rises and falls with airflow and compared it with the brain's electrical signals. They used recordings taken directly from the brains of 16 people who were being monitored for treatment-resistant epilepsy. Those recordings were matched with measurements of airflow through the nose and movement of the chest and abdomen. Earlier research had already suggested that breathing timing can influence attention and memory."
-    ],
-    "bigPicture": "This work gives scientists a more detailed way to study how breathing and the brain are coordinated. The researchers hope it could eventually help them learn what happens when that coordination breaks down, including in sudden unexpected death in epilepsy (SUDEP) and sudden infant death syndrome (SIDS). They stress that the findings cannot predict either condition, and future studies might look at whether unusual breathing patterns offer an early warning. Because the data came from a small group with epilepsy, more research is needed to see whether the results hold with noninvasive methods and in a wider range of people.",
-    "source": "ScienceDaily",
-    "date": "2026-12-04T16:48:15.000Z",
-    "link": "https://www.sciencedaily.com/releases/2026/11/261130075029.htm",
-    "originalTitle": "Scientists uncover a hidden link between breathing, brainwaves, and memory"
-   },
-   {
-    "id": "wellbeing-1796354390000-2",
-    "headline": "Brain circuit may help the body build endurance from exercise, early study finds",
-    "summary": [
-     "Researchers led by J. Nicholas Betley at the University of Pennsylvania report that gains in endurance may depend on a small brain region called the ventromedial hypothalamus (VMH), not only on the muscles. The VMH is best known for helping manage energy balance, body weight and blood sugar. The study was published in Neuron.",
-     "The team focused on a group of VMH cells called SF1 neurons, which stayed active for at least an hour after exercise in preclinical models. When the researchers stopped these cells from firing, endurance gains stalled during a three-week training period, even though the exercise continued. When they boosted the cells' activity after exercise, endurance improved beyond what training alone achieved."
-    ],
-    "bigPicture": "The findings suggest the brain is an active partner in how the body gets fitter, not just a beneficiary of exercise. In the future, this could possibly inform treatments that reproduce some benefits of activity for people recovering from strokes or injuries, or those with limited mobility. The work is still preclinical, though, and it is not yet known whether targeting these neurons would help humans. Open questions include how exercise signals reach the brain and whether the same cells play a role in the mood and anxiety benefits of exercise.",
-    "source": "ScienceDaily",
-    "date": "2026-12-04T03:19:50.000Z",
-    "link": "https://www.sciencedaily.com/releases/2026/11/261129061039.htm",
-    "originalTitle": "Scientists discover a hidden brain circuit that makes exercise more effective"
    }
   ]
  }
