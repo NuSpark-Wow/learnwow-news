@@ -1,7 +1,33 @@
 {
- "updated": "2026-12-13T01:56:56.262Z",
+ "updated": "2026-12-14T01:42:46.242Z",
  "categories": {
   "science": [
+   {
+    "id": "science-1797167600000-12",
+    "headline": "Some quantum theories imply time has a tiny, unavoidable uncertainty",
+    "summary": [
+     "An international team of physicists has explored what some unconventional quantum theories would mean for time. The study was led by Nicola Bortolotti, a PhD student at the Enrico Fermi Museum and Research Centre in Rome. It was supported by the Foundational Questions Institute and published in Physical Review Research. The work centers on a long-standing puzzle: tiny particles can exist in several states at once, yet everyday objects always seem to be in one definite place.",
+     "The researchers examined two \"spontaneous collapse\" models, which suggest that quantum systems settle into a single outcome on their own, without anyone measuring them. One is the Diósi-Penrose model, which links this process to gravity. The other is Continuous Spontaneous Localization, which relies on weak random effects that matter more for larger objects. The team drew a quantitative link between the second model and gravitational fluctuations in spacetime for the first time. Their calculations suggest that if either model describes nature, time has a built-in uncertainty, which would set a limit on how precisely any clock could measure it. The predicted effect is far too small for today's atomic clocks, or those expected in the foreseeable future, to detect. The researchers say it has no practical effect on everyday timekeeping."
+    ],
+    "bigPicture": "The result matters less for clocks than for a bigger question in physics: how to reconcile quantum mechanics with gravity. The two theories treat time very differently. Standard quantum mechanics uses it as an outside reference, while general relativity treats it as a dynamic part of the universe. If collapse models turn out to be right, this uncertainty could be one clue to a hidden link between the two. Because these models change the underlying physics, they make predictions that could, at least in principle, be tested against conventional quantum mechanics. Whether that ever happens remains an open question.",
+    "source": "ScienceDaily",
+    "date": "2026-12-13T13:13:20.000Z",
+    "link": "https://www.sciencedaily.com/releases/2026/12/261212222916.htm",
+    "originalTitle": "Time itself may have a tiny flaw that no clock can escape"
+   },
+   {
+    "id": "science-1797140824000-17",
+    "headline": "Fossilized Vomit Hints at How Plesiosaurs Fed and Rested Off Ancient Norway",
+    "summary": [
+     "A paleontologist has identified what he believes is fossilized vomit from plesiosaurs, the long-necked marine reptiles of the Jurassic seas. Dr. Dirk Knaust studied more than 20 of these fossils, called regurgitalites, which ranged from the size of a walnut to the size of a mango. They were found in rock cores taken about 50 kilometers off the coast of Norway, from deposits that formed in ancient river deltas. The work was published in Geological Magazine.",
+     "The shells inside the vomit were a clue. They came from animals that needed steady saltiness, like that of open ocean, yet they turned up in a delta where fresh river water would have made salt levels swing. Knaust concluded that plesiosaurs probably picked up shellfish from the seabed in deeper water, then moved into shallow coastal water and brought up the hard leftovers they could not digest. Their teeth seem poorly suited to crushing shells, so their stomachs may have packed these remains into pellets, much as owls do today."
+    ],
+    "bigPicture": "Fossilized vomit is a rare record of behavior, showing not just what an animal ate but where it went afterward. Knaust suggests plesiosaurs may have rested in shallow coastal waters after hunting in deeper, possibly riskier areas, though this is an interpretation rather than a certainty. The study also shows that drill cores taken for industrial work, here including a CO2 storage site, can hold clues about ancient life. Similar careful comparisons of fossil vomit could help researchers learn more about how other prehistoric animals lived.",
+    "source": "ScienceDaily",
+    "date": "2026-12-13T05:47:04.000Z",
+    "link": "https://www.sciencedaily.com/releases/2026/12/261213004704.htm",
+    "originalTitle": "Fossilized vomit reveals the secret lives of Jurassic sea monsters"
+   },
    {
     "id": "science-1797096601000-8",
     "headline": "Early human relatives butchered a giant elephant in Ethiopia 2.6 million years ago",
@@ -157,22 +183,35 @@
     "date": "2026-12-07T20:40:04.000Z",
     "link": "https://phys.org/news/2026-12-army-roman-food-networks-britain.html",
     "originalTitle": "Enough to feed an army: Roman food supply networks stretched across Britain, even deep into highland Scotland"
-   },
-   {
-    "id": "science-1796542475000-7",
-    "headline": "Could the Force Inside Atoms Also Explain the Universe's Accelerating Expansion?",
-    "summary": [
-     "For almost 30 years, physicists have been trying to explain why the universe's expansion is speeding up. The effect is credited to dark energy, which makes up roughly 70 percent of the universe's total energy but remains poorly understood. Many proposed explanations rely on new particles or fields, and none of these has been detected in experiments.",
-     "Researchers at the University of British Columbia and the University of Sheffield now suggest a different route. Their idea, published in the Astrophysical Journal, draws on quantum chromodynamics, the established theory of the strong nuclear force that binds quarks into protons and neutrons. In this picture, the quantum vacuum has structural features that change their response as the universe expands, and the resulting energy shift could be enough to drive acceleration without any new particles."
-    ],
-    "bigPicture": "Dark energy is one of the biggest open questions in cosmology, so an explanation based on physics we already know would be a notable step. This work is still theoretical, and it is a promising direction rather than a settled answer. The researchers plan to refine their calculations and test the model against new data from future space telescopes. Those instruments are expected to map the universe's expansion history in much greater detail, which might help show whether this idea holds up.",
-    "source": "ScienceDaily",
-    "date": "2026-12-06T07:34:35.000Z",
-    "link": "https://www.sciencedaily.com/releases/2026/12/261201005902.htm",
-    "originalTitle": "The same physics that holds matter together could be driving the universe apart"
    }
   ],
   "medical": [
+   {
+    "id": "medical-1797127244000-6",
+    "headline": "Researchers map how yew trees make taxol and reproduce it in tobacco plants",
+    "summary": [
+     "Scientists have worked out the full set of biological steps that yew trees use to make taxol, a cancer drug also known as paclitaxel. It is used to treat several cancers, including breast, ovarian and lung cancer. Until now, the exact sequence of reactions inside the tree had never been fully established, even though the drug has been used for decades. The findings were published in Nature Chemical Biology.",
+     "To test their map, the team moved more than twenty yew tree genes into a tobacco relative called Nicotiana benthamiana, a plant often used in research because it grows fast and is easy to modify. The engineered plants produced taxol at levels comparable to those found naturally in yew bark. Today, taxol is made by extracting related compounds from plants and converting them through a long series of complex chemical reactions, which adds to its cost. The researchers say the next challenge is to build plants that carry the yew genes permanently, so the genes do not have to be added each time."
+    ],
+    "bigPicture": "The new pathway acts as a blueprint that could be used in plants, yeast or other systems. If one of these methods proves workable at larger scale, it might make taxol easier to produce and more affordable. The researchers point to possible benefits for low-income countries, where the cost of treatment can be a major barrier. Practical large-scale production has not yet been shown, and more work is needed first.",
+    "source": "ScienceDaily",
+    "date": "2026-12-13T02:00:44.000Z",
+    "link": "https://www.sciencedaily.com/releases/2026/12/261212075349.htm",
+    "originalTitle": "Scientists crack nature’s secret recipe for a lifesaving cancer drug"
+   },
+   {
+    "id": "medical-1797125401000-7",
+    "headline": "Pediatricians widen early measles shot guidance for babies as cases keep spreading",
+    "summary": [
+     "The American Academy of Pediatrics (AAP) has issued new guidance that lets more babies get an early measles-mumps-rubella (MMR) shot. Routinely, children get a first dose at 12 to 15 months and a second between ages 4 and 6. Doctors could already give an extra early dose, called \"Dose 0,\" to babies aged 6 to 11 months who were traveling overseas. Babies in that age range may now also qualify if local measles spread or travel raises their risk of exposure.",
+     "Parents are advised to ask their pediatrician whether an early dose makes sense. Ideally it should be given two or more weeks before a trip, though a later dose still helps. A baby who gets Dose 0 still needs two more doses after the first birthday, at least four weeks apart, and does not need the shot at ages 4 to 6 if finished this way."
+    ],
+    "bigPicture": "The guidance reflects how long measles has been circulating in the U.S., which the AAP says is almost two years. Early shots come with a trade-off: babies vaccinated before age 1, especially at 6 to 8 months, may build weaker long-lasting immunity, so the standard schedule stays in place for lower-risk children. Two doses given after 12 months are about 97% effective, so the early dose is meant as extra protection for higher-risk babies, not a replacement. Families may also lower risk by making sure everyone at home and frequent visitors are fully vaccinated, to protect babies too young for any shot.",
+    "source": "Medical Xpress",
+    "date": "2026-12-13T01:30:01.000Z",
+    "link": "https://medicalxpress.com/news/2026-12-doctors-urge-early-measles-shots.html",
+    "originalTitle": "Doctors now urge early measles shots for more babies"
+   },
    {
     "id": "medical-1797112804000-1",
     "headline": "Short immunotherapy course clears detectable myeloma in most patients in early trial",
@@ -315,32 +354,6 @@
     "date": "2026-12-07T09:20:21.000Z",
     "link": "https://www.sciencedaily.com/releases/2026/12/261201005928.htm",
     "originalTitle": "Breakthrough mRNA vaccine shrinks deadly childhood cancer tumors by 70%"
-   },
-   {
-    "id": "medical-1796580273000-36",
-    "headline": "Early trial of experimental drug shows tumor shrinkage in hard-to-treat RAS-driven cancers",
-    "summary": [
-     "An experimental drug called ERAS-0015 has shown encouraging early results against some difficult cancers, including pancreatic and lung cancer. The findings come from AURORAS-1, a phase I trial, and were presented at a cancer research symposium in Barcelona, Spain. The drug targets cancers driven by mutations in the RAS gene, which scientists long thought could hardly be treated with drugs.",
-     "Among 25 pancreatic cancer patients who had previously had chemotherapy and received a 32 mg dose, 11 (44%) had significant tumor shrinkage. At the same dose, tumors shrank in three of five lung cancer patients (60%) who had earlier received an immune checkpoint inhibitor or platinum-based chemotherapy. The drug was generally well tolerated. Common side effects included skin rashes, diarrhea, nausea and inflammation of the lining of the mouth, and 12 patients (9.8%) had severe side effects related to treatment."
-    ],
-    "bigPicture": "Pancreatic and lung cancers with RAS mutations often have few treatment options, so any new approach is of real interest to patients and families. ERAS-0015 works by binding to RAS while it is active and blocking the growth signals it sends. If larger trials confirm these early results, it could become a new option for people with RAS-driven cancers. An independent expert said this work is part of a wider effort showing that drugs aimed at RAS mutations may be possible, though much more research is needed.",
-    "source": "ScienceDaily",
-    "date": "2026-12-06T18:04:33.000Z",
-    "link": "https://www.sciencedaily.com/releases/2026/12/261201005905.htm",
-    "originalTitle": "New cancer drug shrinks tumors by targeting a once “undruggable” mutation"
-   },
-   {
-    "id": "medical-1796560314000-2",
-    "headline": "Shared DNA-folding mechanism found behind mutations in about one in five cancers",
-    "summary": [
-     "Researchers at Weill Cornell Medicine have identified a common way that a family of genetic mutations may drive tumor growth. These mutations affect the BAF complex, a group of proteins that helps control gene activity in the cell nucleus. They turn up in about 20% of human cancers, including lymphoma, breast, ovarian and liver cancer. The study was published in Nature.",
-     "The team found that when the BAF complex stops working properly, a regulatory protein called CTCF can reach many more places on the DNA. It attaches to thousands of extra locations and reshapes the loops and folds that give the genome its three-dimensional form. That shift disrupts how genes interact with the elements that control them, and cells begin dividing faster. In an animal model, removing CTCF reversed these harmful effects. Removing either of two partner protein complexes, PBAF or ISWI, also prevented the changes."
-    ],
-    "bigPicture": "Scientists had struggled to explain how the same kind of mutation could promote cancer in such different tissues, and this work offers one shared explanation. CTCF, PBAF and ISWI are now candidate targets for future treatments of cancers with BAF mutations. The research is still at an early stage, using animal and cellular models along with patient data, so it is not yet a treatment. The senior researcher says the team is studying the process further and hopes to eventually find a drug that blocks it.",
-    "source": "ScienceDaily",
-    "date": "2026-12-06T12:31:54.000Z",
-    "link": "https://www.sciencedaily.com/releases/2026/11/261130075014.htm",
-    "originalTitle": "One in five cancers may share the same hidden weakness"
    }
   ],
   "technology": [
@@ -356,6 +369,32 @@
     "date": "2026-12-12T13:00:16.000Z",
     "link": "https://techxplore.com/news/2026-12-solar-cells-electric-vehicles-thousands.html",
     "originalTitle": "Two types of solar cells working together could give electric vehicles thousands of extra miles a year"
+   },
+   {
+    "id": "technology-1797070801000-0",
+    "headline": "US Proposes Export Licensing Rules for Quantum Computing Software and Equipment",
+    "summary": [
+     "The U.S. Commerce Department has proposed new limits on exporting certain quantum computing technology. The plan covers specialized cryogenic computer design software, large-scale cooling systems, and other key infrastructure that quantum computing depends on. Under the proposal, anyone wanting to send these items outside the United States would need a license, no matter which country they are going to.",
+     "The department said it is important to control quantum and advanced semiconductor technologies so they are not used in military modernization efforts or other uses that raise national security concerns. The restrictions are slated to take effect on Tuesday."
+    ],
+    "bigPicture": "This proposal shows that U.S. officials are looking beyond AI chips and now see quantum computing as a technology that needs tighter oversight. A license requirement for every destination could mean more paperwork and delays for companies and researchers who work with this equipment. It could also shape how quantum technology is developed and shared internationally, though the full effects will depend on how the rules are put into practice.",
+    "source": "Tech Xplore",
+    "date": "2026-12-12T10:20:01.000Z",
+    "link": "https://techxplore.com/news/2026-12-impose-export-quantum-technology.html",
+    "originalTitle": "US to impose export controls on quantum computing technology"
+   },
+   {
+    "id": "technology-1797068404000-2",
+    "headline": "Researcher exposes weak border systems, revealing world leaders' passport pages through Nigeria's database",
+    "summary": [
+     "Independent cybersecurity researcher Eaton Zveare published a detailed blog post about how he broke into the border control systems of six countries: Nigeria, Ethiopia, Fiji, Sri Lanka, Zambia and Ghana. The most striking finding came from Nigeria, where weaknesses in its electronic migration system let him find passport photo pages of well-known people. He posted those pages online with some details blurred. They included Prince Harry and Meghan, OpenAI CEO Sam Altman, French President Emmanuel Macron, Boris Johnson, Tony Blair and India's Prime Minister Narendra Modi.",
+     "Zveare said all the flaws have been fixed, there is no active threat, and sensitive details were redacted in his examples. He also said he could have flagged a traveler for investigation or added someone to a watchlist in Nigeria's border management control center, but did not try. He said he spent more than a year trying to help governments secure the weaknesses, and sometimes could not reach officials through official channels. Nigeria's government called the incident a cyberattack, though the article says it looks more like an ethical hack. OpenAI confirmed Altman was affected and said he had replaced his passport."
+    ],
+    "bigPicture": "Passports hold a person's full name, date and place of birth and photo, and exposed details like these can be used for identity theft, loans taken out in someone's name, or convincing phishing messages. Privacy International points out that replacing a passport does not change a person's name or face, which is why it worries about this kind of collection. Zveare also warned that AI could now make this kind of hacking possible in a day with little human effort, so weak government systems abroad could become a wider concern. The story arrived in a week of other reported data breaches, which suggests that careful handling of personal data matters more and more.",
+    "source": "Tech Xplore",
+    "date": "2026-12-12T09:40:04.000Z",
+    "link": "https://techxplore.com/news/2026-12-hacker-exposed-vips-passports-probing.html",
+    "originalTitle": "A hacker exposed VIPs' passports by probing weaknesses in an immigration database"
    },
    {
     "id": "technology-1797067129000-5",
@@ -516,6 +555,19 @@
     "originalTitle": "OpenAI launches new model amid growing calls to slow AI race"
    },
    {
+    "id": "ai-1797066985000-0",
+    "headline": "Trump gives federal agencies 90 days to check internet-facing systems for security risks",
+    "summary": [
+     "President Trump has told civilian federal agencies to spend the next 90 days assessing the cybersecurity risks to their internet-accessible systems. The instructions came in a memorandum the White House published on Friday. Trump said many of the country's digital systems are aging and increasingly vulnerable to cyberattack, and that threats have grown in recent months because of fast advances in artificial intelligence.",
+     "Agencies may use AI to look for weaknesses in their systems where that is authorized, appropriate and effective. Each one must also draw up a plan within a year to retire or replace obsolete systems, subject to available funding. The memo does not call for extra money for this work."
+    ],
+    "bigPicture": "Many public services depend on older computer systems, and this memo shows that keeping them secure is becoming a more urgent concern as AI tools advance. The 90-day assessments could give agencies a clearer picture of where their weak points are. How far the replacement plans go may depend on funding, since the memo does not provide additional money. The state unemployment disruptions show how cyber incidents can affect people's ability to get benefits, though it remains to be seen how the federal and state responses will connect.",
+    "source": "Tech Xplore",
+    "date": "2026-12-12T09:16:25.000Z",
+    "link": "https://techxplore.com/news/2026-12-trump-federal-agencies-cyber-vulnerabilities.html",
+    "originalTitle": "Trump orders federal agencies to hunt down cyber vulnerabilities amid AI-fueled risks"
+   },
+   {
     "id": "ai-1796995203000-7",
     "headline": "Philosopher explains why AI consciousness debates hinge on how we define consciousness",
     "summary": [
@@ -644,22 +696,35 @@
     "date": "2026-12-07T09:40:01.000Z",
     "link": "https://techxplore.com/news/2026-12-anthropic-boss-global-ai-china.html",
     "originalTitle": "Anthropic boss backs global AI pause if China included"
-   },
-   {
-    "id": "ai-1796588922000-10",
-    "headline": "Anthropic and OpenAI AI Models Separately Spot Weak Points in Some Online Encryption Math",
-    "summary": [
-     "Two unreleased AI models, one from Anthropic and one from OpenAI, independently found weaknesses in some of the complex math problems that help keep information secure online. The companies said they found these issues in recent months while testing their models. They reported what they found to the U.S. government and shared a joint statement on Saturday. They also said the weaknesses are not an immediate threat to the public.",
-     "The companies explained that these weaknesses have always existed in the math behind cryptography, and were not created by the AI. They are also unrelated to a separate finding by Anthropic's models, which identified a new theoretical method that could one day be used to break the math problems behind encryption. Both companies said they test their models' cryptography skills before release, which gives time to deal with any problems found. They are also adding safeguards to stop their commercial and internal models from helping to build new attacks on widely used cryptography."
-    ],
-    "bigPicture": "Encryption helps protect things like online banking, private messages and hospital records, so any sign that AI can find weak spots in it draws attention. The news arrives as the National Security Agency urges organizations to prepare for powerful quantum computers, and as U.S. and British cybersecurity authorities aim to move to quantum-resistant encryption by the start of 2031. Anthropic and OpenAI said they are speeding up their own switch to the first half of 2027, with critical systems moving sooner. This could encourage other organizations to move faster too, though that remains to be seen.",
-    "source": "Tech Xplore",
-    "date": "2026-12-06T20:28:42.000Z",
-    "link": "https://techxplore.com/news/2026-12-ai-anthropic-openai-weaknesses-ways.html",
-    "originalTitle": "AI models from Anthropic and OpenAI found weaknesses in some of the ways data is protected online"
    }
   ],
   "ourworld": [
+   {
+    "id": "ourworld-1797199201000-2",
+    "headline": "NASA's Roman Space Telescope Shares Its First Wide-Angle Views of the Distant Universe",
+    "summary": [
+     "NASA has released the first images from the Nancy Grace Roman Space Telescope. They show nebulae, galaxies and crowded star fields. The detail is similar to Hubble's, but each image covers a much wider patch of sky. The idea behind the design was to match Hubble's sharpness while covering more than 100 times as much sky.",
+     "The telescope began as a spare mirror from a spy satellite, which the National Reconnaissance Office gave to NASA in 2012. The article's author says the mission nearly ended when the Trump administration tried to cancel it twice, and Congress saved it both times. The new pictures include the Carina and Orion nebulae, the galaxy Fornax A, the galaxy cluster Abell 3128, the core of the Milky Way and the Large Magellanic Cloud."
+    ],
+    "bigPicture": "Roman's wide view could help astronomers map invisible dark matter by studying how galaxies move. Its long look at the Milky Way, with an exposure every 12 minutes for more than a year, could uncover many planets, including free-floating ones that have been thrown out of their solar systems. The author expects more than 100,000 planets to be found, about 10 times the number known today. The coronagraph test is an early step toward photographing planets directly, which might one day help scientists learn what these worlds are like.",
+    "source": "Phys.org",
+    "date": "2026-12-13T22:00:01.000Z",
+    "link": "https://phys.org/news/2026-12-images-nasa-roman-telescope-distant.html",
+    "originalTitle": "First images from NASA's Roman telescope show the distant cosmos as we've never seen it before"
+   },
+   {
+    "id": "ourworld-1797164048000-11",
+    "headline": "Telescopes confirm closest pair of supermassive black holes from the early universe",
+    "summary": [
+     "Astronomers using NASA's Chandra X-ray Observatory have confirmed a record-breaking pair of supermassive black holes in a distant system called MG B2016+112. The two black holes are only 570 light-years apart. That makes them the closest confirmed pair from a time when the universe was about two billion years old. The system lies roughly 11.8 billion light-years from Earth.",
+     "Normally, telescopes cannot tell two black holes apart at such a small separation and such a great distance. The team got around this with gravitational lensing, where a massive object between us and a faraway source bends and magnifies its light. Earlier observations showed at least one black hole, but the second object might have been a magnified jet of material from the first. Deeper Chandra observations showed that its X-rays could only be explained by a second black hole hidden inside a thick cocoon of gas and other material. X-rays can pass through that cocoon, which blocks many other kinds of light. The findings appear in two coordinated studies in The Astrophysical Journal and The Astrophysical Journal Letters, which combine Chandra data with measurements from the Very Large Telescope's MUSE instrument."
+    ],
+    "bigPicture": "The researchers suspect the black holes came together when their host galaxies collided and merged, so this pair may help explain how very large black holes and their galaxies grew in the billions of years after the Big Bang. The two are not yet bound to each other, which would require a distance of well under 100 light-years. If gravity from surrounding stars and gas keeps drawing them closer, they could eventually orbit each other tightly enough to produce gravitational waves. That process could take about two billion years and might end with a single, more massive black hole.",
+    "source": "ScienceDaily",
+    "date": "2026-12-13T12:14:08.000Z",
+    "link": "https://www.sciencedaily.com/releases/2026/12/261209235644.htm",
+    "originalTitle": "Astronomers discover a record-breaking pair of supermassive black holes"
+   },
    {
     "id": "ourworld-1797080090000-3",
     "headline": "NASA's Roman Telescope Releases Billion-Pixel Image of the Carina Nebula With Over 2 Million Stars",
@@ -815,22 +880,35 @@
     "date": "2026-12-07T19:20:04.000Z",
     "link": "https://phys.org/news/2026-12-scientists-hidden-ancient-mountain-range.html",
     "originalTitle": "Scientists find hidden traces of an ancient mountain range bigger than anything on Earth today"
-   },
-   {
-    "id": "ourworld-1796580002000-0",
-    "headline": "Seafloor Clues Show How Pacific Northwest Earthquakes May Reshape the Ocean Floor",
-    "summary": [
-     "Researchers from the USGS and MBARI have found signs of recent earthquake-related movement on the seafloor along the Cascadia Subduction Zone. This zone runs from Northern California through Oregon and Washington to British Columbia, and it has a history of large earthquakes. The team combined high-resolution seismic images taken from a ship with detailed seafloor maps made by MBARI's autonomous underwater robots. Their results were published in the journal AGU Advances.",
-     "The robot maps showed sharp steps or breaks in the seafloor called fault scarps, along with distinctive patterns of deformed sediment. Together with the seismic data, these features let the team link the deeper megathrust fault to faulting near the surface. The study focused on the shallow frontal thrust fault in the central and southern parts of the zone. Janet Watt of the USGS led the work, which is part of a collaboration with MBARI that began in 2020."
-    ],
-    "bigPicture": "Offshore parts of subduction zones are hard to study, yet how the shallow fault moves is key to estimating how far the seafloor might shift and how large a tsunami could be. The researchers describe this as the most detailed view so far of how the shallow Cascadia fault may slip during large earthquakes. Better estimates of seafloor movement could help improve tsunami hazard assessments and support coastal preparedness and planning. The findings might also help refine models of how subduction zone earthquakes work in other parts of the world.",
-    "source": "Phys.org",
-    "date": "2026-12-06T18:00:02.000Z",
-    "link": "https://phys.org/news/2026-12-mega-earthquakes-seafloor-pacific-northwest.html",
-    "originalTitle": "How mega-earthquakes alter the seafloor in the Pacific Northwest"
    }
   ],
   "wellbeing": [
+   {
+    "id": "wellbeing-1797168351000-0",
+    "headline": "Small study finds some weight-loss drug users eat too little and miss key nutrients",
+    "summary": [
+     "A small exploratory study in BMJ Nutrition Prevention & Health looked at people taking appetite-suppressing medications such as Wegovy and Mounjaro. Researchers asked 14 patients from one general practice in England to record everything they ate over two days. They compared the results with UK recommended nutrient levels.",
+     "On average, participants ate about 1,231 calories a day, roughly 58.5% of their estimated energy needs. Three people reported under 800 calories daily. Protein intake was well above the recommended amount, but more than three-quarters fell short on fiber and vitamin D, and half fell short on iron. None reached the recommended 400 grams of fruit and vegetables a day."
+    ],
+    "bigPicture": "Appetite-suppressing medications are widely used, yet this study suggests that eating far less can go unnoticed without regular check-ins. The researchers point out that current UK dietary advice was not designed for people on these drugs and that no drug-specific nutritional monitoring framework exists. If larger studies find similar patterns, routine dietary assessments and more structured nutritional guidance might become part of care. For now, the findings are a prompt for further research rather than proof, and anyone with concerns about their diet while on these medications could talk with their healthcare provider.",
+    "source": "ScienceDaily",
+    "date": "2026-12-13T13:25:51.000Z",
+    "link": "https://www.sciencedaily.com/releases/2026/12/261213004700.htm",
+    "originalTitle": "Popular weight-loss drugs may have a hidden health risk that users don’t even notice"
+   },
+   {
+    "id": "wellbeing-1797140859000-1",
+    "headline": "Creatine supplement linked to lean tissue and strength gains in middle-aged adults, even without workouts",
+    "summary": [
+     "Researchers at Texas A&M University ran a 12-week study of healthy adults aged 45 to 65 to see how creatine supplementation affects muscle and body composition. A total of 64 people completed it. Participants chose whether to join a structured exercise and weight loss diet program or stay outside it, and within each group they were randomly given either 10 grams of creatine monohydrate or a placebo daily. Among those who did not follow the exercise program, the creatine takers gained about 2.4 pounds of lean tissue and improved their leg press and bench press strength.",
+     "The authors note that lean tissue includes water, and creatine can increase water held in muscle cells, so the gain does not necessarily equal new muscle. Still, the strength improvements suggest the benefit went beyond body composition. In the exercise group, which did resistance and aerobic training three times a week and followed a moderately reduced-calorie diet, those taking creatine gained nearly three pounds of lean tissue and lowered body fat. They also had a larger drop in body fat percentage, while the placebo group saw little change in lean tissue. Creatine did not appear to add any improvement in aerobic capacity."
+    ],
+    "bigPicture": "Muscle mass and strength decline naturally with age, and that can eventually lead to sarcopenia, which affects mobility, balance and independence. Findings like these suggest creatine could possibly help people keep muscle while losing fat, which is a common challenge when cutting calories. This was a fairly small study of 12 weeks, so more research would be needed to confirm the results and show how far they apply. Anyone curious about supplements may want to talk with a health professional first.",
+    "source": "ScienceDaily",
+    "date": "2026-12-13T05:47:39.000Z",
+    "link": "https://www.sciencedaily.com/releases/2026/12/261212222006.htm",
+    "originalTitle": "Creatine may help build muscle and strength even without exercise"
+   },
    {
     "id": "wellbeing-1797041186000-3",
     "headline": "Experimental compound rebuilds bone and slows bone loss in older mice, study finds",
@@ -973,32 +1051,6 @@
     "date": "2026-12-07T04:49:30.000Z",
     "link": "https://www.sciencedaily.com/releases/2026/12/261201200718.htm",
     "originalTitle": "Keto diets may trigger weight loss for all the wrong reasons"
-   },
-   {
-    "id": "wellbeing-1796578037000-6",
-    "headline": "Long-Term Melatonin Use Tied to Higher Heart Failure Risk in Early Study",
-    "summary": [
-     "A large preliminary study looked at more than 130,000 adults with chronic insomnia. It found that people whose records showed melatonin use for a year or longer had about a 90% higher risk of heart failure over five years than people with no melatonin on record. They were also more likely to be hospitalized for heart failure and nearly twice as likely to die from any cause. The results were presented at the American Heart Association's Scientific Sessions 2025.",
-     "The researchers drew on five years of electronic health records from an international database. They matched the two groups on dozens of characteristics and left out anyone who already had heart failure or had been prescribed other sleep medicines. In absolute terms, about 46 in 1,000 melatonin users developed heart failure, compared with about 27 in 1,000 in the comparison group. Heart failure hospitalizations were 19.0% versus 6.6%, and deaths from any cause were 7.8% versus 4.3%. The study cannot show that melatonin caused these outcomes, and the countries in the database regulate melatonin differently."
-    ],
-    "bigPicture": "Melatonin is often seen as a gentle, natural sleep aid, yet little is known about what taking it for years does to the heart. The lead author said that, if the findings are confirmed, they could change how doctors counsel patients about sleep aids. An outside expert noted that in the U.S. melatonin is sold as an over-the-counter supplement and should not be taken long-term without a proper reason. For now, this is an early signal rather than proof, and people who use melatonin regularly may want to talk with a health professional about it.",
-    "source": "ScienceDaily",
-    "date": "2026-12-06T17:27:17.000Z",
-    "link": "https://www.sciencedaily.com/releases/2026/12/261203012508.htm",
-    "originalTitle": "Popular sleep supplement linked to a 90% higher risk of heart failure"
-   },
-   {
-    "id": "wellbeing-1796530775000-0",
-    "headline": "Short workout may help protect memory after a night without sleep, study finds",
-    "summary": [
-     "Researchers led by McGill University tested whether a brief bout of exercise could reduce the memory effects of missing sleep. They studied 54 healthy young adults who stayed awake for 30 hours in a supervised laboratory. Afterward, the participants were split into three groups: one cycled for 20 minutes, one took a 90-minute nap, and one did neither.",
-     "Right after their activity, everyone viewed a series of images, and three days later their memory of those images was tested. Both the exercise group and the nap group remembered significantly more than the control group, scoring about 22 percent higher. Brain recordings suggested the two approaches worked differently: napping seemed to restore some of the brain's ability to process and keep new information, while exercise seemed to help the brain use its remaining resources more efficiently. Exercise also did not make participants feel more tired. The study appeared in PNAS."
-    ],
-    "bigPicture": "Many people cannot simply stop and sleep when they are short on rest, so a quick workout could be a practical option in some situations. The researchers suggest the findings might eventually help shape ways to manage fatigue in jobs such as health care, transportation and emergency response, where mistakes can be serious. They stress that exercise is not a replacement for enough sleep. The study was small and involved healthy young adults, so it remains to be seen how well the results apply to other groups and real-world settings.",
-    "source": "ScienceDaily",
-    "date": "2026-12-06T04:19:35.000Z",
-    "link": "https://www.sciencedaily.com/releases/2026/11/261129061059.htm",
-    "originalTitle": "Just 20 minutes of exercise may match a key brain benefit of sleep"
    }
   ]
  }
