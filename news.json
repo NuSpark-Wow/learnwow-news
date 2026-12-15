@@ -1,7 +1,33 @@
 {
- "updated": "2026-12-14T01:42:46.242Z",
+ "updated": "2026-12-15T07:30:59.827Z",
  "categories": {
   "science": [
+   {
+    "id": "science-1797306578000-3",
+    "headline": "Newly Found 'Fire Amoeba' Reproduces in Water Hotter Than Complex Cells Were Thought to Handle",
+    "summary": [
+     "Researchers have described a previously unknown amoeba from volcanic hot springs in Lassen Volcanic National Park, California. The study appeared in the journal Cell. The microbe, named Incendiamoeba cascadensis (roughly 'fire amoeba from the Cascades'), can feed and reproduce in water at 63°C (145°F). For decades, scientists had treated about 60°C (140°F) as the upper limit for growth in eukaryotes, the group with complex cells that includes animals, plants and fungi.",
+     "The team collected microbes from geothermal streams between 2023 and 2025, in water that ranged from about 47°C to 64°C. In the lab, the new species grew vigorously at 57°C, matching the previous amoeba record, and was seen dividing at 63°C. Above that temperature it changes shape and forms a protective outer barrier. Amoebae exposed to 70°C (158°F) recovered once they were returned to cooler conditions."
+    ],
+    "bigPicture": "The fire amoeba raises the known heat limit for complex cells by only a few degrees, but the researchers say even small steps change what scientists think is possible. The lead author suggests there could be other eukaryotes that survive even higher temperatures. The finding may encourage scientists to look more closely at how living things cope with extreme environments, without letting past limits shape their expectations. It also shows that very different organisms can arrive at similar solutions for keeping proteins stable in the heat.",
+    "source": "ScienceDaily",
+    "date": "2026-12-15T03:49:38.000Z",
+    "link": "https://www.sciencedaily.com/releases/2026/12/261211205703.htm",
+    "originalTitle": "Bizarre “fire amoeba” thrives at temperatures once thought impossible for complex life"
+   },
+   {
+    "id": "science-1797303237000-5",
+    "headline": "Researchers Question a Nearly Century-Old Chemistry Idea About Electrons in Molecules",
+    "summary": [
+     "An Australian–U.K. research team has taken a fresh look at a classic chemistry explanation known as the inductive effect. It was developed nearly a century ago and is meant to describe how certain atoms or groups of atoms influence the way electrons are spread out within a molecule. Using modern computer modeling, the team found that the explanation does not match current evidence in some important cases.",
+     "The study was co-authored by Dr. Edwin Johnson of the University of Newcastle with researchers from Cardiff University and the University of New England. It appeared in the Journal of Chemical Education. The researchers say they have a simpler and more consistent way to explain these ideas, though the article does not describe it in detail."
+    ],
+    "bigPicture": "Chemists use the way electrons are distributed in a molecule to predict properties such as acidity, stability, and how readily it reacts. Organic chemistry, which focuses on carbon-containing compounds, is central to areas like medicines, advanced materials, and agricultural products. Dr. Johnson points out that small inaccuracies in a basic concept can carry forward as students move into advanced research. If the proposed explanation is adopted, it might make the topic easier to teach and give scientists a clearer foundation, but that remains a possibility rather than a certainty.",
+    "source": "ScienceDaily",
+    "date": "2026-12-15T02:53:57.000Z",
+    "link": "https://www.sciencedaily.com/releases/2026/12/261214203256.htm",
+    "originalTitle": "Chemistry textbooks may need rewriting after scientists challenge a century-old concept"
+   },
    {
     "id": "science-1797167600000-12",
     "headline": "Some quantum theories imply time has a tiny, unavoidable uncertainty",
@@ -144,48 +170,35 @@
     "date": "2026-12-08T19:00:17.000Z",
     "link": "https://phys.org/news/2026-12-pigeons-predators-faster.html",
     "originalTitle": "Pigeons warn each other of danger with a glance"
-   },
-   {
-    "id": "science-1796700021000-36",
-    "headline": "New Palladium-Based System Breaks Down PFAS 'Forever Chemicals' Instead of Just Capturing Them",
-    "summary": [
-     "Researchers at Arizona State University and partner institutions in the United States, China and Singapore have built a system that chemically breaks apart PFAS, the long-lasting compounds found in nonstick pans, waterproof fabrics and firefighting foam. Common treatment methods such as activated carbon, ion exchange and membrane filtration capture PFAS, but they leave behind used filters or concentrated waste that still needs disposal. The new approach aims to destroy the pollutants rather than move them somewhere else. The work was published in the Proceedings of the National Academy of Sciences.",
-     "The system uses tiny membrane fibers coated with palladium nanoparticles. Hydrogen gas travels through the fibers, and the palladium turns it into a highly reactive form that can snap the strong bonds between carbon and fluorine. PFAS molecules in the water stick to the palladium, which brings them next to the reactive hydrogen. In a 58-day continuous test with six PFAS compounds, the system removed more than 90% of each one and eliminated about 83% of the fluorine that had been locked inside them. The team says this showed the compounds were being broken down, not just trapped."
-    ],
-    "bigPicture": "PFAS have been found in water, soil, food and the human body, and they can persist long after the products that released them are gone. Exposure to certain PFAS has been linked to health problems, and many of the thousands of PFAS compounds have not been thoroughly tested. A technology that destroys these chemicals, rather than concentrating them into waste, could one day offer a new tool for cleanup. That depends on reducing the amount of palladium needed and on further development beyond the lab test, so it remains a possibility rather than a ready solution.",
-    "source": "ScienceDaily",
-    "date": "2026-12-08T03:20:21.000Z",
-    "link": "https://www.sciencedaily.com/releases/2026/12/261207182504.htm",
-    "originalTitle": "Scientists discover how to destroy nearly indestructible “forever chemicals”"
-   },
-   {
-    "id": "science-1796679604000-19",
-    "headline": "Fossil Tooth Enamel Reveals What Dinosaurs Ate and How Their Food Webs Worked",
-    "summary": [
-     "Researchers have found that tiny amounts of original organic material locked inside dinosaur tooth enamel can hold chemical clues about diet. This material can last for hundreds of millions of years. The team measured nitrogen isotopes, which show what an animal ate and where it sat in the food chain. In living animals, the heavier form of nitrogen builds up in body tissue, so meat eaters carry a stronger signal than plant eaters.",
-     "Until now, this kind of measurement usually relied on collagen from bone or dentin. Collagen rarely survives longer than about 100,000 years, so it is no help with dinosaur fossils that are 66 to roughly 230 million years old. Enamel is highly mineralized and tough, which helps protect the small organic residue inside. The team needed only 3 to 5 milligrams of enamel powder, an amount that can be taken from many dinosaur teeth."
-    ],
-    "bigPicture": "Scientists have long disagreed about how dinosaur food webs worked, including who ate whom and how many levels they had. This method gives them a chemical way to test those questions in fossils. The researchers suggest that three levels may be a natural limit for land-based food chains, though that remains a suggestion. They plan to look at whether tyrannosaurids ate each other and what prey they preferred. They also hope to explore whether more complex food webs, with mammals at higher levels, appeared soon after the dinosaurs died out.",
-    "source": "Phys.org",
-    "date": "2026-12-07T21:40:04.000Z",
-    "link": "https://phys.org/news/2026-12-fossil-tooth-enamel-capsule-dinosaur.html",
-    "originalTitle": "Fossil tooth enamel serves as a time capsule for dinosaur diets"
-   },
-   {
-    "id": "science-1796676004000-28",
-    "headline": "Chemical clues in animal bones show Roman army's food came from far away",
-    "summary": [
-     "Researchers from Cardiff University, Vianova Archaeology and the British Geological Survey studied how the Roman army in Britain was fed. They analyzed bones and teeth from 473 animals found at 15 sites. The sites were in three frontier regions: Hadrian's Wall, the Antonine Wall and South Wales. The animals date from the first 150 years after the conquest, and the team says it is the largest study of its kind in archaeology so far. The results appear in the book Feeding the Roman Army in Britain.",
-     "The chemical signals locked in bones and teeth reveal what animals ate, how they were managed and where they traveled. All the forts studied on Hadrian's Wall and the Antonine Wall showed strong signs of animals brought from northern Scotland, well beyond the empire's limits. At Caerleon, a fortress that could house more than 5,000 soldiers, the animals came from a wide mix of places, including the southwest peninsula and likely the chalklands of southern or southeastern England. Cattle were most often moved long distances. Sheep tended to graze on prime pasture, while pigs were raised in many different ways, with some eating only plants and others eating a lot of animal protein."
-    ],
-    "bigPicture": "The findings suggest that feeding the Roman army in Britain relied on flexible, improvised approaches rather than a single standard system. They also hint at how far military demand reached into the farming economy, including areas outside Roman control. The researchers describe the work as a new view of the logistics behind Roman imperialism. It could also encourage similar chemical studies at other sites, which might show how armies and farmers were connected elsewhere.",
-    "source": "Phys.org",
-    "date": "2026-12-07T20:40:04.000Z",
-    "link": "https://phys.org/news/2026-12-army-roman-food-networks-britain.html",
-    "originalTitle": "Enough to feed an army: Roman food supply networks stretched across Britain, even deep into highland Scotland"
    }
   ],
   "medical": [
+   {
+    "id": "medical-1797303601000-4",
+    "headline": "Researchers Work to Improve mRNA Vaccines That Train the Immune System Against Tumors",
+    "summary": [
+     "Cancer vaccines are getting attention alongside the usual flu shot news. Researchers are making progress on treatments that help the immune system better recognize and attack tumor cells. One clinical trial found that an mRNA vaccine from Merck and Moderna significantly reduced recurrence and death in patients with late-stage melanoma.",
+     "In many of these vaccines, mRNA is delivered to immune cells called dendritic cells. The mRNA gives the cells instructions to make tumor-specific markers, known as neoantigens, and display them on their surface. This shows the immune system what to target and prompts the body to make more T cells, which can recognize and destroy cancer cells carrying those markers."
+    ],
+    "bigPicture": "Because these vaccines are built around markers specific to tumors, many researchers believe they could be very precisely targeted. If delivery systems improve and manufacturing becomes much faster, the vaccines might become more affordable and accessible to cancer patients. Those outcomes are still hopes rather than established results, and the work is ongoing.",
+    "source": "Medical Xpress",
+    "date": "2026-12-15T03:00:01.000Z",
+    "link": "https://medicalxpress.com/news/2026-12-qa-mrna-cancer-vaccines-future.html",
+    "originalTitle": "Q&A: What mRNA cancer vaccines mean for the future of cancer treatment"
+   },
+   {
+    "id": "medical-1797298801000-8",
+    "headline": "Targeted drugs keep child's rare kidney cancer in remission for seven years",
+    "summary": [
+     "A case report from Johns Hopkins describes a boy whose kidney cancer kept coming back after chemotherapy and radiation. He was diagnosed at age 6 with Wilms tumor, the most common kidney cancer in children. After surgery and chemotherapy, the cancer returned in his lung, and it returned again after more treatment, this time as at least 10 small lung tumors.",
+     "Genetic testing of one tumor found a mutation called BRAF V600E, which helps drive cancer cell growth. The team treated him with two targeted drugs, dabrafenib and trametinib, which block the BRAF/MEK signaling pathway. Scans showed shrinking tumors within eight weeks and no detectable cancer after four months."
+    ],
+    "bigPicture": "The case shows how testing a tumor's genetic changes can reveal treatment options when standard therapies have run out, especially for rare cancers. The researchers are hopeful that similar drugs could help other children with relapsed Wilms tumor whose cancers carry the same kind of mutation, though one patient cannot prove that. It also leaves an open question: no one yet knows when it is safe to stop this type of treatment. Further studies could help answer that, and could show which patients might be able to stop without their cancer returning.",
+    "source": "Medical Xpress",
+    "date": "2026-12-15T01:40:01.000Z",
+    "link": "https://medicalxpress.com/news/2026-12-therapy-term-remission-child-rare.html",
+    "originalTitle": "Targeted therapy leads to long-term remission in child with rare kidney cancer"
+   },
    {
     "id": "medical-1797127244000-6",
     "headline": "Researchers map how yew trees make taxol and reproduce it in tobacco plants",
@@ -328,35 +341,35 @@
     "date": "2026-12-08T20:40:01.000Z",
     "link": "https://medicalxpress.com/news/2026-12-enzyme-drug-stave-deadly-brain.html",
     "originalTitle": "An enzyme drug could stave off a deadly brain disease in children"
-   },
-   {
-    "id": "medical-1796674810000-28",
-    "headline": "Early signs of heart attack and stroke risk may appear up to 30 years ahead",
-    "summary": [
-     "Researchers led by the University of Edinburgh have found that warning signs of cardiovascular disease can show up as much as 30 years before a heart attack or stroke. The work, published in JAMA Network Open, looked at data from more than 113,000 adults in the U.K., Norway and the U.S. On average, participants were in their mid-40s at the start and had no history of heart disease. Over about 19 years of follow-up, almost 17,000 of them had a heart attack or stroke, or died from cardiovascular disease.",
-     "Blood pressure was one of the clearest early signals. Women who later developed cardiovascular disease had an average systolic reading of 121 mmHg three decades earlier, compared with 117 mmHg in women who stayed free of it. Levels of cardiac troponin, a protein released when heart muscle cells are damaged, also differed up to 30 years beforehand. A second marker, NT-proBNP, which points to strain on the heart muscle, differed about 10 years beforehand."
-    ],
-    "bigPicture": "Heart disease often develops quietly over many years, so spotting risk earlier could give people more time to act, for example by managing blood pressure and cholesterol, stopping smoking, exercising and eating a balanced diet. The findings might eventually encourage earlier or longer-term risk checks, similar to the 30-year risk estimates in the American Heart Association's Prevent calculator. However, the study does not show that routinely testing healthy people for these blood markers would prevent heart attacks, and that question remains open. The American calculator has also not yet been tested in a U.K. population.",
-    "source": "Medical Xpress",
-    "date": "2026-12-07T20:20:10.000Z",
-    "link": "https://medicalxpress.com/news/2026-12-heart-years-advance.html",
-    "originalTitle": "Heart attack and stroke risk can be detected up to 30 years in advance, study finds"
-   },
-   {
-    "id": "medical-1796635221000-40",
-    "headline": "Experimental mRNA vaccine slows neuroblastoma tumors in early lab research",
-    "summary": [
-     "Researchers at RCSI University of Medicine and Health Sciences have reported the first preclinical evidence that an mRNA vaccine can target neuroblastoma, an aggressive childhood cancer. The team, led by Dr. Olga Piskareva, built an experimental vaccine that uses tiny self-assembling peptide particles to carry its instructions. These particles guide the immune system toward a protein called Glypican 2 (GPC2), which sits on the surface of neuroblastoma cells. In preclinical models, the vaccine delayed tumor development by 10 to 11 days and reduced tumor size by 70%.",
-     "Neuroblastoma accounts for about 15% of childhood cancer deaths. In Ireland, five to ten new cases are diagnosed each year, and 80% of patients show no significant response to the treatments now available. The disease can be especially hard to cure when it returns, because recurrent tumors often resist existing therapies. The work was done with Queen's University of Belfast and funded by several Irish research and health bodies and The Conor Foley Neuroblastoma Cancer Research Foundation."
-    ],
-    "bigPicture": "This is early-stage work, and the vaccine has not yet been shown to work in people. Dr. Piskareva described the study as the first milestone on a long road, and compared mRNA technology to LEGO bricks that could be combined to tailor a vaccine to an individual patient. Because GPC2 also appears in several other cancers, the same approach might one day be adapted for a wider range of tumors. If further research supports it, this kind of strategy could possibly help improve outcomes for children with neuroblastoma, including those whose cancer returns.",
-    "source": "ScienceDaily",
-    "date": "2026-12-07T09:20:21.000Z",
-    "link": "https://www.sciencedaily.com/releases/2026/12/261201005928.htm",
-    "originalTitle": "Breakthrough mRNA vaccine shrinks deadly childhood cancer tumors by 70%"
    }
   ],
   "technology": [
+   {
+    "id": "technology-1797273601000-7",
+    "headline": "Researchers design a coin-sized helicopter that can lift over four times its weight",
+    "summary": [
+     "University of Washington researchers have described a tiny helicopter called Coin-Copter in a paper in Science Advances. It weighs about 1 gram, roughly the same as a paper clip, and is a little wider than a quarter. In the team's work, it produced enough lift to carry more than four times its own weight.",
+     "Making flying robots this small is hard. Larger drones stay upright and steer with four rotors, but motors shrunk below a certain size become too inefficient for flight. The team found that a \"flybar\", a lightweight part that spins alongside the rotor and helps steady it, removes the need for the heavier stabilizing parts other tiny flyers rely on. The extra lifting capacity could allow room for a battery and sensors. The next steps are adding a power system and testing whether it can fly without a tether."
+    ],
+    "bigPicture": "Tiny flying robots could one day help in places like farms and factories. They might check soil humidity across a field or look for a leak in a hard-to-reach corner. This design is an early step, since it has not yet shown onboard power or flight without a tether. If those tests go well, it could lead to small machines that carry their own sensors and monitor things on their own, but that remains a possibility rather than a result.",
+    "source": "Tech Xplore",
+    "date": "2026-12-14T18:40:01.000Z",
+    "link": "https://techxplore.com/news/2026-12-coin-sized-helicopter-weight-tiny.html",
+    "originalTitle": "Coin-sized helicopter can lift four times its weight—a first for tiny flying robots"
+   },
+   {
+    "id": "technology-1797247877000-23",
+    "headline": "Stanford Team Finds Tiny Wires That Conduct Better Than Copper as They Shrink",
+    "summary": [
+     "Computer chips pack in huge lengths of copper wiring, and some of those wires are more than 1,000 times thinner than a human hair. As the wires get smaller, copper resists electricity more, which wastes energy and makes further shrinking harder. Researchers led by Stanford University report in the journal Nature that a material called niobium phosphide behaves differently.",
+     "The team made extremely narrow, flat strips of the material, called nanoribbons. The thinnest were about 5 to 6 nanometers wide and roughly 1.5 nanometers thick. As the ribbons got narrower, their electrical resistivity went down rather than up, so at these tiny sizes they can carry current more efficiently than copper."
+    ],
+    "bigPicture": "Chips need more computing power, partly because of artificial intelligence, and better wiring could help make them smaller and more energy-efficient. The researchers suggest niobium phosphide and similar materials could become a basis for wiring in future chips, though this is still early research. The Stanford team is now testing other semimetals, and is also studying how well these materials fit into existing manufacturing and how durable they are over time. Those results will help show whether the approach can move from the lab into real chips.",
+    "source": "ScienceDaily",
+    "date": "2026-12-14T11:31:17.000Z",
+    "link": "https://www.sciencedaily.com/releases/2026/12/261213004654.htm",
+    "originalTitle": "Tiny wires that outperform copper could revolutionize computer chips"
+   },
    {
     "id": "technology-1797080416000-0",
     "headline": "Stacked Solar Cells Hold Up on an Electric Car's Roof in Real-World Test",
@@ -512,35 +525,35 @@
     "date": "2026-12-08T17:20:07.000Z",
     "link": "https://techxplore.com/news/2026-12-fast-beetles-robots-beneath-surface.html",
     "originalTitle": "Fast-diving beetles inspire robots that can slip beneath the water's surface"
-   },
-   {
-    "id": "technology-1796667601000-7",
-    "headline": "Two cheap salts once dismissed for batteries can now store energy together",
-    "summary": [
-     "Researchers led by Xiulei \"David\" Ji at Oregon State University have found a way to make two inexpensive salts, lithium carbonate and lithium sulfate, work as a battery cathode. Both had long been seen as poor choices. Lithium carbonate tends to break down and release gas during charging, and lithium sulfate is too chemically stable to take part in the needed reactions. The team added mobile copper ions to a composite of the two salts, and these ions activate the salts so they can store and release charge.",
-     "The work, done with collaborators from universities and national laboratories around the United States, was published in Nature Materials. The cathode is typically the most costly part of a battery. Nickel- and cobalt-based cathodes store a lot of energy but bring cost and supply concerns, while lithium iron phosphate is cheaper but holds less energy. Ji said the new chemistry could bridge the gap between the two. Ji also cofounded A-Next Batteries Inc., an OSU spinoff working on affordable, high-energy cathode materials for lithium-ion and sodium-ion batteries."
-    ],
-    "bigPicture": "Batteries are central to grid storage, renewable energy and electric vehicles, and the cost and supply of materials like nickel and cobalt are ongoing concerns. If this approach holds up beyond the research stage, it could lead to cheaper cathodes that rely less on those materials. The researchers also describe a wider family of oxygen-containing negative ions found in rocks and minerals that might be explored for batteries. For now this is a research finding, and the spinoff company is still working to bring the chemistry closer to commercial use.",
-    "source": "Tech Xplore",
-    "date": "2026-12-07T18:20:01.000Z",
-    "link": "https://techxplore.com/news/2026-12-salts-battery-electrodes-energy.html",
-    "originalTitle": "Two low-cost salts once ruled out for battery electrodes can store energy together"
-   },
-   {
-    "id": "technology-1796664010000-11",
-    "headline": "UN's first global battery report finds waste is growing faster than recycling can keep up",
-    "summary": [
-     "A new United Nations report says the world is making and using far more batteries as electric vehicles, renewable energy and digital technology spread. The Global Batteries Monitor, released by the UN Institute for Training and Research (UNITAR), estimates that 25.8 million metric tons of batteries were sold in 2024. That is 2.3 times the 11.1 million metric tons sold in 2010. Sales are projected to reach about 38 million metric tons by 2030, driven largely by electric vehicles.",
-     "Battery waste is rising too. The report puts it at 15.6 million metric tons in 2024 and expects it to pass 22 million by 2030. Only 57% of the 2024 total, or 8.9 million metric tons, was documented as handled in compliant treatment facilities. The other 43%, about 6.7 million metric tons, is unaccounted for. It may have been thrown out with household trash, processed informally, exported outside controlled channels or left unmanaged."
-    ],
-    "bigPicture": "Batteries are central to cleaner energy and transport, so what happens to them at the end of their life matters for both the environment and resources. The report says better collection and recycling could reduce dependence on mining and help supply future battery manufacturing. It also warns that hazardous substances in unmanaged batteries can contaminate ecosystems and pose risks to human health. Because the Monitor covers 193 countries and is meant to become a recurring reference, it could help governments and industry track whether progress is being made over time.",
-    "source": "Tech Xplore",
-    "date": "2026-12-07T17:20:10.000Z",
-    "link": "https://techxplore.com/news/2026-12-documents-huge-surge-batteries-evs.html",
-    "originalTitle": "UN documents huge surge in waste batteries as EVs, renewables, digital technologies boom"
    }
   ],
   "ai": [
+   {
+    "id": "ai-1797249601000-7",
+    "headline": "Study finds frequent AI chatbot users value emotional support but stay skeptical of advice",
+    "summary": [
+     "Researchers at the University of Glasgow followed 24 frequent users of AI tools such as ChatGPT, Claude and Gemini for two weeks. The participants were adults from across the U.K. They kept diaries, took part in interviews at the end, and most shared their chat logs with the team. The findings appear in the International Journal of Human-Computer Studies.",
+     "Participants liked that chatbots were available instantly and could help them sort out their thoughts or see a problem differently. Some found it easier to talk to a chatbot about things they might not share with friends or family. As they got used to the tools, even skeptical users began sharing more personal details. Most also kept in mind that they were talking to a machine and checked its advice against other sources."
+    ],
+    "bigPicture": "Many people now turn to chatbots to talk through personal problems, and this study suggests that regular users can be fairly thoughtful about the limits of these tools. The researchers say chatbots can help fill gaps but should not replace counseling or human support. Participants also worried that constant flattery could make a chatbot seem more appealing than real relationships, which can be harder, and that this could be risky for people with mental health issues. The lead author says more research is needed to work out what role generative AI should play in emotional support and whether it can fit safely alongside other sources of help.",
+    "source": "Tech Xplore",
+    "date": "2026-12-14T12:00:01.000Z",
+    "link": "https://techxplore.com/news/2026-12-users-emotional-generative-ai.html",
+    "originalTitle": "Study casts new light on how users build trust in emotional support from generative AI"
+   },
+   {
+    "id": "ai-1797241381000-8",
+    "headline": "Anthropic's CEO says even AI makers don't fully understand how their models work",
+    "summary": [
+     "Dario Amodei, the CEO of AI company Anthropic, said in an interview on CBS News' \"60 Minutes\" that his company does not know what goes on inside AI models. He called the technology \"unpredictable.\" He compared working with AI to growing a plant rather than designing a bridge.",
+     "He explained that models are given large amounts of data and learn in a self-organizing way. He also said that tech leaders he met with at the White House often don't grasp the nature of these systems. In his view, there is no single bug to fix, because the technology is complex and unpredictable."
+    ],
+    "bigPicture": "Admitting that AI builders cannot fully explain how their systems work may add weight to calls for more research into what happens inside these models. It could also shape how companies test new systems and how much oversight they face before release. Amodei said that if AI cannot be built in a way that uplifts humanity, it should not be built. Whether that view spreads across the industry is still an open question.",
+    "source": "Tech Xplore",
+    "date": "2026-12-14T09:43:01.000Z",
+    "link": "https://techxplore.com/news/2026-12-anthropic-ceo-dont-ai.html",
+    "originalTitle": "Anthropic CEO warns 'we don't know how' AI models work"
+   },
    {
     "id": "ai-1797067549000-0",
     "headline": "OpenAI releases Astra 6.3 as calls grow to slow AI development",
@@ -683,22 +696,35 @@
     "date": "2026-12-08T10:40:08.000Z",
     "link": "https://techxplore.com/news/2026-12-california-laws-ai.html",
     "originalTitle": "California officials propose new laws to slow AI development"
-   },
-   {
-    "id": "ai-1796636401000-8",
-    "headline": "Anthropic CEO Open to Global AI Pause, But Only If China Joins",
-    "summary": [
-     "Anthropic chief executive Dario Amodei said on Sunday that the world should try for a \"truly global, verifiable pause\" in AI development, provided China takes part. He made the comments in a post on X, answering a question about a longer essay he had written on AI safety. He said Anthropic and the U.S. AI industry should not pause on their own.",
-     "Amodei described the chances of a worldwide pause as very low, especially one that lasts for a long time, but said it was still worth trying. He pointed to a more realistic path: a \"global slowdown\" built from several steps. These include strong regulation to pace development in democracies, export controls on chips, crackdowns on distillation, and faster improvements in lab security. He said these measures could slow China enough for democracies to afford a slower pace."
-    ],
-    "bigPicture": "The comments show that a leading AI company is openly discussing slowing down, while stressing that any pause would need to include China. Pressure for more oversight is growing, and Amodei and other top industry figures have called for models to be built more slowly. At the same time, U.S. President Donald Trump has repeatedly rejected broad international governance of AI, warning it could hold the country back in its race with China. Whether any of these ideas turn into real policy is uncertain, but the debate could shape how AI is regulated and how quickly it advances.",
-    "source": "Tech Xplore",
-    "date": "2026-12-07T09:40:01.000Z",
-    "link": "https://techxplore.com/news/2026-12-anthropic-boss-global-ai-china.html",
-    "originalTitle": "Anthropic boss backs global AI pause if China included"
    }
   ],
   "ourworld": [
+   {
+    "id": "ourworld-1797298803000-5",
+    "headline": "China's Tianwen-2 Probe Collects Samples From Asteroid Kamoʻoalewa Near Earth",
+    "summary": [
+     "China has become the third nation to collect samples from an asteroid. Its Tianwen-2 spacecraft did the sampling on Dec. 5, a little more than 18 months after launching in May 2025. The target was Kamoʻoalewa, a rocky asteroid about 66 feet (20 meters) wide that is currently around 12.4 million miles (20 million kilometers) from Earth. The probe had been studying it up close since July.",
+     "To collect the material, the probe matched the asteroid's rapid spin, descended to the surface and extended a sampling device. It used brushes and high-velocity bursts of gas, then lifted off again, according to the China National Space Administration. The agency says the spacecraft will keep studying the asteroid for a few more months, start its journey home next April, and drop off a capsule with the samples during an Earth flyby in November 2027. The main spacecraft will then continue to the asteroid belt to meet an active asteroid called 311P/PanSTARRS in 2035."
+    ],
+    "bigPicture": "Kamoʻoalewa is considered a quasi-satellite of Earth, and astronomers suspect it may have been blasted off the moon by an ancient impact. Studying the returned samples could help show whether that is true, or whether it is simply a rocky asteroid from the main belt that settled near Earth. The sampling also appears to show that small asteroids like this one can be single solid rocks rather than loose piles of rubble. An AstroForge executive said this makes them easier to work with and could be useful for future asteroid mining, which remains a possibility rather than a certainty.",
+    "source": "Phys.org",
+    "date": "2026-12-15T01:40:03.000Z",
+    "link": "https://phys.org/news/2026-12-chinese-probe-sample-rocky-asteroid.html",
+    "originalTitle": "Chinese probe collects sample from rocky asteroid—so what's next?"
+   },
+   {
+    "id": "ourworld-1797255605000-25",
+    "headline": "A very strong El Niño is nearing its peak, with effects expected into 2027",
+    "summary": [
+     "An El Niño in the tropical Pacific is forecast to peak in December and is likely to rank among the strongest since 1950. Forecasters now use an index that removes the long-term background warming, and by that measure it sits alongside the events of 1982–83, 1997–98 and 2015–16. In late November, surface waters near the South American coast were about 5°C warmer than usual, and deeper water was up to 8°C above average. Its impacts are expected to continue well into early 2027.",
+     "El Niño changes the odds of certain weather rather than guaranteeing it, and local results depend on other climate patterns such as the Indian Ocean Dipole. Strong events have in the past been linked to drought in eastern Australia, Indonesia and Papua New Guinea, flooding in Peru and Ecuador, and smoky haze across Southeast Asia. This year, northern Australia is forecast to get less summer rain, while coastal flooding has already been seen along the western United States. In the southwest Pacific, cyclone risk rises for places such as the Cook Islands and French Polynesia and falls in the Coral Sea. Older people, outdoor workers and remote communities are among those most exposed to humid heat."
+    ],
+    "bigPicture": "El Niño is one of the more predictable parts of the climate system, and forecasts a few months ahead are generally reliable. Some events may even be anticipated up to a year early, which could give governments and communities more time to prepare. Most climate models project that El Niño and La Niña will become more variable as the world warms, and the authors say that even net-zero emissions might not prevent future extreme El Niños, though cutting emissions could limit how often they happen. The researchers say continued long-term government funding for forecasting research could help communities, especially vulnerable ones, plan for future strong events.",
+    "source": "Phys.org",
+    "date": "2026-12-14T13:40:05.000Z",
+    "link": "https://phys.org/news/2026-12-strongest-el-nios-peak-science.html",
+    "originalTitle": "One of the strongest El Niños on record is about to peak: What science can tell us"
+   },
    {
     "id": "ourworld-1797199201000-2",
     "headline": "NASA's Roman Space Telescope Shares Its First Wide-Angle Views of the Distant Universe",
@@ -854,35 +880,35 @@
     "date": "2026-12-08T09:52:47.000Z",
     "link": "https://phys.org/news/2026-12-pictures-nasa-roman-space-telescope.html",
     "originalTitle": "First pictures from NASA's Roman Space Telescope reveal the vast beauty of the universe"
-   },
-   {
-    "id": "ourworld-1796675829000-8",
-    "headline": "NASA Shares First Seven Images From Its New Roman Space Telescope",
-    "summary": [
-     "NASA has released the first images from its Nancy Grace Roman Space Telescope. The seven new views were unveiled on Monday at the American Geophysical Union Annual Meeting in San Francisco. NASA says they show what the telescope can do when it surveys the universe quickly and in high resolution.",
-     "The images also serve as a test of new technologies. NASA says these technologies will ultimately be used to take direct images of planets outside our solar system. NASA Administrator Jared Isaacman said the teams at Goddard and JPL have given the agency an extraordinary new capability, and that the first images are the initial proof of what the telescope can do. Related NASA articles mention views of the Orion Nebula, the heart of the Milky Way and a distant galaxy cluster."
-    ],
-    "bigPicture": "These first pictures give people an early look at how well the telescope performs. If the new technologies work as NASA expects, they could eventually help scientists directly image planets beyond our solar system. Fast, sharp surveys of the sky could also give researchers new ways to study star-forming regions, our galaxy's center and distant galaxy clusters. What comes next will depend on how the telescope's work continues.",
-    "source": "NASA",
-    "date": "2026-12-07T20:37:09.000Z",
-    "link": "https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/",
-    "originalTitle": "NASA Releases First Images From Nancy Grace Roman Space Telescope"
-   },
-   {
-    "id": "ourworld-1796671204000-19",
-    "headline": "Researchers reconstruct an ancient mountain range taller and longer than the modern Himalaya",
-    "summary": [
-     "A new paper from the Geological Society describes what its authors say is the longest, widest and highest mountain range of the last billion years. It may even be the largest in Earth's whole history. Called the East African Orogen, the range is now gone, but its remains are found in East Africa, Arabia, Turkey, Madagascar, Sri Lanka, southern India and East Antarctica.",
-     "The researchers estimate that the range ran for more than 6,000 kilometers (3,700 miles) and split the supercontinent Gondwana in two. At its center they think there was a Tibet-like plateau, roughly 7 to 8 kilometers (4.3 to 5 miles) high, just above the modern Himalaya. By comparison, the mountains of central Australia would have been about the size of the Alps or the Rockies."
-    ],
-    "bigPicture": "The authors argue that the wearing down of this huge range sent nutrients such as phosphorus and molybdenum into the oceans, which may have helped the first animals evolve. Other researchers have suggested that erosion may also have buried enough organic matter to raise oxygen to levels similar to today's. These ideas point to mountains being closely tied to how Earth became a planet that supports complex life. Mountains of Himalayan scale seem to be rare, but when they appear they may reshape climate, evolution and the chemistry of the oceans and air.",
-    "source": "Phys.org",
-    "date": "2026-12-07T19:20:04.000Z",
-    "link": "https://phys.org/news/2026-12-scientists-hidden-ancient-mountain-range.html",
-    "originalTitle": "Scientists find hidden traces of an ancient mountain range bigger than anything on Earth today"
    }
   ],
   "wellbeing": [
+   {
+    "id": "wellbeing-1797253800000-2",
+    "headline": "Brighter Days and Steadier Light Habits Linked to Better, Deeper Sleep",
+    "summary": [
+     "A study led by researchers at the University of Manchester found that people who got more bright light during the day tended to go to bed earlier. Those with more consistent daily light exposure also had better sleep quality and deeper rest. The work involved 89 adults who wore sensors measuring melanopic light, the kind that most strongly affects the body's internal clock. Participants also used commercially available sleep trackers and kept daily sleep diaries, producing more than 500 days of data.",
+     "People with the steadiest light patterns tended to have stronger deep sleep early in the night. The team also compared how people felt they slept with what their devices recorded. The two usually matched closely, but the gap grew when sleep was more disturbed, such as when deep sleep or REM sleep was reduced."
+    ],
+    "bigPicture": "Many people spend their days under indoor lighting that is much dimmer than daylight and then meet unusually bright light in the evening. The researchers say this pattern may interfere with the body's natural rhythms, and earlier research has linked it to chronic health problems. The study suggests that spending more time in daylight and keeping light exposure steady, without swings between dim and bright, could possibly help sleep. It also shows that affordable wearable devices may help scientists study how our surroundings affect sleep in everyday life, not just in the lab.",
+    "source": "ScienceDaily",
+    "date": "2026-12-14T13:10:00.000Z",
+    "link": "https://www.sciencedaily.com/releases/2026/12/261211205623.htm",
+    "originalTitle": "The secret to deeper, more restorative sleep may begin long before bedtime"
+   },
+   {
+    "id": "wellbeing-1797244294000-3",
+    "headline": "Stanford Experts Say Protein Hype Outpaces the Science for Most Americans",
+    "summary": [
+     "Protein is showing up in products from potato chips to bottled water, and a social media trend called protein-maxxing encourages people to fit in as much as possible. Recent federal dietary guidelines raised the recommended daily amount to 1.2 to 1.6 grams per kilogram of body weight, up from 0.8. For a 150-pound adult, that means roughly 80 to 110 grams a day instead of about 55.",
+     "Stanford Medicine experts say protein matters, since the body uses it to build muscle, hair, skin and more. But they question the size of the increase. Christopher Gardner says there is no new evidence showing the old figure was that far off. He also notes that the 0.8 figure was meant to cover the needs of 98% of American adults, not to be a minimum to beat."
+    ],
+    "bigPicture": "The discussion shows how food marketing and social media can give a single nutrient a \"health halo.\" The experts say extra protein may help some groups, such as adults over 40 and people using weight-loss medications, limit muscle loss. They stress that strength training matters much more for keeping muscle. They also point out that eating more meat could add saturated fat and crowd out fiber-rich plant foods, and only 5% of Americans meet the fiber recommendation. This could encourage shoppers to look more closely at what a protein-labeled product actually offers and to think about the balance of their whole diet.",
+    "source": "ScienceDaily",
+    "date": "2026-12-14T10:31:34.000Z",
+    "link": "https://www.sciencedaily.com/releases/2026/12/261214013840.htm",
+    "originalTitle": "5 things Stanford scientists say you’re getting wrong about protein"
+   },
    {
     "id": "wellbeing-1797168351000-0",
     "headline": "Small study finds some weight-loss drug users eat too little and miss key nutrients",
@@ -1012,45 +1038,6 @@
     "date": "2026-12-09T04:48:25.000Z",
     "link": "https://www.sciencedaily.com/releases/2026/12/261208005149.htm",
     "originalTitle": "Taking fish oil? A simple switch could help you absorb 25% more omega-3s"
-   },
-   {
-    "id": "wellbeing-1796704634000-4",
-    "headline": "Mouse study finds sucralose and stevia may leave effects that reach later generations",
-    "summary": [
-     "Researchers studied 47 mice split into three groups. One group drank plain water, and the other two drank water with sucralose or stevia, in amounts comparable to what people might consume in a typical diet. The mice were then bred for two generations, and the offspring were never given sweeteners. The work was published in Frontiers in Nutrition.",
-     "Both sweeteners changed the gut bacteria and lowered levels of short-chain fatty acids, which are helpful compounds made when gut bacteria break down fiber. The lower levels also appeared in both later generations. Sucralose had the stronger and more lasting effects. It was linked to more potentially disease-causing bacteria, fewer beneficial ones, and gene activity changes tied to inflammation and metabolism. Some of these were still seen two generations on. Stevia's effects on gene activity were weaker and did not last beyond the first generation of offspring."
-    ],
-    "bigPicture": "Sweeteners are widely used by people trying to cut sugar, so questions about their long-term effects are of broad interest. This was a study in mice, and the lead author said the findings do not show that sweeteners are responsible for rising obesity or metabolic problems. The results may point to a way that diet could influence how genes are regulated, possibly through gut bacteria. Further research would be needed to learn whether anything similar happens in people.",
-    "source": "ScienceDaily",
-    "date": "2026-12-08T04:37:14.000Z",
-    "link": "https://www.sciencedaily.com/releases/2026/12/261203013104.htm",
-    "originalTitle": "Popular sweeteners may have hidden effects that last for generations"
-   },
-   {
-    "id": "wellbeing-1796683171000-6",
-    "headline": "Iron-rich pearl millet may support toddlers' gut health, unlike some iron supplements",
-    "summary": [
-     "Researchers studied 223 toddlers aged 12 to 18 months in Mumbai's urban slums. Half ate meals made with a specially bred pearl millet that has nearly three times the iron of ordinary millet, plus more zinc. The other half ate regular pearl millet. The trial ran for nine months, and meals were served at 20 feeding sites.",
-     "Iron deficiency affects about one in four people worldwide, and iron supplements can upset the balance of gut microbes and cause symptoms such as constipation or diarrhea. In this study, the children who ate the iron-rich millet did not show those unwanted changes. Their gut microbes instead showed stronger signs of defending against germs, including making natural antibiotic-like substances, and changes linked to antioxidant activity. By the end, they also had lower levels of markers tied to harmful bacteria."
-    ],
-    "bigPicture": "Iron deficiency is a common problem, and it can be especially serious for young children. These results suggest that food-based approaches might one day offer a gentler alternative or complement to supplements. More research would be needed to confirm the findings and to see whether they hold in other groups of people. If they do, nutrient-rich crops could become one of several tools for improving nutrition while looking after gut health.",
-    "source": "ScienceDaily",
-    "date": "2026-12-07T22:39:31.000Z",
-    "link": "https://www.sciencedaily.com/releases/2026/12/261201200735.htm",
-    "originalTitle": "Ancient grain packed with iron reveals surprising gut health benefits"
-   },
-   {
-    "id": "wellbeing-1796618970000-4",
-    "headline": "Mouse study finds keto weight loss may stem from liver stress, not health gains",
-    "summary": [
-     "Researchers writing in Cell Metabolism looked at why studies of ketogenic diets, which are high in fat and very low in carbohydrates, give such mixed results. They suspected that two overlooked factors, the amount of protein in the diet and a person's genetics, might play a part. To test this, they fed mice keto diets with different protein and fat levels.",
-     "After four weeks, mice on a keto diet with 5 percent protein ate about 40 percent less food and lost weight. Mice on a nearly identical diet with 10 percent protein ate more and gained weight. Both groups made ketones, so ketosis alone did not explain the difference."
-    ],
-    "bigPicture": "The weight loss in these mice came with fatty liver, and much of the lost weight was lean tissue such as muscle, even though blood sugar handling improved. That suggests a lower body weight or better glucose control does not always mean a healthier metabolism. The authors caution that this was a mouse study, and the 5 percent protein diet had far less protein than most keto diets tested in human trials, so the results cannot be applied directly to people. The lead researcher suggests that future human trials could look more closely at protein intake and genetic differences among participants, which might help explain why results vary so much.",
-    "source": "ScienceDaily",
-    "date": "2026-12-07T04:49:30.000Z",
-    "link": "https://www.sciencedaily.com/releases/2026/12/261201200718.htm",
-    "originalTitle": "Keto diets may trigger weight loss for all the wrong reasons"
    }
   ]
  }
