@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-15T07:30:59.827Z",
+ "updated": "2026-12-16T04:43:19.201Z",
  "categories": {
   "science": [
+   {
+    "id": "science-1797339166000-32",
+    "headline": "Fossil Mystery Solved: Giant Prehistoric Creature Confirmed as Largest Scorpion Ever Found",
+    "summary": [
+     "Researchers at the University of Manchester and the Natural History Museum in London have identified Praearcturus gigas as the largest known scorpion in Earth's history. It measured about a meter (3.3 feet) long and had pincers more than 16 centimeters (6.3 inches) long. It lived roughly 415 million years ago on floodplains in what is now England and Wales, before trees had evolved.",
+     "When the animal was first described in 1871, it was thought to be a huge crustacean resembling a woodlouse. The fossils were incomplete and lacked key features such as the tail, so its identity stayed uncertain for more than a century. The puzzle was solved when the team compared old museum specimens with better-preserved fossils found in recent years. They also used advanced imaging techniques. The results were published in the journal Palaeontology."
+    ],
+    "bigPicture": "Many prehistoric giant arthropods are linked to the high oxygen levels of the later Carboniferous forests. Praearcturus grew large long before that, so something else may have been involved. One possibility the researchers raise is that it faced few large rivals, giving it room to grow. The study also shows that fossils collected long ago can reveal new insights when they are re-examined with modern tools, and it may encourage further study of how early animals moved between water and land.",
+    "source": "ScienceDaily",
+    "date": "2026-12-15T12:52:46.000Z",
+    "link": "https://www.sciencedaily.com/releases/2026/12/261214203434.htm",
+    "originalTitle": "A scorpion the size of a coffee table roamed Earth before trees existed"
+   },
    {
     "id": "science-1797306578000-3",
     "headline": "Newly Found 'Fire Amoeba' Reproduces in Water Hotter Than Complex Cells Were Thought to Handle",
@@ -27,6 +40,19 @@
     "date": "2026-12-15T02:53:57.000Z",
     "link": "https://www.sciencedaily.com/releases/2026/12/261214203256.htm",
     "originalTitle": "Chemistry textbooks may need rewriting after scientists challenge a century-old concept"
+   },
+   {
+    "id": "science-1797245820000-41",
+    "headline": "Ancient Australian Hunters Ate Varied Diets by Choice, Not Because Food Was Scarce",
+    "summary": [
+     "A decade of archaeological work in remote northwestern Australia is challenging a common idea about early human diets. The usual view holds that people widen what they eat only when their favorite foods become hard to find. Researchers led by University of Queensland's Tiina Manne found evidence pointing the other way: a varied diet may have signaled plenty rather than hardship.",
+     "The team studied animal remains from two Western Australian sites, Riwi and Barrow Island. At Riwi, a rock shelter near the edge of the Great Sandy Desert, people 45,000 years ago ate wallabies, echidnas, possums, flying foxes, lizards and snakes. On Barrow Island, which was then joined to the mainland, the diet included wallabies, turtles and reef fish. Bones found still connected suggest that only the most nutritious parts were eaten and the rest was discarded, which is not what people short of food would be expected to do."
+    ],
+    "bigPicture": "The findings suggest that early hunters in Australia were strategic and flexible, using detailed knowledge of seasons and animal behavior. Dr. Manne argues that archaeologists elsewhere may need to reconsider what a wide-ranging diet says about ancient people and their access to food. If other researchers take up that challenge, interpretations of ancient diets in other regions could change. The work also reinforces First Nations knowledge of seasonal cycles and long-standing connections to Country.",
+    "source": "ScienceDaily",
+    "date": "2026-12-14T10:57:00.000Z",
+    "link": "https://www.sciencedaily.com/releases/2026/12/261213004658.htm",
+    "originalTitle": "45,000-year-old bones reveal we may have had ancient human diets all wrong"
    },
    {
     "id": "science-1797167600000-12",
@@ -157,22 +183,35 @@
     "date": "2026-12-09T11:23:12.000Z",
     "link": "https://www.sciencedaily.com/releases/2026/12/261207182458.htm",
     "originalTitle": "Mysterious snake collected in 1965 turns out to be an entirely new species"
-   },
-   {
-    "id": "science-1796756417000-29",
-    "headline": "Pigeons Spot Predators Faster by Following Flockmates' Gaze, Study Finds",
-    "summary": [
-     "Researchers have shown that pigeons can pass along information about a predator just by looking at it. In an experiment with foraging flocks, birds that noticed a simulated predator gave away its location to their neighbors. Those neighbors followed the gaze and found the threat sooner. The work was done by scientists at the Max Planck Institute of Animal Behavior and the University of Konstanz in Germany, and it appears in PLOS Biology.",
-     "The team used a barn fitted with 32 motion-capture cameras. Flocks of 10 pigeons wore tiny reflective markers on their heads and backs while they searched for grain. Over 24 simulated attacks, a growing shadow appeared on one of two screens, followed by a plastic model hawk swooping across the room. Most birds noticed the predator on their own, but about a third of detections were triggered by a flockmate. When a bird that had already seen the threat was in view, its neighbor found it roughly two to five times faster. The birds mostly picked up these cues from the corner of their eye. Gaze was what mattered: birds looking at the blank screen did not help others, and head-lifting, walking, running or flying away did not explain the results."
-    ],
-    "bigPicture": "Scientists have long suspected that following another animal's gaze evolved to help groups spot danger, and this is the first experimental evidence for that idea. The findings suggest pigeons may not need an alarm call, since a bird looking at a threat can signal its location without meaning to. The researchers suggest this quick, low-cost way of sharing information could be common among other animals, though that remains a possibility to be explored. The study also shows how tracking exactly what each animal can see may help researchers understand how groups share information.",
-    "source": "Phys.org",
-    "date": "2026-12-08T19:00:17.000Z",
-    "link": "https://phys.org/news/2026-12-pigeons-predators-faster.html",
-    "originalTitle": "Pigeons warn each other of danger with a glance"
    }
   ],
   "medical": [
+   {
+    "id": "medical-1797392403000-3",
+    "headline": "FDA clears weight-loss pill Foundayo to also treat type 2 diabetes in adults",
+    "summary": [
+     "The U.S. Food and Drug Administration has approved Foundayo (orforglipron), a once-daily pill, to lower blood sugar in adults with type 2 diabetes. The drug was first approved in April for adults with obesity, or for adults who are overweight and have at least one weight-related health problem. It belongs to the GLP-1 family of medicines, the same group as the diabetes pill Rybelsus (semaglutide). Its maker, Eli Lilly and Co., says it can be taken at any time of day, with or without food.",
+     "The approval rests on five clinical trials, in which Foundayo lowered A1C, a measure of average blood sugar. This held true whether it was used alone or alongside other diabetes medicines, including insulin. In one trial that compared it directly with Rybelsus, Foundayo lowered blood sugar more and led to more weight loss. Over about a year, people on the highest Foundayo dose lost an average of 18 pounds (8.2 kilograms), compared with 11 pounds (5 kilograms) for those on the highest Rybelsus dose tested."
+    ],
+    "bigPicture": "Type 2 diabetes is a long-term condition in which the body doesn't make enough insulin or can't use it well, and many people need new treatments as the disease progresses. A second GLP-1 pill could give patients and doctors another option to consider, and a daily pill with no food or timing rules may suit some people better than other approaches. The head-to-head results with Rybelsus are from one trial, so how the two drugs compare more broadly is still an open question. Anyone thinking about this medicine should talk with their doctor about the benefits and risks for their own situation.",
+    "source": "Medical Xpress",
+    "date": "2026-12-16T03:40:03.000Z",
+    "link": "https://medicalxpress.com/news/2026-12-fda-foundayo-diabetes-adding-glp.html",
+    "originalTitle": "FDA clears Foundayo for type 2 diabetes, adding a second GLP-1 pill option"
+   },
+   {
+    "id": "medical-1797390928000-5",
+    "headline": "Study finds calming brain circuits may slow aggressive brain tumors in mice",
+    "summary": [
+     "Researchers at Nagoya City University, led by Professor Daisuke Kawauchi, report that the brain may have a built-in way to hold back some aggressive tumors. Their study, published in Neuron, focused on adult gliomas, which stay closely connected to nearby neurons. Earlier work mostly showed that excitatory signals from neurons can help cancer cells multiply. This team looked at the opposite side: inhibitory neurons, which normally keep brain activity from becoming excessive.",
+     "Using mouse models of adult glioma and tumor models derived from patients, the team found that inhibitory neurons form direct connections, called synapses, with glioma cells. Strengthening these signals slowed the multiplication of cancer cells and extended survival in preclinical models. The effect appeared to work through calcium signaling. Glioma cells showed short surges of calcium activity while multiplying, and stimulating inhibitory circuits reduced those surges."
+    ],
+    "bigPicture": "The work adds to the growing field of cancer neuroscience, which looks at how the nervous system shapes tumors, and it suggests the brain's surroundings matter as well as the cancer cells themselves. The results come only from preclinical models, so they do not yet say anything about treatment in people. In the future, boosting inhibitory signals or reducing calcium activity in tumor cells could possibly offer new ways to slow gliomas. More studies are needed to learn whether the same mechanisms apply across different glioma types and whether they can be used safely in patients.",
+    "source": "ScienceDaily",
+    "date": "2026-12-16T03:15:28.000Z",
+    "link": "https://www.sciencedaily.com/releases/2026/12/261211205622.htm",
+    "originalTitle": "Scientists discover the brain’s secret weapon against cancer"
+   },
    {
     "id": "medical-1797303601000-4",
     "headline": "Researchers Work to Improve mRNA Vaccines That Train the Immune System Against Tumors",
@@ -328,22 +367,35 @@
     "date": "2026-12-09T21:00:01.000Z",
     "link": "https://medicalxpress.com/news/2026-12-spinal-cord-people-paralysis-legs.html",
     "originalTitle": "Spinal cord stimulation helps people with paralysis move their legs on command"
-   },
-   {
-    "id": "medical-1796762401000-6",
-    "headline": "Enzyme drug extends survival in mouse model of rare childhood brain disease",
-    "summary": [
-     "Researchers at Yale School of Medicine tested an enzyme drug in mice with a model of Aicardi-Goutières syndrome, a rare neurologic disease that affects about 1 in 500,000 infants. Many children with the condition never sit independently or speak, and many need lifelong care or die before age 10. The disease stems from gene mutations that affect how cells handle DNA and RNA, which sets off an overactive autoimmune response. The study was published in Molecular Therapy.",
-     "The drug, called 1687, combines the enzymes DNase1 and DNase1L3 to help clear DNA found outside cells. It was first developed in 2024 for lupus. In the mice, 52% of treated animals survived to 250 days, when the experiment ended, compared with 19% of untreated animals. Senior author Demetrios Braddock said he and his colleagues had hoped for more survivors, but called the results preliminary and a sign that targeting this pathway helps."
-    ],
-    "bigPicture": "There is currently no treatment that can really help children with this disease, so any new approach draws interest. The results come from mice only, and the drug's safety and effectiveness in people have not been established. The researchers think it might one day be added to the JAK inhibitor medicines that patients are often prescribed off-label, since it works on a different pathway. They are also looking for ways to get the drug inside cells, and they hope patients could eventually get access through lupus development or the FDA's Expanded Access pathway once safety is shown in humans.",
-    "source": "Medical Xpress",
-    "date": "2026-12-08T20:40:01.000Z",
-    "link": "https://medicalxpress.com/news/2026-12-enzyme-drug-stave-deadly-brain.html",
-    "originalTitle": "An enzyme drug could stave off a deadly brain disease in children"
    }
   ],
   "technology": [
+   {
+    "id": "technology-1797386002000-0",
+    "headline": "New Silicon Carbide Transistor Keeps Working at 600°C, Opening Door to Heat-Proof Electronics",
+    "summary": [
+     "Researchers at Kyoto University have built a transistor that kept working at 600°C (1,112°F), a temperature far beyond what ordinary silicon chips can handle. It is made from silicon carbide, a material that has looked promising for harsh environments for more than 20 years but has mostly stayed in the lab. First author Mitsuaki Kaneko says research has stalled partly because people applied silicon-era thinking to a very different material.",
+     "The team worked on a type of transistor called a junction field-effect transistor, or JFET. Their earlier versions were hard to control and let too much current leak at high temperatures. To fix this, they switched from a top-gate design to a bottom-gate design, which gave better control over when the transistor switches on and off. They also used well-based electrical isolation in place of a semi-insulating base layer. The team relied on established industry techniques rather than inventing a new manufacturing process."
+    ],
+    "bigPicture": "Electronics that survive extreme heat could one day be used in places where today's silicon chips cannot operate, though the material does not name specific uses. Several steps remain first. The researchers plan to build more complex circuits, scale manufacturing up to full wafers, and make sure the whole device package can handle harsh conditions. If those steps succeed, this design could help silicon carbide move from experiments toward practical devices, but that is still a possibility rather than a certainty.",
+    "source": "ScienceDaily",
+    "date": "2026-12-16T01:53:22.000Z",
+    "link": "https://www.sciencedaily.com/releases/2026/12/261211205705.htm",
+    "originalTitle": "A breakthrough transistor that keeps working at a blistering 1,112°F"
+   },
+   {
+    "id": "technology-1797361203000-7",
+    "headline": "Italian researchers unveil Kyon, a four-legged robot with two arms and swappable wheels",
+    "summary": [
+     "Kyon is a new prototype robot built by the Humanoids & Human Centered Mechatronics unit at the Italian Institute of Technology, led by Nikolaos Tsagarakis. Its name comes from the ancient Greek word for \"dog.\" The team developed the hardware and software and assembled the robot in-house. Each of its four legs can use a foot or a steerable wheel, and its two arms can hold a gripper or another tool.",
+     "In November, outdoor tests in the mountains around Genoa showed Kyon adjusting its gait to mud, rocks, grass and changing slopes while carrying 10 kg on its back. In a lab test, it used both arms to lift a 15 kg barbell from the ground to 1.2 meters. The team says it can carry up to 30 kg on its back. It reaches about 5 km/h on foot and 10 km/h on wheels, and its battery runs for two to four hours. Machine learning helps it keep its balance, and if one leg is damaged it can keep walking on the other three."
+    ],
+    "bigPicture": "Robots that can walk, roll and lift could be useful where people have trouble reaching or where conditions are risky. The researchers mention delivering food and medicines to hard-to-reach places and monitoring hazardous areas. Tsagarakis also suggests that one day the same robot might bring emergency supplies to disaster zones, help inspect infrastructure, or move materials on construction sites and in logistics centers. Kyon is still a prototype, though, and it is operated by a person. The team says the platform could potentially be commercialized in the future, but that is not certain.",
+    "source": "Tech Xplore",
+    "date": "2026-12-15T19:00:03.000Z",
+    "link": "https://techxplore.com/news/2026-12-italy-kyon-robot-feet-wheels.html",
+    "originalTitle": "Italy's Kyon robot switches between feet and wheels with disaster response in mind"
+   },
    {
     "id": "technology-1797273601000-7",
     "headline": "Researchers design a coin-sized helicopter that can lift over four times its weight",
@@ -499,35 +551,35 @@
     "date": "2026-12-09T16:20:09.000Z",
     "link": "https://techxplore.com/news/2026-12-edible-robot-disaster-survivors.html",
     "originalTitle": "A rolling edible robot could feed disaster survivors"
-   },
-   {
-    "id": "technology-1796764810000-1",
-    "headline": "New Solid Electrolyte Helps Solid-State Batteries Last Longer Without Heavy Pressure",
-    "summary": [
-     "Researchers at Seoul National University, working with a team at Fuzhou University in China, have created a new solid electrolyte for all-solid-state batteries. During manufacturing, the material melts and flows into tiny gaps inside the electrodes. As it cools, it hardens and stays in close contact with them. The work was published in the journal Science.",
-     "Many solid-state batteries need constant strong outside pressure to keep their parts touching. In tests, a cell using the new material with a lithium-metal anode and a high-voltage cathode kept about 80% of its starting capacity after 5,900 charge-discharge cycles, without strong external compression. The researchers say this cycle life is outstanding compared with earlier solid-state batteries using the same cathode material. The team has also filed an international patent application covering the material, how it is made, and batteries that use it."
-    ],
-    "bigPicture": "Solid-state batteries are seen as a promising next step for electric vehicles because they replace flammable liquid electrolytes and could store more energy. If this material also works in large batteries, it might reduce the need for bulky structures that hold cells under pressure. That could make battery packs lighter and smaller, and might help vehicles travel farther on a single charge. These results come from a lab cell, so it remains to be seen how well the approach works at larger scale.",
-    "source": "Tech Xplore",
-    "date": "2026-12-08T21:20:10.000Z",
-    "link": "https://techxplore.com/news/2026-12-gap-electrolyte-solid-state-batteries.html",
-    "originalTitle": "Gap-filling electrolyte helps solid-state batteries last longer without high pressure"
-   },
-   {
-    "id": "technology-1796750407000-13",
-    "headline": "Beetle's Tilted-Body Dive Trick Inspires Small Robots That Can Go Underwater",
-    "summary": [
-     "Whirligig beetles are the fastest-swimming insects on Earth, covering up to 100 body lengths per second. They can also dive below the surface in under a tenth of a second to escape predators. Researchers at Cornell have now worked out how they pull off such a quick dive. Their study appeared in Science Advances on Dec. 4.",
-     "Scientists had expected the beetles to change how they move their legs. Instead, high-speed footage showed the legs keep the same motion while the beetle bends its abdomen downward, a bit like a boat's rudder. Computer and lab models suggested 45 degrees would give the most turning force, but the beetles bend only about 30 degrees. That angle turned out to be the best trade-off, because a steeper bend adds drag. To test the idea, the team built a 3D-printed robot eight times larger than a real beetle, based on CT scans, and fitted it with propellers and remote controls. It was able to start a dive using the same strategy."
-    ],
-    "bigPicture": "The work shows how a small insect's body shape can solve a physics problem that engineers had calculated differently. The team says it will keep working on robots that move smoothly between the water's surface and underwater. Possible uses include better submarine designs and small aquatic robots that collect water quality data. The researchers are also looking at how the beetles seem to communicate through water waves, which could lead to further ideas.",
-    "source": "Tech Xplore",
-    "date": "2026-12-08T17:20:07.000Z",
-    "link": "https://techxplore.com/news/2026-12-fast-beetles-robots-beneath-surface.html",
-    "originalTitle": "Fast-diving beetles inspire robots that can slip beneath the water's surface"
    }
   ],
   "ai": [
+   {
+    "id": "ai-1797363602000-2",
+    "headline": "EU Proposes Ban on AI Firing Workers and a Right to Disconnect",
+    "summary": [
+     "The European Union has proposed new workplace rules that would stop companies from letting AI or algorithms decide to fire workers or impose significant disciplinary measures. Workers would also be able to ask employers to explain how major AI-assisted decisions were made, and to request a human review. EU jobs chief Roxana Minzatu said decisions about people's jobs must remain in human hands.",
+     "The EU estimates that around 48 million workers in its 27 countries are subject to intensive algorithmic management, such as automated systems that monitor and assign work. The proposal would also ban using such tools to process workers' brain data or to predict how workers might behave or use their rights. Another part would create a bloc-wide right to disconnect, letting employees ignore work messages outside working hours without punishment, though member countries could decide how it works in practice."
+    ],
+    "bigPicture": "The proposal reflects growing attention to how AI is changing everyday work. The EU says its existing AI and data protection laws did not fully cover workplace matters, so these rules aim to fill that gap. If the proposal becomes law, it could give workers clearer ways to challenge automated decisions and make the right to disconnect a standard across the bloc. The final shape of the rules, however, will depend on the upcoming negotiations.",
+    "source": "Tech Xplore",
+    "date": "2026-12-15T19:40:02.000Z",
+    "link": "https://techxplore.com/news/2026-12-companies-ai-workers-eu.html",
+    "originalTitle": "Companies must not be allowed to use AI to fire workers, EU says"
+   },
+   {
+    "id": "ai-1797331204000-15",
+    "headline": "AI is reshaping many jobs, but few are likely to vanish entirely",
+    "summary": [
+     "A Tech Xplore report looks at how artificial intelligence is changing work, from legal assistants and logistics officers to web developers. A 2025 International Labour Organization (ILO) report estimated that 24% of the global workforce, around 834 million jobs, is directly exposed to generative AI. The ILO did not necessarily expect all of those jobs to disappear. In most cases, AI would affect some tasks, and people would still need to oversee the work.",
+     "The ILO found that only 3.3% of jobs worldwide could be fully automated, rising to 6.2% in wealthier countries, which have more office and white-collar work. The World Bank notes that the risk is lower in the least developed countries, where access to electricity and the internet is more limited. The World Economic Forum said AI would be the largest driver of both job creation and job displacement over the next five years, with a net gain of around 400,000 jobs."
+    ],
+    "bigPicture": "The research suggests that for many people, AI may change what they do each day more than it removes their job altogether. Studies have produced results that are often contradictory, and the ILO said it had overestimated the impact on some roles, so the picture is still unsettled. Office and creative workers might see the biggest shifts, while hands-on trades could change more slowly. How this plays out could depend on how quickly employers adopt AI and how workers and schools adapt.",
+    "source": "Tech Xplore",
+    "date": "2026-12-15T10:40:04.000Z",
+    "link": "https://techxplore.com/news/2026-12-jobs-ai-line.html",
+    "originalTitle": "The jobs in the AI line of fire"
+   },
    {
     "id": "ai-1797249601000-7",
     "headline": "Study finds frequent AI chatbot users value emotional support but stay skeptical of advice",
@@ -657,48 +709,35 @@
     "date": "2026-12-09T09:14:49.000Z",
     "link": "https://techxplore.com/news/2026-12-anthropic-restricts-claude-cryptography-mount.html",
     "originalTitle": "Anthropic restricts Claude's cryptography work as concerns mount over AI's rapid development"
-   },
-   {
-    "id": "ai-1796758808000-3",
-    "headline": "Microsoft's Brad Smith calls for legal limits on AI's most dangerous uses",
-    "summary": [
-     "Microsoft President Brad Smith said AI is advancing so fast that laws should now restrict its most dangerous capabilities. In a long online essay and a speech in Washington, he warned that AI is slipping out of human control and being misused more often. He pointed to a rise in cyberattacks, as AI models get better at finding software weaknesses and AI agents give individuals hacking abilities once limited to nation-states. He called for legal limits on both the development and the use of such capabilities.",
-     "Smith compared the idea to other high-risk fields, such as hospitals and nuclear power plants using radiological technology that ordinary people cannot, and laboratories handling dangerous pathogens under strict rules. He said uses like breaking encryption should be off limits to private parties. His other proposals include a bigger public-sector role in the riskiest AI research, and having cloud computing providers verify buyers and watch for misuse, much as banks know their customers. The AP report also says Senate Democratic leader Chuck Schumer called AI legislation a \"medium-term\" priority, while President Donald Trump has resisted steps that could hinder the AI industry."
-    ],
-    "bigPicture": "Smith's call adds a major technology company to the voices asking Congress to act on AI safety. The report notes that the CEOs of Anthropic and OpenAI have also said powerful models should be regulated and independently tested before release. Whether any of these ideas become law is unclear, since proposals are still under discussion in Congress and Schumer says writing legislation will take time. If rules do emerge, they could shape how AI is built, sold and monitored, though political disagreement over how far to go could also slow things down.",
-    "source": "Tech Xplore",
-    "date": "2026-12-08T19:40:08.000Z",
-    "link": "https://techxplore.com/news/2026-12-microsoft-industry-ai-safety-guardrails.html",
-    "originalTitle": "Microsoft president joins industry calls for AI safety guardrails and urges 'legal limits'"
-   },
-   {
-    "id": "ai-1796733059000-6",
-    "headline": "Brain cancer cells change identity by following rules, two new studies find",
-    "summary": [
-     "Glioblastoma is the most common and deadliest malignant brain tumor in adults. One reason it is so hard to treat is that its cells can differ widely from one another and switch between identities, which helps them escape treatments. Scientists had generally thought these switches happened mostly at random. Two studies published in Nature, by teams at EMBL, the German Cancer Research Center (DKFZ) and the Wellcome Sanger Institute, suggest otherwise.",
-     "The researchers built what they describe as the largest molecular atlas of glioblastoma so far, using DNA, RNA and epigenetic data from tumors of 12 patients. They found that cells tended to follow consistent pathways between states, and that cells in different states sat in distinct regions of the tumor. Lab models grown from patient tumor cells showed similar patterns. A separate analysis of more than 1 million patient cells pointed to molecular regulators that act as safeguards by limiting how easily cells can switch states."
-    ],
-    "bigPicture": "This work suggests that glioblastoma's flexibility may follow patterns that can be understood and perhaps influenced. Future treatments might aim not only to destroy tumor cells but also to limit their ability to adapt, for example with drugs or genetic approaches that activate these safeguards. The results so far come from patient samples, lab models and mice, so it is not yet known whether such an approach would work in people. Still, it points to a possible new direction for a disease that is almost always incurable.",
-    "source": "ScienceDaily",
-    "date": "2026-12-08T12:30:59.000Z",
-    "link": "https://www.sciencedaily.com/releases/2026/12/261202080923.htm",
-    "originalTitle": "AI reveals a hidden weakness in the deadliest form of brain cancer"
-   },
-   {
-    "id": "ai-1796726408000-22",
-    "headline": "California Lawmakers Introduce Bills to Slow Advanced AI Development and Add Oversight",
-    "summary": [
-     "California lawmakers introduced several bills on Monday, the first day of the state's new legislative session, aimed at slowing the development of advanced AI models. One proposal, led by state Sen. Josh Becker and co-sponsored by Attorney General Rob Bonta, focuses on recursive self-improvement. This is a technique in which AI models are trained to create newer versions of themselves without human involvement. The bill would cap the computing power given to such models and set a waiting period before a new model can be used internally to train its successor. Control over these two limits would go to California's emergency services agency.",
-     "A separate measure, the Assure Act, was introduced by Rebecca Bauer-Kahan and is also sponsored by Bonta. It would place state-appointed auditors inside major AI labs and let them suspend the training or release of a model. A third lawmaker, Sen. Jerry McNerney, proposed a temporary ban on recursive self-improvement. OpenAI pointed to a blog post saying it looks forward to working with state officials as the proposals take shape, and Anthropic did not respond to a request for comment."
-    ],
-    "bigPicture": "These bills reflect a debate over how quickly advanced AI should move and who should have a say in setting limits. Critics of recursive self-improvement warn that the technology could slip beyond human control. The proposals also run against the Trump administration's light-touch approach to AI, so they could lead to a clash between state and federal policy. The bills still face several hurdles before incoming Governor Xavier Becerra could sign them next year, and a previous AI safety bill was vetoed in 2024, so their final shape and fate remain uncertain.",
-    "source": "Tech Xplore",
-    "date": "2026-12-08T10:40:08.000Z",
-    "link": "https://techxplore.com/news/2026-12-california-laws-ai.html",
-    "originalTitle": "California officials propose new laws to slow AI development"
    }
   ],
   "ourworld": [
+   {
+    "id": "ourworld-1797380364000-8",
+    "headline": "NASA's Roman Telescope Blocks Nearly All Light From a Star in Key Test",
+    "summary": [
+     "NASA's Nancy Grace Roman Space Telescope has shown it can make a nearby star almost vanish from view. Using its Coronagraph Instrument, the telescope blocked more than 99.9999% of the light from the star Beta Carinae, also called Beta Car. A video of the result was released on Monday. The star has no known planets, but the team says the test proves the instrument can suppress a star's glare.",
+     "Starlight is a big obstacle in the study of planets beyond our solar system, because stars can be hundreds of millions of times brighter than the planets that orbit them. The instrument uses small masks and deformable mirrors to block and redirect the starlight while letting the planet's light through. The team removes the glare gradually, in dozens of hour-long rounds. After each round, Roman sends its data to Earth, where computers work out the next adjustment, usually in about a minute."
+    ],
+    "bigPicture": "Until now, direct photos of exoplanets have mostly been limited to very large, bright, young planets. Roman's coronagraph is meant to test whether techniques proven in labs and on ground telescopes can work even better in space. Roman is expected to begin full science operations by January 1, 2027, and will look for Jupiter-size planets around Sun-like stars. That work could help prepare for NASA's proposed Habitable Worlds Observatory, which is intended to capture the first direct images of Earth-like planets. Such images might one day help in the search for life beyond Earth, though that goal is still a long way off.",
+    "source": "ScienceDaily",
+    "date": "2026-12-16T00:19:24.000Z",
+    "link": "https://www.sciencedaily.com/releases/2026/12/261212012812.htm",
+    "originalTitle": "NASA’s Roman Space Telescope “turns off” a star in stunning technological breakthrough"
+   },
+   {
+    "id": "ourworld-1797338227000-36",
+    "headline": "Tiny ancient crystals suggest Earth had continents over 4 billion years ago",
+    "summary": [
+     "Researchers led by the University of Wisconsin-Madison studied zircons, which are among Earth's oldest minerals, from the Jack Hills in Western Australia. Their chemical makeup suggests that large areas of continental crust and a process called subduction, where surface rocks sink into the mantle, existed more than 4 billion years ago. That was during the Hadean Eon. The study was published in the journal Nature.",
+     "The grains are about the size of sand particles and hold the only direct geological record of Earth's first 500 million years. The team used an instrument called WiscSIMS and developed new methods to measure elements that were out of reach before. Study leader John Valley says most of the Jack Hills zircons look like they formed above a subduction zone, not from mantle rock."
+    ],
+    "bigPicture": "The findings could change how scientists picture Earth's first billion years, including when dry land and stable surface environments appeared. Valley says the work does not show when life began. It does suggest that dry land was a viable environment very early on. He and his colleagues propose that the surface may have been habitable for about 800 million years before the oldest widely accepted fossils, which are about 3.5 billion years old. Whether life actually arose during that time remains unknown.",
+    "source": "ScienceDaily",
+    "date": "2026-12-15T12:37:07.000Z",
+    "link": "https://www.sciencedaily.com/releases/2026/12/261212075415.htm",
+    "originalTitle": "Earth’s oldest crystals are rewriting our planet’s origin story"
+   },
    {
     "id": "ourworld-1797298803000-5",
     "headline": "China's Tianwen-2 Probe Collects Samples From Asteroid Kamoʻoalewa Near Earth",
@@ -854,35 +893,22 @@
     "date": "2026-12-09T15:00:04.000Z",
     "link": "https://phys.org/news/2026-12-star-nursery-earth-astronomers-newborn.html",
     "originalTitle": "In a star nursery close to Earth, astronomers detect signs of three newborn moons"
-   },
-   {
-    "id": "ourworld-1796765406000-0",
-    "headline": "NASA's Two Mars Rovers Set Distance and Longevity Records This Year",
-    "summary": [
-     "NASA's Perseverance rover is now the farthest-traveled vehicle on another world. On Oct. 11, its odometer reached 45.22 kilometers (28.10 miles), just past the 45.16 kilometers covered by the Opportunity rover over nearly 15 years. Perseverance got there about 5½ years after landing at Jezero Crater in 2021, and its self-driving software judged the terrain for more than 90% of the distance.",
-     "Curiosity, which landed in Gale Crater in 2012, climbed a vertical kilometer (0.62 miles) up Mount Sharp on Aug. 26. On Dec. 23, it is due to pass Opportunity's total of 5,111 Martian days, which would make it the longest-operating spacecraft on another planet. Details from both missions were shared at a news briefing at the American Geophysical Union meeting in San Francisco."
-    ],
-    "bigPicture": "The flakes suggest that the start of Mars' drier era was surprisingly wet, which could mean Gale Crater stayed habitable for longer than thought. Perseverance's next stops are expected to take it to some of the oldest and most varied rocks on Mars, which might offer new clues about the planet's volcanic and watery past. Curiosity is headed toward wind-carved cliffs it should reach within 18 months, and how that layer formed is still unknown. NASA's Mars program director said the science from these rovers helps with understanding the planet and planning future missions.",
-    "source": "Phys.org",
-    "date": "2026-12-08T21:30:06.000Z",
-    "link": "https://phys.org/news/2026-12-nasa-mars-rovers-year-milestones.html",
-    "originalTitle": "NASA's Mars rovers close out the year with new milestones"
-   },
-   {
-    "id": "ourworld-1796723567000-42",
-    "headline": "NASA's Roman Space Telescope Shares Its First Images of the Universe",
-    "summary": [
-     "NASA has released the first seven pictures from its Roman Space Telescope, which launched in August and cost $4.3 billion. The images were shown on Monday at the American Geophysical Union's annual meeting in San Francisco. They include glowing star-forming regions called nebulas and the Large Magellanic Cloud, a small companion galaxy to our Milky Way. Each picture was gathered in a matter of hours, whereas the telescope's predecessors needed years for comparable results.",
-     "One standout is a mosaic of the Milky Way's center, built from 28 Roman fields of view and holding 300 million stars. NASA's astrophysics director, Shawn Domagal-Goldman, picked it as his favorite and said of it, \"That's home.\" Senior project scientist Julie McEnery said you can zoom in again and again and find \"galaxies all the way down.\" The telescope is still being fine-tuned, and official science operations are set to begin next month."
-    ],
-    "bigPicture": "Roman will repeatedly survey the sky and look into dark energy and dark matter, which make up almost everything in the cosmos. The Hubble and Webb telescopes are expected to follow up on the most intriguing objects Roman finds, including many worlds that orbit other stars. Located 1 million miles from Earth, Roman has enough fuel to keep scanning for another two decades. That could give scientists a steady stream of new targets to study, and McEnery described these first images as only a small peek at what the telescope can do.",
-    "source": "Phys.org",
-    "date": "2026-12-08T09:52:47.000Z",
-    "link": "https://phys.org/news/2026-12-pictures-nasa-roman-space-telescope.html",
-    "originalTitle": "First pictures from NASA's Roman Space Telescope reveal the vast beauty of the universe"
    }
   ],
   "wellbeing": [
+   {
+    "id": "wellbeing-1797395100000-0",
+    "headline": "Review links eating fish to lower depression risk, but evidence is not firm enough for advice",
+    "summary": [
+     "Researchers at George Mason University looked at 22 earlier studies to see how different kinds of meat relate to depression and anxiety. Fish showed the most consistent link to better mental health. In one analysis, people who ate more fish had a 17% lower risk of depression.",
+     "Studies on poultry mostly found fewer symptoms of depression or anxiety, or no clear connection at all. Results for red and processed meats were more mixed: some studies tied them to poorer mental health, while others found helpful effects or no real difference."
+    ],
+    "bigPicture": "Depression and anxiety affect millions of people, so it is worth knowing whether everyday food choices could play any part. The researchers want longer studies that follow people over time, plus controlled experiments on specific meats, amounts and cooking methods. Such work might eventually show whether the differences come from the foods themselves or from other habits. For now, the review does not show that fish prevents depression or anxiety, and food choices are not a substitute for mental health care.",
+    "source": "ScienceDaily",
+    "date": "2026-12-16T04:25:00.000Z",
+    "link": "https://www.sciencedaily.com/releases/2026/12/261215010427.htm",
+    "originalTitle": "Fish, chicken, or beef? One is linked to a 17% lower risk of depression"
+   },
    {
     "id": "wellbeing-1797253800000-2",
     "headline": "Brighter Days and Steadier Light Habits Linked to Better, Deeper Sleep",
