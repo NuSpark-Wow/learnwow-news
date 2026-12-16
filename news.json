@@ -1,7 +1,33 @@
 {
- "updated": "2026-12-16T04:43:19.201Z",
+ "updated": "2026-12-16T19:52:12.007Z",
  "categories": {
   "science": [
+   {
+    "id": "science-1797424712000-30",
+    "headline": "Crystals in an Ancient Bone Show Skilled Toolmaking in China During an Ice Age",
+    "summary": [
+     "Researchers working at the Lingjing site in central China have found that some of its stone tools are about 146,000 years old. That is roughly 20,000 years older than earlier estimates of no more than 126,000 years. The change matters because it places the toolmakers in a harsh, cold glacial period, not a warmer interglacial one. The work was led by Yuchao Zhao of the Field Museum, with senior author Zhangyang Li of Shandong University, and appears in the Journal of Human Evolution.",
+     "The new date came from tiny calcite crystals found inside a rib of a deer-like animal. As calcite forms, it can take in a little uranium, which slowly decays into thorium at a predictable rate. Measuring the two lets scientists estimate when the crystals formed, a method useful for material too old for radiocarbon dating."
+    ],
+    "bigPicture": "For years, archaeologists generally believed that East Asian humans of this era were less technologically advanced than their counterparts in Europe and Africa. These findings suggest that advanced technological thinking was not limited to western Eurasia. They also raise the possibility that inventiveness can arise in hard times, not only in easy ones. The researchers note that the discovery does not prove cold conditions directly caused these advances, only that sophisticated innovation could occur during severe environmental stress.",
+    "source": "ScienceDaily",
+    "date": "2026-12-16T12:38:32.000Z",
+    "link": "https://www.sciencedaily.com/releases/2026/12/261216061748.htm",
+    "originalTitle": "146,000-year-old discovery reveals the hidden genius of ancient humans"
+   },
+   {
+    "id": "science-1797423343000-31",
+    "headline": "Lead in Ancient Roman Ink Could Help Read Scrolls Buried by Vesuvius",
+    "summary": [
+     "Researchers think a trace of lead in ancient ink could help them read scrolls that have stayed sealed for nearly 2,000 years. The scrolls, called the Herculaneum papyri, were found in the ruins of a Roman town near Naples, Italy. They were buried under 65 to 70 feet of volcanic rock and ash when Mount Vesuvius erupted in 79 CE. The heat carbonized them, which kept them intact but left them so brittle that many cannot be opened safely.",
+     "Artificial intelligence and X-ray tomography have already let scientists virtually unroll some scrolls and read parts of them. The hard part is telling ink from papyrus, since both are mostly carbon and look alike in X-ray images. Lead is easier to spot, and traces of it have been found in some of the scroll lettering. The team suggests screening scrolls for lead first, to pick the best candidates for virtual unrolling."
+    ],
+    "bigPicture": "Some of the most delicate scrolls may become readable if lead screening helps researchers choose which ones to scan. The homemade scrolls could also help in another way. Because the scientists know exactly what is written inside them, they can use them to train and refine the unrolling software. That training might improve how well the software performs on real ancient scrolls whose contents are unknown. These are possibilities rather than results, but they point to a way of recovering writings that have been hidden for centuries.",
+    "source": "ScienceDaily",
+    "date": "2026-12-16T12:15:43.000Z",
+    "link": "https://www.sciencedaily.com/releases/2026/12/261214013834.htm",
+    "originalTitle": "Ancient Roman scrolls buried by Mount Vesuvius may finally reveal their secrets"
+   },
    {
     "id": "science-1797339166000-32",
     "headline": "Fossil Mystery Solved: Giant Prehistoric Creature Confirmed as Largest Scorpion Ever Found",
@@ -144,48 +170,35 @@
     "date": "2026-12-10T23:00:05.000Z",
     "link": "https://phys.org/news/2026-12-humpback-whales-overheating-hawaii-colossal.html",
     "originalTitle": "Humpback whales avoid overheating in Hawaiʻi thanks to colossal fin radiators"
-   },
-   {
-    "id": "science-1796817856000-38",
-    "headline": "New chip turns one laser color into three new colors, reliably",
-    "summary": [
-     "Researchers at the Joint Quantum Institute have built and tested a small chip that converts a single color of laser light into three additional colors. The results were published in the journal Science. Unlike a prism, which only splits out colors already present, this chip produces entirely new frequencies that were not in the original beam.",
-     "Earlier designs often needed active adjustments or lengthy optimization to work well. The new chips need neither. The team's approach builds on their previous work with arrays of hundreds of microscopic rings on a chip, which trap light and strengthen weak nonlinear effects. Past versions of those chips required repeated redesigns, and only some of the manufactured devices performed as intended."
-    ],
-    "bigPicture": "Light sources that sit directly on a chip could take up less space and energy than adding extra lasers, and lasers that directly produce many of these frequencies do not currently exist. A chip that works reliably without constant tuning could make such tools easier to build and use. The researchers point to possible uses in quantum computing, precision measurements of time and frequency, and optical computing. These are possibilities, and further development would be needed before they could become practical devices.",
-    "source": "ScienceDaily",
-    "date": "2026-12-09T12:04:16.000Z",
-    "link": "https://www.sciencedaily.com/releases/2026/12/261208005203.htm",
-    "originalTitle": "A tiny chip creates new colors of light and cracks a longstanding physics problem"
-   },
-   {
-    "id": "science-1796816725000-32",
-    "headline": "Dinosaur Teeth May Have Sawed Through Meat Like Steak Knives",
-    "summary": [
-     "Researchers from the University of Reading and the University of Illinois Urbana-Champaign tested how the curved, serrated teeth of meat-eating theropod dinosaurs may have worked. They built a machine called the DinoSAW, which pushed a replica allosaur tooth into ballistic gel, a material used to stand in for flesh. Sensors measured the force needed for a straight downward bite and for a diagonal backward pull.",
-     "Pulling backward took an average peak force of 14 newtons, compared with 21.4 newtons for pushing straight down. That is roughly one-third less force. Under polarized light, downward bites showed bright spots where stress piled up, while backward slicing produced lower stress spread more evenly. The team explains that a downward bite uses only the tooth's serrated front edge, but a backward pull lets both serrated edges do the cutting."
-    ],
-    "bigPicture": "We cannot watch extinct animals feed, so experiments like this offer a way to judge which behaviors were more efficient and perhaps more likely. The lead researcher notes that scientists who model dinosaur skulls and teeth may need to consider the direction of a bite, not only its strength. The team plans to use the DinoSAW to study other tooth shapes and feeding methods, including how saber-toothed cats used their incisors. Those future tests could add to our picture of how ancient predators lived, though this study alone cannot confirm exactly how they behaved.",
-    "source": "ScienceDaily",
-    "date": "2026-12-09T11:45:25.000Z",
-    "link": "https://www.sciencedaily.com/releases/2026/12/261207182501.htm",
-    "originalTitle": "Meat-eating dinosaurs may have eaten very differently than we thought"
-   },
-   {
-    "id": "science-1796815392000-33",
-    "headline": "A Snake Sitting in a Museum Since 1965 Is a New Species",
-    "summary": [
-     "In early 2022, a student at the University of Illinois Urbana-Champaign noticed that a preserved snake in a university collection looked different from other known garter snakes. That observation started a multiyear study. Researchers from the Illinois Natural History Survey and several Mexican institutions have now confirmed it is a new species, named Thamnophis citlaltepetl. The name comes from the Indigenous name for Pico de Orizaba, the tallest mountain in the region.",
-     "The student, Nathan Kutok, first noticed a bold stripe down the back and a slimmer build in males. He later traveled to Mexico and, with local colleagues, found six more snakes with the same features. Back in Illinois, the team spent four months comparing them with closely related species, measuring about 50 characteristics on each specimen. Genetic analysis also showed the snake differs from its closest garter snake relatives by about 5% across two genes, which supported the physical findings."
-    ],
-    "bigPicture": "Cloud forests in Mexico have lost more than half of their original land cover, and climate change adds pressure at higher elevations. The researchers note that only about 5% of the remaining suitable cloud forest is protected, so this snake may already be at risk. Mark Davis, one of the lead researchers, says conservation depends on first knowing what species exist. Identifying this snake could help support future efforts to protect it and the forests it depends on, though that is not guaranteed.",
-    "source": "ScienceDaily",
-    "date": "2026-12-09T11:23:12.000Z",
-    "link": "https://www.sciencedaily.com/releases/2026/12/261207182458.htm",
-    "originalTitle": "Mysterious snake collected in 1965 turns out to be an entirely new species"
    }
   ],
   "medical": [
+   {
+    "id": "medical-1797436845000-25",
+    "headline": "New Cell Therapy Uses Dendritic Cells to Help Immune System Attack Solid Tumors in Mice",
+    "summary": [
+     "Researchers at Washington University School of Medicine in St. Louis have designed a cell-based cancer therapy that sets off a broad immune response against solid tumors. Cell therapies have mostly succeeded against blood cancers so far. This new approach uses a type of immune cell called a type 1 conventional dendritic cell, or DC1, which usually ignores tumors because cancer cells look like the body's own cells. The team added a protein called a chimeric antigen receptor (CAR) to these cells, creating what they call CAR-DC1s. The work appears in the journal Nature.",
+     "Unlike CAR-T cells, which attack cancer cells carrying one specific target, CAR-DC1s break down the tumor and show many different tumor fragments to the body's T cells. In mice with sarcoma, the treatment cleared the tumors in 95% of the animals. When the researchers injected sarcoma cells again 100 days later, including some without the original target, all were eliminated. Benefits were also seen in colon cancer and melanoma models, and the researchers saw no sign of a dangerous inflammatory reaction called a cytokine storm."
+    ],
+    "bigPicture": "Traditional CAR-T therapy can fail when even one cancer cell lacks its single target, so a method that trains the immune system to recognize many parts of a tumor could help address that weakness. The results so far come from human tumor cells and mouse models, so it is not yet known how safe or effective the therapy would be in people. The team has begun the process of applying for investigational new drug status, which is a first step toward clinical trials. If those trials go ahead, they could show whether this approach might eventually help people with advanced solid tumors, including cancers that have spread.",
+    "source": "Medical Xpress",
+    "date": "2026-12-16T16:00:45.000Z",
+    "link": "https://medicalxpress.com/news/2026-12-cancer-therapy-triggers-broad-immune.html",
+    "originalTitle": "Cancer therapy triggers broad immune response against solid tumors"
+   },
+   {
+    "id": "medical-1797436834000-29",
+    "headline": "Large U.S. study finds weight-loss surgery outperforms GLP-1 drugs over two years",
+    "summary": [
+     "Researchers at the University of California San Diego School of Medicine compared weight-loss surgery with anti-obesity medications in the largest direct comparison of its kind. They used health records from more than 2.3 million U.S. adults with severe obesity who did not have diabetes. About 230,000 of them had metabolic and bariatric surgery, and more than 2.1 million started GLP-1 therapy between 2016 and 2025. The results were published in JAMA Surgery.",
+     "After two years, people who had gastric bypass had lost about 31% of their body weight, and those who had sleeve gastrectomy had lost about 25%. Tirzepatide was the medication linked to the most weight loss in the study. Patients who took it for at least six months, including those who later stopped, lost about 15%. Those who stayed on it lost about 21%. The researchers noted that in everyday care, people may stop medication because of side effects, cost, insurance coverage or other barriers."
+    ],
+    "bigPicture": "The findings give patients and doctors a clearer sense of what to expect from surgery and medication in routine care, outside tightly controlled trials. Weight loss is only one factor, though. The study did not compare other outcomes such as heart disease, diabetes, kidney disease, sleep apnea or life expectancy, and the researchers say longer-term studies are needed. Safety, access, cost, other medical conditions and personal preference also matter when choosing a treatment. The two approaches can be used together, and combining them may help some patients lose more weight. Newer medications that were not captured in this study may also change the picture.",
+    "source": "Medical Xpress",
+    "date": "2026-12-16T16:00:34.000Z",
+    "link": "https://medicalxpress.com/news/2026-12-surgery-greater-weight-loss-glp.html",
+    "originalTitle": "Surgery associated with greater weight loss than GLP-1 drugs"
+   },
    {
     "id": "medical-1797392403000-3",
     "headline": "FDA clears weight-loss pill Foundayo to also treat type 2 diabetes in adults",
@@ -371,6 +384,19 @@
   ],
   "technology": [
    {
+    "id": "technology-1797429600000-18",
+    "headline": "Bots now make up most web traffic, Cloudflare's yearly review finds",
+    "summary": [
+     "Cloudflare, an internet company that says it handles 20% of the internet's traffic, has published its annual review of web activity. Its main finding is that bots now account for roughly three in five web requests, more than humans for the first time. Cloudflare first reported this figure over the summer, based on its own bot detection system.",
+     "Google's crawlers are still the largest identifiable group of bots, but their share among self-identifying crawlers fell from 37% in January to 26% in November, as traffic from OpenAI and Apple rose. Bots that collect data to train AI models have nearly caught up with search crawlers. Human traffic also grew, so people are not simply being replaced. Some bot activity may be AI agents working on a person's behalf, and Anthropic's Claude has made up an average of 50% of AI agent requests in the last quarter of the year so far."
+    ],
+    "bigPicture": "If AI agents keep growing, a larger share of web activity could come from software acting for people rather than from people browsing directly. That may change how websites measure their audiences and how they handle automated visitors. The concentration of traffic among a small number of networks could make security upgrades easier to roll out, but it also means a problem at one major provider could knock out large parts of the web at once. Wider access through providers like Starlink could bring more people online, though the web's overall diversity may continue to shrink.",
+    "source": "MIT Technology Review",
+    "date": "2026-12-16T14:00:00.000Z",
+    "link": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
+    "originalTitle": "Bots have taken over the internet. The data confirms it"
+   },
+   {
     "id": "technology-1797386002000-0",
     "headline": "New Silicon Carbide Transistor Keeps Working at 600°C, Opening Door to Heat-Proof Electronics",
     "summary": [
@@ -395,6 +421,19 @@
     "date": "2026-12-15T19:00:03.000Z",
     "link": "https://techxplore.com/news/2026-12-italy-kyon-robot-feet-wheels.html",
     "originalTitle": "Italy's Kyon robot switches between feet and wheels with disaster response in mind"
+   },
+   {
+    "id": "technology-1797337046000-35",
+    "headline": "Glowing fibers let soft robots show their movements without batteries",
+    "summary": [
+     "Researchers at DGIST, a science and technology institute, have built a sensing technology that lets soft robots show how they move through light. Soft robots are made from flexible materials such as silicone and rubber, and they can move somewhat like muscles or octopus arms. Tracking their movements usually takes many rigid sensors and electrical wires, which can limit the flexibility that makes these robots useful. The team, led by Professor Soon Moon Jeong, tried a different approach.",
+     "The new approach relies on mechanoluminescence, a process in which some materials give off light when they are stretched, bent or pressed. The team made thin fibers by mixing light-emitting zinc sulfide particles with a flexible polymer and placing the mixture in an elastic silicone tube. In lab tests, the fibers stretched to more than twice their original length and still glowed after more than 1,000 stretch-and-relax cycles. When the team laid the fibers in a mesh across a soft robot, the areas that were deforming lit up green as the robot moved. This makes a battery-free optical sensor that needs no external power for sensing."
+    ],
+    "bigPicture": "Being able to see where a soft robot bends or stretches, without adding wires or rigid sensors, could help these machines keep their natural flexibility. The researchers say they want to improve the fibers' brightness and durability. They also hope to use them in flexible electronic devices that involve human-robot interaction, such as wearable devices and artificial skin. The material points to possible uses in medical devices and disaster rescue, but those uses are still prospects, not results shown in this study.",
+    "source": "ScienceDaily",
+    "date": "2026-12-15T12:17:26.000Z",
+    "link": "https://www.sciencedaily.com/releases/2026/12/261211205618.htm",
+    "originalTitle": "Scientists give robots glowing skin that lights up with every move"
    },
    {
     "id": "technology-1797273601000-7",
@@ -538,22 +577,35 @@
     "date": "2026-12-09T21:10:03.000Z",
     "link": "https://techxplore.com/news/2026-12-discharging-lithium-metal-batteries-reveals.html",
     "originalTitle": "First look inside discharging lithium-metal batteries reveals a shrinking protective layer"
-   },
-   {
-    "id": "technology-1796833209000-10",
-    "headline": "Researchers Build a Rolling Robot Made Entirely of Edible Materials",
-    "summary": [
-     "A team led by scientists in China has built a self-powered robot from food-based materials. It is meant to address a problem in disaster rescue: robots that deliver supplies are limited in how much they can carry because of their bulky mechanical and electronic parts. This robot could be eaten itself. Its skeleton is made of rod-shaped cookies, held together by stretchy gelatin-based membranes in a lightweight design called tensegrity.",
-     "The robot moves using a simple reaction between citric acid and sodium bicarbonate. When mixed with water, they make carbon dioxide gas, which inflates the membranes and shifts the robot's weight so it rolls. An edible valve releases the gas so the cycle can repeat. In tests, it rolled at an average of 4 centimeters (1.6 inches) per second and survived drops from up to 1.6 meters (5.2 feet) with no loss of function."
-    ],
-    "bigPicture": "The robot is still an early step. It currently follows a fixed pattern of movement and cannot adjust to what is around it, which the researchers say limits its use in unpredictable places. Future versions might add edible sensors to help them cross difficult terrain. The researchers also suggest they could possibly be used to deliver vaccines to wild animals, though that has not been tested. If these hurdles are overcome, edible robots might one day let rescuers bring in food without the extra weight of machinery.",
-    "source": "Tech Xplore",
-    "date": "2026-12-09T16:20:09.000Z",
-    "link": "https://techxplore.com/news/2026-12-edible-robot-disaster-survivors.html",
-    "originalTitle": "A rolling edible robot could feed disaster survivors"
    }
   ],
   "ai": [
+   {
+    "id": "ai-1797448802000-0",
+    "headline": "Google to let schools and parents switch off AI in children's search after $1B settlement",
+    "summary": [
+     "Google said on Wednesday that it will let schools turn off the artificial intelligence features in its search engine. The move follows a $1 billion settlement with the Federal Trade Commission (FTC). The agency had accused the company of deceptively and unfairly adding AI to Google Search for children without giving parents a way to turn it off.",
+     "In the coming months, K-12 schools worldwide will be able to choose a version of Google Search without AI Overviews, AI Mode or other AI components. Students will still be able to search the web. Parents will be able to make the same choice for a child's Google account at home."
+    ],
+    "bigPicture": "The settlement comes amid wider unease about AI in classrooms. New York and Los Angeles announced one-year pauses on student use of generative AI, and parents from eight states filed a lawsuit this month over Google's Gemini in education products. The new opt-out could give schools and families more say over how children meet AI tools. It might also shape how other technology companies handle children's products, though that remains to be seen. Concerns about learning and brain development are still being debated, so the discussion is likely to continue.",
+    "source": "Tech Xplore",
+    "date": "2026-12-16T19:20:02.000Z",
+    "link": "https://techxplore.com/news/2026-12-google-schools-tool-opt-ai.html",
+    "originalTitle": "Google says it will let schools using its search tool opt out of AI following a $1B settlement"
+   },
+   {
+    "id": "ai-1797439206000-2",
+    "headline": "Fears of AI-caused extinction moved from tech circles into mainstream debate in 2026",
+    "summary": [
+     "Worries that advanced AI could wipe out humanity spread well beyond Silicon Valley in 2026, according to Tech Xplore. These fears are not new. Films, researchers and theorists have raised them for decades, long before chatbots like ChatGPT existed. Tech leaders have long swung between predicting a utopia and predicting doom, and this year the doom side seemed to gain ground. How likely such an outcome is remains uncertain and disputed.",
+     "Several things pushed the topic into public view: mounting warnings, resignations by AI safety researchers, and a bill from Sen. Bernie Sanders to pause advanced AI development and ban artificial superintelligence. In September, researcher Jacob Coxon left Anthropic and said the people building AI believe it could kill everyone by the end of the decade. Anthropic's alignment science lead, Evan Hubinger, publicly agreed, which set off a media frenzy. Some members of the public now feel the effects too. One California lawyer said she regrets having her young son, and she worries that people will think she sounds like a conspiracy theorist."
+    ],
+    "bigPicture": "When fears once seen as fringe reach voters and lawmakers, they can shape how AI is regulated and discussed. Proposals such as pausing advanced AI development might get more attention, though nothing in this report says they will pass. Many people already feel everyday effects of AI, such as a rough job market and the growth of data centers. That could keep public pressure on the industry strong. At the same time, the risk of extinction is still disputed, so it may help to separate the worst-case predictions from the problems that can be measured today.",
+    "source": "Tech Xplore",
+    "date": "2026-12-16T16:40:06.000Z",
+    "link": "https://techxplore.com/news/2026-12-ai-doomsday-permeated-silicon-valley.html",
+    "originalTitle": "AI doomsday fears have permeated Silicon Valley for years. In 2026, they went mainstream"
+   },
    {
     "id": "ai-1797363602000-2",
     "headline": "EU Proposes Ban on AI Firing Workers and a Right to Disconnect",
@@ -696,22 +748,35 @@
     "date": "2026-12-10T10:00:22.000Z",
     "link": "https://techxplore.com/news/2026-12-ai-states-unemployment-portals-offline.html",
     "originalTitle": "AI attacks hit at least 17 states' unemployment systems and 7 take portals offline"
-   },
-   {
-    "id": "ai-1796807689000-14",
-    "headline": "Anthropic Bars Claude From Being Used to Break Encryption",
-    "summary": [
-     "Anthropic announced on Tuesday that it is updating its usage policy to stop its Claude models from being used to break cryptography. The policy now restricts using the models to develop new or better ways of breaking encryption, or to solve the math problems that encryption security depends on. The company said the change responds to the \"accelerating mathematical capabilities of advanced models.\"",
-     "The move follows a joint statement on Saturday from Anthropic and OpenAI. Each company said it had separately found weaknesses in some of the complex math problems used to encrypt information online. They said these weaknesses are not an immediate threat to the public."
-    ],
-    "bigPicture": "Encryption helps protect financial transactions and personal privacy, so any sign that AI could weaken it draws attention. Smith's proposals suggest that responsibility for preventing misuse could be shared beyond the few companies that build advanced AI models. In Congress, several AI regulatory proposals are under discussion. Senate Democratic leader Chuck Schumer described AI legislation as a \"medium term\" priority, and President Donald Trump has resisted anything that could hinder the AI industry. Whether any new legal limits are adopted remains uncertain.",
-    "source": "Tech Xplore",
-    "date": "2026-12-09T09:14:49.000Z",
-    "link": "https://techxplore.com/news/2026-12-anthropic-restricts-claude-cryptography-mount.html",
-    "originalTitle": "Anthropic restricts Claude's cryptography work as concerns mount over AI's rapid development"
    }
   ],
   "ourworld": [
+   {
+    "id": "ourworld-1797448939000-1",
+    "headline": "Wildfires Behind Record Jump in Atmospheric Carbon Dioxide in 2024, Study Finds",
+    "summary": [
+     "A new study in Science Advances reports that wildfires drove a record rise in atmospheric carbon dioxide in 2024, the hottest year on record. Emissions from fossil fuels stayed relatively flat over the same period. Tropical South America, including the Amazon Basin and nearby savanna and grassland regions, accounted for more than half of the increase in fire emissions. Fires there released an estimated 766 million metric tons of carbon, the most in records going back to 2000.",
+     "The researchers used two satellites to estimate how much carbon dioxide moved between land and air. They also tracked carbon monoxide, a sign of wildfire smoke, to work out how much of the carbon dioxide came from fires. A statistical model suggested that much of the rise in South American fires came from extreme climate conditions, including heat, a strong El Niño and an unusually warm tropical North Atlantic. The fire surge ended up offsetting emissions cuts from declining deforestation."
+    ],
+    "bigPicture": "The authors describe a feedback loop in which hotter, drier conditions worsen fires, and the carbon those fires release adds to warming. They note that repeated large fires could degrade forests and let grass take over. Because grass burns readily, this could make more fires likely, slow forest recovery and reduce how much carbon the Amazon can store. The authors also warn that extreme fire years like 2024 are likely to become more common, especially without strong action to curb climate change, and could play a bigger role in year-to-year swings in carbon dioxide levels.",
+    "source": "Phys.org",
+    "date": "2026-12-16T19:22:19.000Z",
+    "link": "https://phys.org/news/2026-12-wildfires-drove-atmospheric-carbon-dioxide.html",
+    "originalTitle": "Wildfires drove a record rise in atmospheric carbon dioxide in 2024"
+   },
+   {
+    "id": "ourworld-1797436828000-9",
+    "headline": "Spacecraft Spots Sunlight Glinting Off Earth's Oceans, Helping the Hunt for Distant Seas",
+    "summary": [
+     "NASA's OSIRIS-APEX spacecraft turned its instruments toward Earth and detected sunlight reflecting off the oceans. Scientists want to know if the same kind of glint could one day point to seas on rocky planets around other stars. The results were published in Nature. The data were gathered from about 10 million miles (16 million kilometers) away, as the spacecraft headed toward Earth for a gravity assist on its way to the near-Earth asteroid Apophis.",
+     "Only a crescent of Earth was lit from the spacecraft's position, which gave a good angle for spotting ocean glints from far away. Project scientist Amy Simon said she was pleasantly surprised by how clear the signal was, given how small Earth looked in the field of view. The signal came from the spacecraft's visible and infrared spectrometer and was confirmed by its cameras. The team made observations in 2025 and plans to repeat them in 2027 and 2029 during different seasons, since vegetation, sea ice and cloud cover change through the year."
+    ],
+    "bigPicture": "Future telescopes studying Earth-like exoplanets would see only tiny points of reflected light, not detailed surfaces. Seeing how Earth looks from far away, and comparing it with close-up images, could help scientists work out what such faint signals might mean. The new data fill gaps in existing models, which may help prepare for NASA's proposed Habitable Worlds Observatory. If that telescope is built, this work could help researchers interpret what it finds, including possible hints of oceans.",
+    "source": "Phys.org",
+    "date": "2026-12-16T16:00:28.000Z",
+    "link": "https://phys.org/news/2026-12-spacecraft-aids-seas-solar-earth.html",
+    "originalTitle": "Spacecraft aids in search for seas beyond our solar system by spotting Earth's ocean glint"
+   },
    {
     "id": "ourworld-1797380364000-8",
     "headline": "NASA's Roman Telescope Blocks Nearly All Light From a Star in Key Test",
@@ -867,35 +932,35 @@
     "date": "2026-12-10T12:52:44.000Z",
     "link": "https://www.sciencedaily.com/releases/2026/12/261209060225.htm",
     "originalTitle": "Astronomers discover the first known “disappearing planet”"
-   },
-   {
-    "id": "ourworld-1796837634000-21",
-    "headline": "Europa Clipper Photographs Earth During Gravity-Assist Flyby on Way to Jupiter",
-    "summary": [
-     "NASA's Europa Clipper spacecraft flew past Earth on Dec. 3 and took pictures of our planet as it went by. The flyby used Earth's gravity to give the spacecraft a boost on its journey toward the Jupiter system.",
-     "One of the images comes from an instrument called E-THEMIS, which recorded dozens of frames that were combined into a single infrared picture. The image shows heat radiation from Earth at two wavelengths, and South America can be seen. A second version of the longer-wavelength image uses red for the warmest areas and blue for the coldest."
-    ],
-    "bigPicture": "Gravity assists like this one let a spacecraft change its path and speed using a planet's pull, which is part of how Europa Clipper is getting toward Jupiter. Looking back at Earth with its instruments may also give the team a chance to see how those tools perform. If the mission goes as planned, its many flybys of Europa could help scientists learn more about whether the moon could support life, though that is a question the mission is meant to investigate rather than one with a known answer.",
-    "source": "NASA",
-    "date": "2026-12-09T17:33:54.000Z",
-    "link": "https://www.nasa.gov/missions/europa-clipper/nasas-europa-clipper-snaps-earth-images-on-way-to-jupiters-icy-moon/",
-    "originalTitle": "NASA’s Europa Clipper Snaps Earth Images on Way to Jupiter’s Icy Moon"
-   },
-   {
-    "id": "ourworld-1796828404000-31",
-    "headline": "Webb telescope spots hints of three possible moons around a young world in Orion",
-    "summary": [
-     "Astronomers using NASA's James Webb Space Telescope have found signs of three possible moons orbiting a young object called STORM 58. It sits in the Orion Nebula, a star nursery about 1,500 light-years away. The object is about eight times as massive as Jupiter. The team reported the finding in The Astrophysical Journal Letters.",
-     "The signs are four small dips in brightness, the kind that appear when something passes in front of a bright object. The dips fit three candidate moons, but dust could also explain them, and more repeat passes are needed to confirm it. STORM 58 may be a free-floating planet, or it may orbit one or more nearby stars."
-    ],
-    "bigPicture": "Nearly 6,500 planets have been confirmed around other stars, yet none has a confirmed moon. This work tests a new approach: watching young, still-glowing planets in star-forming regions, where many can be studied at once. If repeat observations confirm these moons, the method might help astronomers find more moons beyond our solar system. For now, the result is a promising lead rather than a confirmed discovery.",
-    "source": "Phys.org",
-    "date": "2026-12-09T15:00:04.000Z",
-    "link": "https://phys.org/news/2026-12-star-nursery-earth-astronomers-newborn.html",
-    "originalTitle": "In a star nursery close to Earth, astronomers detect signs of three newborn moons"
    }
   ],
   "wellbeing": [
+   {
+    "id": "wellbeing-1797425450000-0",
+    "headline": "Red dragon fruit peel extract makes bread more antioxidant-rich and slower to digest in lab tests",
+    "summary": [
+     "Researchers at the National University of Singapore have found that a natural extract from red dragon fruit peel, a part usually thrown away, can improve bread in laboratory tests. The team, led by Professor Zhou Weibiao, added a purified extract rich in betacyanins, the pigments that give the fruit its color, to wheat bread. They tried several amounts to find what worked best.",
+     "A concentration of 0.75 percent gave the best balance. At that level the dough structure and bread texture improved, the bread showed much greater antioxidant activity, and its starch broke down more slowly in digestion tests. That led to a lower estimated glycemic index. Too much extract made the dough less elastic and hurt bread quality. The team chose betacyanins over the anthocyanins they had studied before because betacyanins dissolve easily in water, stay stable at pH levels common in foods, and may be absorbed more readily by the body. The findings appeared in the journal Food Chemistry."
+    ],
+    "bigPicture": "The bread may have a smaller effect on blood sugar, but this has not yet been confirmed in humans, so it is too early to draw health conclusions. If later studies support the results, everyday foods like bread could offer added nutritional value without people changing how they eat. The work also points to a way of putting discarded farm materials to practical use. The researchers are now looking at whether similar natural extracts could be used in other common foods.",
+    "source": "ScienceDaily",
+    "date": "2026-12-16T12:50:50.000Z",
+    "link": "https://www.sciencedaily.com/releases/2026/12/261214013837.htm",
+    "originalTitle": "Scientists make healthier bread using an ingredient we usually throw away"
+   },
+   {
+    "id": "wellbeing-1797417732000-3",
+    "headline": "Eating less protein may extend life by triggering a body-wide response, researchers propose",
+    "summary": [
+     "Researchers at LSU's Pennington Biomedical Research Center suggest that eating less protein may slow aging through a coordinated response involving the brain, hormones, and body tissues, not just changes inside individual cells. Their ideas appear in a perspective article in the journal Cell Metabolism. The authors argue that shifts in metabolism, blood sugar regulation, energy use, growth, and food preferences may all be parts of one adaptive reaction to limited protein.",
+     "A hormone called FGF21 plays a central role in this picture. It acts on the brain to help organize the body's reaction when protein is scarce. In experimental models, the team found FGF21 was necessary for the effects of protein restriction on lifespan, metabolism, and food preferences. Earlier studies across several species have also found that cutting protein can extend lifespan independently of cutting calories. It is still unclear whether the same lifespan benefit can be achieved in humans."
+    ],
+    "bigPicture": "If the benefits come from a whole-body response, targeting a single cellular process may not reproduce them fully. The researchers say it remains an open question which parts of the response actually extend lifespan. Over time, measures such as responsiveness to FGF21, metabolic changes, or shifts in appetite for protein might help scientists understand why people respond differently, and could possibly support more personalized dietary approaches. For now, this is a proposed framework rather than a proven approach for people.",
+    "source": "ScienceDaily",
+    "date": "2026-12-16T10:42:12.000Z",
+    "link": "https://www.sciencedaily.com/releases/2026/12/261214215244.htm",
+    "originalTitle": "The secret to a longer life may involve less protein, not fewer calories"
+   },
    {
     "id": "wellbeing-1797395100000-0",
     "headline": "Review links eating fish to lower depression risk, but evidence is not firm enough for advice",
@@ -1038,32 +1103,6 @@
     "date": "2026-12-10T12:14:59.000Z",
     "link": "https://www.sciencedaily.com/releases/2026/12/261209235634.htm",
     "originalTitle": "Our obsession with perfect sleep may be what’s keeping us awake"
-   },
-   {
-    "id": "wellbeing-1796818203000-0",
-    "headline": "Teen Salty Snack Habits and Childhood Fruit and Fish Intake Tied to Bowel Disease Risk",
-    "summary": [
-     "A large study published in the journal Gut looked at whether eating habits in later childhood and the teen years relate to inflammatory bowel disease (IBD), which includes Crohn's disease and ulcerative colitis. Researchers combined data from three long-running studies in Norway, Denmark and Sweden, covering 111,999 participants. Food questionnaires were completed twice between ages 7 and 15, and diagnoses were tracked through national patient registries up to 2024. Over follow-up periods of 12 to 17 years, 653 IBD cases were recorded.",
-     "Teenagers who ate a lot of salty snacks, such as potato chips, corn chips and popcorn, had a 32% higher risk of IBD than those who ate fewer, and a 51% higher risk of ulcerative colitis. In contrast, children who ate a lot of fruit had a 34% lower risk of Crohn's disease, and teenagers with high fruit intake had a 64% lower risk. High fish intake in childhood was linked to a 35% lower Crohn's risk, though not in adolescence. Children with high fruit intake also had a 54% higher risk of ulcerative colitis, which the researchers described as unexpected."
-    ],
-    "bigPicture": "The study was observational, so it cannot show that any food directly raises or lowers the risk of IBD. The researchers also could not account for factors such as physical activity or antibiotic use after early childhood, and they looked at single food groups rather than whole diets. They suggest fiber in fruit and healthy fats in fish might play a role, but more research is needed. If other studies confirm the results, encouraging healthy eating in childhood and adolescence could become one possible way to help prevent IBD.",
-    "source": "ScienceDaily",
-    "date": "2026-12-09T12:10:03.000Z",
-    "link": "https://www.sciencedaily.com/releases/2026/12/261208005144.htm",
-    "originalTitle": "Popular salty snacks linked to 32% higher risk of chronic bowel disease"
-   },
-   {
-    "id": "wellbeing-1796791705000-2",
-    "headline": "Chewable fish oil may be absorbed better than standard soft-gel capsules, small study finds",
-    "summary": [
-     "A small clinical trial looked at whether the form of a fish oil supplement changes how much omega-3 the body takes in. It compared a chewable fish oil emulsion with a conventional soft-gel capsule. The study was published in the European Journal of Lipid Science and Technology. Twelve healthy adults each took a single dose containing a combined 1.1 grams of the omega-3s EPA and DHA, once as a chewable and once as a capsule, with a week between the two.",
-     "Overall omega-3 uptake was 25% higher with the chewable, and peak blood levels of EPA and DHA were 50% higher. Participants also reached those peak levels more quickly. An emulsion splits oil into tiny droplets, which may give digestive enzymes more surface to work on and help the body absorb the fats more efficiently. The researchers note the study was small, used only one dose, and involved healthy adults, so more work is needed."
-    ],
-    "bigPicture": "Omega-3s help maintain cell membranes and support normal brain and cardiovascular function, and many people use supplements to get more of them. This study suggests the way a supplement is made could affect how much the body actually absorbs, not just what the label says. It is possible that people could take in more omega-3 without raising the amount of fish oil they consume. However, researchers still need to find out whether better absorption leads to real health benefits over time, and whether other emulsified fish oil products work the same way.",
-    "source": "ScienceDaily",
-    "date": "2026-12-09T04:48:25.000Z",
-    "link": "https://www.sciencedaily.com/releases/2026/12/261208005149.htm",
-    "originalTitle": "Taking fish oil? A simple switch could help you absorb 25% more omega-3s"
    }
   ]
  }
