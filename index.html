@@ -3,23 +3,37 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>The Last 7 Days of Learn...Wow! News</title>
+<title>Learn...Wow! News: Look Back or Look Ahead</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700;9..144,800&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
 :root{
-  --bg:#123166; --card:#1e4990; --line:#4470b8; --ink:#fbf6ea; --soft:#d0dcf3;
-  --brass:#f0c466; --paper:#fbf9f3; --text:#1f2a44; --muted:#6b7488; --rule:#e2dccb;
+  --ink:#fbf6ea; --brass:#f0c466; --paper:#fbf9f3; --text:#1f2a44; --muted:#6b7488; --rule:#e2dccb;
   --serif:'Fraunces',Georgia,serif;
+  /* Last 7 Days = blue */
+  --bg:#123166; --glow:#2a62b8; --card:#1e4990; --line:#4470b8; --accent:#16203a; --chip:#2a62b8;
+}
+body.ahead{ /* What's Next = purple */
+  --bg:#2a1060; --glow:#6d36b8; --card:#4a2196; --line:#8a66cf; --accent:#2a1060; --chip:#6331bd;
 }
 *{box-sizing:border-box}
-html,body{margin:0;background:var(--bg);color:var(--ink);font-family:Inter,system-ui,sans-serif}
-body{background:radial-gradient(1100px 500px at 50% -20%,#2a62b8 0,var(--bg) 65%) no-repeat,var(--bg)}
+html,body{margin:0;color:var(--ink);font-family:Inter,system-ui,sans-serif;background:transparent}
 button{font-family:inherit;cursor:pointer}
-.wrap{max-width:1100px;margin:0 auto;padding:22px 14px 26px}
-h1{font-family:var(--serif);font-weight:700;font-size:clamp(24px,4.2vw,38px);line-height:1.12;margin:0 0 18px;text-align:center;letter-spacing:-.01em}
+.wrap{background:radial-gradient(1100px 500px at 50% -20%,var(--glow) 0,var(--bg) 65%) no-repeat,var(--bg);padding:24px 16px 26px;transition:background .35s}
+.inner{max-width:1100px;margin:0 auto}
+h1{font-family:var(--serif);font-weight:800;font-size:clamp(24px,4.2vw,38px);line-height:1.12;margin:0 0 6px;text-align:center;letter-spacing:-.01em}
 h1 span{color:var(--brass)}
+.sub{text-align:center;color:rgba(251,246,234,.82);font-size:15.5px;margin:0 0 16px;min-height:20px}
+
+/* direction switch */
+.dir{display:flex;justify-content:center;gap:10px;margin:0 auto 16px;max-width:640px}
+.dir button{flex:1;border-radius:999px;border:2px solid rgba(255,255,255,.35);background:rgba(255,255,255,.06);color:var(--ink);
+  padding:12px 14px;font-weight:800;font-size:16px;display:flex;align-items:center;justify-content:center;gap:8px;min-height:50px;transition:.15s}
+.dir button small{display:block;font-weight:600;font-size:12px;opacity:.8}
+.dir button:hover{border-color:var(--brass)}
+.dir button.on{background:var(--brass);color:#16203a;border-color:var(--brass);box-shadow:0 4px 14px rgba(0,0,0,.25)}
+.dir .ic{font-size:22px;line-height:1}
 
 .btns{display:grid;grid-template-columns:repeat(6,1fr);gap:10px}
 @media (max-width:820px){.btns{grid-template-columns:repeat(3,1fr)}}
@@ -33,72 +47,129 @@ h1 span{color:var(--brass)}
 .panel{position:relative;margin-top:14px;background:var(--paper);color:var(--text);border-radius:16px;overflow:hidden;display:none;box-shadow:0 10px 30px rgba(0,0,0,.25)}
 .panel.open{display:block;animation:drop .22s ease-out}
 @keyframes drop{from{opacity:0;transform:translateY(-6px)}to{opacity:1;transform:none}}
-.phead{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px;padding:14px 18px;border-bottom:1px solid var(--rule);background:#f4f0e4}
+.phead{display:flex;flex-direction:column;gap:10px;padding:14px 18px;border-bottom:1px solid var(--rule);background:#f4f0e4}
 .trow{display:flex;align-items:center;justify-content:space-between;gap:10px;width:100%}
+.phead b{font-family:var(--serif);font-size:21px;color:var(--accent)}
+.phead small{color:var(--muted);font-size:13px;display:block;margin-top:2px}
 .ctrls{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
-.play{background:#16203a;color:var(--brass);border:0;border-radius:999px;padding:8px 16px;font-weight:700;font-size:14px;min-height:38px;min-width:96px}
+.play{background:var(--accent);color:var(--brass);border:0;border-radius:999px;padding:8px 16px;font-weight:700;font-size:14px;min-height:38px;min-width:96px}
 .speed{display:flex;background:#e7e1d0;border-radius:999px;padding:3px}
 .speed button{border:0;background:transparent;color:#16203a;border-radius:999px;padding:6px 11px;font-weight:600;font-size:13.5px;min-height:32px}
 .speed button.on{background:#fff;box-shadow:0 1px 3px rgba(0,0,0,.15)}
-.phead b{font-family:var(--serif);font-size:21px;color:#16203a}
-.phead small{color:var(--muted);font-size:13px;display:block;margin-top:2px}
-.close{background:transparent;border:1.5px solid #c9c1ab;color:#16203a;border-radius:999px;padding:7px 14px;font-weight:600;font-size:14px;min-height:36px}
+.ghost{background:transparent;border:1.5px solid #c9c1ab;color:#16203a;border-radius:999px;padding:7px 14px;font-weight:600;font-size:14px;min-height:36px}
 .scroll{height:560px;max-height:70vh;overflow-y:auto;-webkit-overflow-scrolling:touch;padding:4px 18px 10px}
+
+/* Last 7 Days stories */
 .story{padding:18px 0;border-bottom:1px solid var(--rule);display:grid;grid-template-columns:1fr auto;gap:14px;align-items:start}
+.story:last-of-type{border-bottom:0}
 .side{position:sticky;top:8px}
-.wim{background:#16203a;color:var(--brass);border:0;border-radius:14px;padding:10px 10px;font-weight:700;font-size:13.5px;line-height:1.2;width:96px;display:flex;flex-direction:column;align-items:center;gap:4px}
+.wim{background:var(--accent);color:var(--brass);border:0;border-radius:14px;padding:10px;font-weight:700;font-size:13.5px;line-height:1.2;width:96px;display:flex;flex-direction:column;align-items:center;gap:4px}
 .wim span{font-size:20px}
 @media (min-width:700px){.wim{width:120px;font-size:14.5px}}
+.when{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#8a6a1f;background:#f6e7bf;border-radius:999px;padding:4px 10px;margin-bottom:8px}
+.story h3,.card h3{font-family:var(--serif);font-weight:700;font-size:20px;line-height:1.28;margin:0 0 8px;color:var(--accent)}
+.story p,.card p{margin:0 0 10px;font-size:16px;line-height:1.6}
+.card strong{color:#3d1a80}
+.src{font-size:12.5px;color:var(--muted);margin:2px 0 10px}
+.src a{color:var(--muted)}
+
+/* What's Next timeline */
+.tl{position:relative;padding:14px 0 0 26px}
+.tl:before{content:"";position:absolute;left:8px;top:20px;bottom:0;width:4px;border-radius:4px;background:linear-gradient(180deg,#f2c35a 0%,#f2c35a 20%,#c2a9ea 60%,#6b5592 100%)}
+.band{position:relative;margin:6px 0 12px}
+.band .dot{position:absolute;left:-26px;top:1px;width:20px;height:20px;border-radius:50%;border:4px solid var(--paper)}
+.band h2{margin:0;font:800 13px Inter,Arial,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#5b2a9e}
+.card{background:#fff;border:1px solid #e9e1f6;border-radius:16px;padding:16px 16px 12px;margin:0 0 16px;box-shadow:0 4px 14px rgba(42,16,96,.08)}
+.meta{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-bottom:8px}
+.badge{font:800 11px Inter,Arial,sans-serif;letter-spacing:.06em;text-transform:uppercase;padding:4px 9px;border-radius:999px}
+.b-Confirmed{background:#d6f5e2;color:#0f6b3a}
+.b-Likely{background:#fff0c9;color:#7a5600}
+.b-Expert{background:#e7e3fb;color:#4b3b9c}
+.meta .w2{font:700 13px Inter,Arial,sans-serif;color:var(--muted)}
+.foot{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px;margin-top:6px}
+.why{background:var(--accent);color:var(--brass);border:0;border-radius:999px;padding:8px 14px;font-weight:800;font-size:13px}
+.note{font-size:11.5px;color:#8a93a8;font-style:italic;margin-top:6px}
+
 .endnote{text-align:center;color:var(--muted);font-size:13.5px;padding:18px 0 30px}
-.pop{position:absolute;left:0;right:0;bottom:0;background:rgba(18,49,102,.55);display:none;align-items:center;justify-content:center;padding:16px}
+.empty{padding:28px 4px;text-align:center;color:var(--muted);font-size:16px;line-height:1.5}
+
+/* Why It Matters window */
+.pop{position:absolute;left:0;right:0;bottom:0;background:rgba(18,20,50,.55);display:none;align-items:center;justify-content:center;padding:16px;z-index:5}
 .pop.open{display:flex;animation:drop .2s ease-out}
 .popcard{background:#fff;border-radius:16px;max-width:620px;width:100%;max-height:100%;overflow:auto;padding:20px;border-top:6px solid var(--brass);box-shadow:0 12px 30px rgba(0,0,0,.3)}
-.popcard .lbl{font-size:12.5px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#2a62b8;margin-bottom:6px}
-.popcard h4{font-family:var(--serif);font-size:19px;line-height:1.3;margin:0 0 10px;color:#16203a}
-.popcard p{font-size:16px;line-height:1.6;margin:0 0 16px}
-.popcard button{background:var(--brass);color:#16203a;border:0;border-radius:999px;padding:11px 22px;font-weight:700;font-size:15px;min-height:42px}
-.story:last-child{border-bottom:0}
-.when{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#8a6a1f;background:#f6e7bf;border-radius:999px;padding:4px 10px;margin-bottom:8px}
-.story h3{font-family:var(--serif);font-weight:600;font-size:20px;line-height:1.28;margin:0 0 8px;color:#16203a}
-.story p{margin:0 0 10px;font-size:16px;line-height:1.6}
-.src{font-size:12.5px;color:var(--muted);margin:2px 0 10px}
-.empty{padding:28px 4px;text-align:center;color:var(--muted);font-size:16px;line-height:1.5}
+.popcard .lbl{font-size:12.5px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--chip);margin-bottom:6px}
+.popcard h4{font-family:var(--serif);font-size:19px;line-height:1.3;margin:0 0 10px;color:var(--accent)}
+.popcard p{font-size:16px;line-height:1.6;margin:0 0 14px}
+.popcard strong{color:#3d1a80}
+.terms{background:#f3f0fa;border-radius:14px;padding:12px 14px;margin:6px 0 16px}
+.terms h5{margin:0 0 6px;font:800 13px Inter,Arial,sans-serif;color:#3d1a80;text-transform:uppercase;letter-spacing:.08em}
+.terms div{font-size:15px;line-height:1.55;margin:4px 0}
+.popcard .pc{background:var(--brass);color:#16203a;border:0;border-radius:999px;padding:11px 22px;font-weight:700;font-size:15px;min-height:42px}
+@media (max-width:520px){.dir button{font-size:14.5px;padding:10px 8px}.dir button small{display:none}.scroll{padding:4px 12px 10px}}
 </style>
 </head>
 <body>
-<div class="wrap">
-  <h1>The Last 7 Days of <span>Learn...Wow!</span> News</h1>
+<div class="wrap" id="wrap"><div class="inner">
+  <h1><span>Learn...Wow!</span> News: Look Back or Look Ahead</h1>
+  <p class="sub" id="sub"></p>
+  <div class="dir" id="dir">
+    <button data-d="past" class="on"><span class="ic">🕰️</span><span>The Last 7 Days<small>What you missed</small></span></button>
+    <button data-d="ahead"><span class="ic">🔭</span><span>What's Next<small>This month to 5 years out</small></span></button>
+  </div>
   <div class="btns" id="btns"></div>
   <div class="panel" id="panel">
     <div class="phead">
-      <div class="trow"><div><b id="ptitle"></b><small id="psub"></small></div><button class="close" id="close">Close</button></div>
+      <div class="trow"><div><b id="ptitle"></b><small id="psub"></small></div><button class="ghost" id="close">✕ Close</button></div>
       <div class="ctrls">
         <button class="play" id="play">⏸ Pause</button>
         <div class="speed" id="speed"><button data-s="slow" class="on">Slow</button><button data-s="medium">Medium</button><button data-s="fast">Fast</button></div>
+        <button class="ghost" id="top">⤒ Back to Start</button>
       </div>
     </div>
     <div class="scroll" id="list"></div>
     <div class="pop" id="pop"><div class="popcard">
       <div class="lbl">💡 Why It Matters</div>
       <h4 id="popH"></h4>
-      <p id="popP"></p>
-      <button id="popClose">Close &amp; keep scrolling</button>
+      <div id="popB"></div>
+      <button class="pc" id="popClose">Close &amp; keep scrolling</button>
     </div></div>
   </div>
-</div>
+</div></div>
 
 <script>
+// Where each direction's news comes from (both refresh on their own schedules)
+const SOURCES = {
+  past:  "news.json",                                   // daily, this repo
+  ahead: "https://learnwow-ahead.vercel.app/ahead.json" // weekly, learnwow-ahead repo
+};
 const CATS = [
-  { id: "science", name: "Science", ic: "🔬" },
-  { id: "medical", name: "Medical", ic: "🩺" },
-  { id: "technology", name: "Technology", ic: "💻" },
-  { id: "ai", name: "AI", ic: "🤖" },
-  { id: "ourworld", name: "Our World", ic: "🌍" },
-  { id: "wellbeing", name: "Well-Being", ic: "🌿" }
+  { id: "science", name: "Science", ic: "🔬", past: "science", ahead: "science" },
+  { id: "medical", name: "Medical", ic: "🩺", past: "medical", ahead: "medical" },
+  { id: "technology", name: "Technology", ic: "💻", past: "technology", ahead: "technology" },
+  { id: "ai", name: "AI", ic: "🤖", past: "ai", ahead: "ai" },
+  { id: "ourworld", name: "Our World", ic: "🌍", past: "ourworld", ahead: "world" },
+  { id: "wellbeing", name: "Well-Being", ic: "🌿", past: "wellbeing", ahead: "wellbeing" }
 ];
-let DATA = null, current = null;
+const SUBS = {
+  past: "Pick a topic to catch up on the last 7 days, newest first.",
+  ahead: "Pick a topic, then scroll from this month into the next 5 years."
+};
+const BANDS = ["This Month","Next 3 Months","Next 6 Months","6 to 12 Months","1 to 2 Years","2 to 5 Years"];
+const OLD_BANDS = { "Next Year": "6 to 12 Months", "2 to 3 Years": "2 to 5 Years", "3 to 5 Years": "2 to 5 Years" }; // older saved news
+const DOTS = ["#f2c35a","#f2c35a","#e3c47c","#c9b4ec","#a68fd2","#7e68aa"];
+
+const DATA = { past: null, ahead: null };
+let dir = "past", current = null, SHOWN = [];
 const $ = (id) => document.getElementById(id);
-const esc = (s) => String(s || "").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+const esc = (s) => String(s || "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+const rich = (s) => esc(s).replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>");
+const paras = (s) => String(s || "").split(/\n\s*\n/).filter(Boolean).map((p) => "<p>" + rich(p.trim()) + "</p>").join("");
+
+function load(d) {
+  if (DATA[d]) return Promise.resolve(DATA[d]);
+  return fetch(SOURCES[d] + "?v=" + Date.now()).then((r) => r.json()).then((j) => (DATA[d] = j))
+    .catch(() => (DATA[d] = { categories: {} }));
+}
 
 function dayLabel(iso) {
   const d = new Date(iso), t = new Date();
@@ -111,23 +182,31 @@ function dayLabel(iso) {
 const shortDate = (iso) => new Date(iso).toLocaleDateString("en-US", { month: "short", day: "numeric", year: "numeric" });
 
 function sendHeight() {
-  // measure the content itself (not the frame), so the box shrinks back when a window closes
-  const h = Math.ceil(document.querySelector(".wrap").getBoundingClientRect().height);
-  try { parent.postMessage({ lwNewsHeight: h }, "*"); } catch (e) {}
+  setTimeout(() => {
+    const h = Math.ceil($("wrap").getBoundingClientRect().height);
+    try { parent.postMessage({ type: "learnwow-news-height", height: h }, "*"); } catch (e) {}
+  }, 60);
 }
 
-function render() {
-  const cat = CATS.find((c) => c.id === current);
-  const panel = $("panel");
-  document.querySelectorAll(".btn").forEach((b) => b.classList.toggle("on", b.dataset.id === current));
-  if (!cat) { panel.classList.remove("open"); sendHeight(); return; }
-  $("ptitle").textContent = cat.ic + " " + cat.name;
+function setDir(d) {
+  dir = d;
+  document.body.classList.toggle("ahead", d === "ahead");
+  document.querySelectorAll("#dir button").forEach((b) => b.classList.toggle("on", b.dataset.d === d));
+  $("sub").textContent = SUBS[d];
+  load(d).then(() => { if (current) render(); });
+  if (current) render(); else sendHeight();
+}
+
+function renderPast(cat) {
   const cutoff = Date.now() - 7 * 864e5;
-  const stories = ((DATA && DATA.categories && DATA.categories[cat.id]) || [])
+  const stories = ((DATA.past && DATA.past.categories && DATA.past.categories[cat.past]) || [])
     .filter((s) => Date.parse(s.date) >= cutoff)
     .sort((a, b) => Date.parse(b.date) - Date.parse(a.date));
+  SHOWN = stories.map((s) => ({ title: s.headline, body: "<p>" + esc(s.bigPicture) + "</p>" }));
+  $("ptitle").textContent = cat.ic + " " + cat.name + ": The Last 7 Days";
   $("psub").textContent = stories.length ? stories.length + " highlights · newest first" : "";
-  $("list").innerHTML = stories.length ? stories.map((s, i) => `
+  if (!DATA.past) return '<div class="empty">Loading the latest news…</div>';
+  return stories.length ? stories.map((s, i) => `
     <article class="story">
       <div>
         <span class="when">${esc(dayLabel(s.date))}</span>
@@ -138,10 +217,48 @@ function render() {
       <div class="side">${s.bigPicture ? `<button class="wim" data-i="${i}"><span>💡</span>Why It Matters</button>` : ""}</div>
     </article>`).join("") + `<div class="endnote">That's the last 7 days. Starting again from the top…</div>`
     : `<div class="empty">This week's ${esc(cat.name)} highlights are on the way.<br>Check back soon.</div>`;
-  SHOWN = stories;
-  $("list").scrollTop = 0; pos = 0; holdUntil = performance.now() + 1500;
+}
+
+function renderAhead(cat) {
+  const block = DATA.ahead && DATA.ahead.categories && DATA.ahead.categories[cat.ahead];
+  const checked = (block && block.checked) || (DATA.ahead && DATA.ahead.checked) || "";
+  $("ptitle").textContent = cat.ic + " " + cat.name + ": What's Next";
+  $("psub").textContent = checked ? "Last checked " + checked + " · plans can change" : "";
+  if (!DATA.ahead) return '<div class="empty">Loading what\'s ahead…</div>';
+  if (!block || !block.items || !block.items.length) { SHOWN = []; return '<div class="empty">The first look ahead for this topic is being researched.<br>Check back soon.</div>'; }
+  SHOWN = block.items.map((it) => {
+    let body = paras(it.why || "More details coming soon.");
+    if (it.terms && it.terms.length) body += '<div class="terms"><h5>Words to Know</h5>' + it.terms.map((t) => "<div><strong>" + esc(t.term) + ":</strong> " + esc(t.meaning) + "</div>").join("") + "</div>";
+    return { title: it.title, body };
+  });
+  let html = '<div class="tl">';
+  BANDS.forEach((band, bi) => {
+    const items = block.items.filter((it) => (OLD_BANDS[it.band] || it.band) === band);
+    if (!items.length) return;
+    html += `<div class="band"><span class="dot" style="background:${DOTS[bi]}"></span><h2>${esc(band)}</h2></div>`;
+    items.forEach((it) => {
+      const idx = block.items.indexOf(it);
+      const bcls = it.sure === "Expert Forecast" ? "b-Expert" : "b-" + esc(it.sure);
+      html += `<div class="card">
+        <div class="meta"><span class="badge ${bcls}">${esc(it.sure)}</span><span class="w2">${esc(it.when)}</span></div>
+        <h3>${esc(it.title)}</h3>${paras(it.summary)}
+        <div class="foot"><span class="src">Source: ${it.url ? `<a href="${esc(it.url)}" target="_blank" rel="noopener">${esc(it.source)}</a>` : esc(it.source)}</span>
+        <button class="why" data-i="${idx}">💡 Why It Matters</button></div>
+        <div class="note">Plans can change.${checked ? " Last checked " + esc(checked) + "." : ""}</div>
+      </div>`;
+    });
+  });
+  return html + `</div><div class="endnote">That's the view 5 years out. Back to the start in a moment…</div>`;
+}
+
+function render() {
+  const cat = CATS.find((c) => c.id === current);
+  document.querySelectorAll(".btn").forEach((b) => b.classList.toggle("on", b.dataset.id === current));
+  if (!cat) { $("panel").classList.remove("open"); sendHeight(); return; }
+  $("list").innerHTML = dir === "past" ? renderPast(cat) : renderAhead(cat);
+  list.scrollTop = 0; pos = 0; holdUntil = performance.now() + 2000;
   closePop();
-  panel.classList.add("open");
+  $("panel").classList.add("open");
   sendHeight();
 }
 
@@ -151,20 +268,21 @@ $("btns").addEventListener("click", (e) => {
   current = current === b.dataset.id ? null : b.dataset.id;
   render();
 });
+$("dir").addEventListener("click", (e) => { const b = e.target.closest("button"); if (b && b.dataset.d !== dir) setDir(b.dataset.d); });
 $("close").addEventListener("click", () => { current = null; render(); });
+$("top").addEventListener("click", () => { list.scrollTop = 0; pos = 0; holdUntil = performance.now() + 2000; });
+
 // ---- slow auto-scroll ----
 const SPEEDS = { slow: 16, medium: 30, fast: 52 }; // pixels per second
-let SHOWN = [], speed = "slow", userPaused = false, popOpen = false, touching = false;
+let speed = "slow", userPaused = false, popOpen = false, touching = false;
 let pos = 0, last = 0, holdUntil = 0;
 if (window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches) userPaused = true;
 const list = $("list");
-
 function setPlayLabel() { $("play").textContent = userPaused ? "▶ Play" : "⏸ Pause"; }
 function tick(t) {
   const dt = last ? Math.min(t - last, 100) / 1000 : 0; last = t;
-  const running = current && !userPaused && !popOpen && !touching && t > holdUntil;
-  if (running) {
-    if (Math.abs(list.scrollTop - pos) > 3) pos = list.scrollTop; // user moved it
+  if (current && !userPaused && !popOpen && !touching && t > holdUntil) {
+    if (Math.abs(list.scrollTop - pos) > 3) pos = list.scrollTop;
     pos += SPEEDS[speed] * dt;
     const max = list.scrollHeight - list.clientHeight;
     if (max > 0 && pos >= max) { pos = max; list.scrollTop = max; holdUntil = t + 3000; setTimeout(() => { if (current) { list.scrollTop = 0; pos = 0; holdUntil = performance.now() + 2000; } }, 3000); }
@@ -173,33 +291,33 @@ function tick(t) {
   requestAnimationFrame(tick);
 }
 requestAnimationFrame(tick);
-
 $("play").addEventListener("click", () => { userPaused = !userPaused; pos = list.scrollTop; setPlayLabel(); });
 $("speed").addEventListener("click", (e) => {
   const b = e.target.closest("button"); if (!b) return;
   speed = b.dataset.s;
   document.querySelectorAll("#speed button").forEach((x) => x.classList.toggle("on", x === b));
 });
-// holding a finger on the list pauses; it picks back up 2 seconds after letting go
 list.addEventListener("touchstart", () => { touching = true; }, { passive: true });
 list.addEventListener("touchend", () => { setTimeout(() => { touching = false; pos = list.scrollTop; }, 2000); }, { passive: true });
 list.addEventListener("wheel", () => { pos = list.scrollTop; holdUntil = performance.now() + 2000; }, { passive: true });
 
+// ---- Why It Matters ----
 function openPop(s) {
-  $("popH").textContent = s.headline; $("popP").textContent = s.bigPicture;
-  $("pop").style.top = $("list").offsetTop + "px";
+  $("popH").textContent = s.title; $("popB").innerHTML = s.body;
+  $("pop").style.top = list.offsetTop + "px";
   $("pop").classList.add("open"); popOpen = true;
 }
 function closePop() { $("pop").classList.remove("open"); popOpen = false; pos = list.scrollTop; holdUntil = performance.now() + 800; }
 list.addEventListener("click", (e) => {
-  const b = e.target.closest(".wim"); if (!b) return;
+  const b = e.target.closest(".wim,.why"); if (!b) return;
   const s = SHOWN[+b.dataset.i]; if (s) openPop(s);
 });
 $("popClose").addEventListener("click", closePop);
 $("pop").addEventListener("click", (e) => { if (e.target.id === "pop") closePop(); });
 setPlayLabel();
 
-fetch("news.json?v=" + Date.now()).then((r) => r.json()).then((d) => { DATA = d; if (current) render(); }).catch(() => { DATA = { categories: {} }; });
+setDir("past");
+load("ahead"); // warm up the other direction so switching is instant
 window.addEventListener("load", sendHeight);
 window.addEventListener("resize", sendHeight);
 </script>
