@@ -1,7 +1,33 @@
 {
- "updated": "2026-12-16T19:52:12.007Z",
+ "updated": "2026-12-17T16:25:10.480Z",
  "categories": {
   "science": [
+   {
+    "id": "science-1797486658000-34",
+    "headline": "Researchers guide bacteria to grow strong, flexible, biodegradable sheets that could replace some plastics",
+    "summary": [
+     "Scientists at Rice University and the University of Houston have found a way to steer bacteria into growing a tough material that could one day stand in for conventional plastics. The sheets are made of cellulose, which the bacteria produce as a network of very fine fibers. Normally those fibers grow in random directions, which limits how strong the material can be. The team built a rotating bioreactor that controls the movement of fluid, which guides the bacteria and lines up the fibers as they grow.",
+     "The aligned sheets reached a tensile strength of up to 436 megapascals, which the researchers say rivals some metals. Tensile strength measures how much pulling stress a material can take before it breaks. The sheets are also flexible, foldable and transparent. Adding extremely thin sheets of boron nitride during growth raised the strength to about 553 megapascals, nearly 27% above the strongest plain cellulose sheets. This hybrid also shed heat three times as fast as the control samples. The work was published in Nature Communications and the team calls the method dynamic biosynthesis."
+    ],
+    "bigPicture": "Many conventional plastics break down into microplastics, and some can release substances such as BPA and phthalates, so there is interest in renewable, biodegradable alternatives. Because this method aligns the fibers and adds other materials in a single step, it might be adapted to grow materials with different properties for different uses. The researchers see possible uses in packaging, textiles, electronics and energy storage. That would depend on whether the technique can be adopted at industrial scale, which has not yet been shown.",
+    "source": "ScienceDaily",
+    "date": "2026-12-17T05:50:58.000Z",
+    "link": "https://www.sciencedaily.com/releases/2026/12/261216061907.htm",
+    "originalTitle": "Goodbye plastic? Scientists grow a supermaterial that rivals metal in strength"
+   },
+   {
+    "id": "science-1797473071000-37",
+    "headline": "Cave Walls Can Preserve Human DNA for Thousands of Years, Study Finds",
+    "summary": [
+     "Researchers report the first evidence that human DNA can survive on cave walls for thousands of years. The work was done by the First Art project, led by scientists from Spain and Portugal, with partners in the UK, China and Germany and with the Max Planck Institute for Evolutionary Anthropology. The team tested 54 samples from 24 rock art panels in 11 caves, including painted and unpainted wall fragments, sediments, bones and an ancient pigment-spraying tool. Five samples held authentic ancient human mitochondrial DNA, a type of DNA found in the energy-producing parts of cells.",
+     "Some of the DNA came from a pigment-covered mineral crust in Escoural Cave in Portugal. Surprisingly, other DNA came from unpainted rock in Escoural and in Covarón Cave in northern Spain, samples that had been collected only as comparison controls. In two samples, human DNA appeared with no detectable DNA from other animals, which suggests people left it directly, perhaps through saliva or other bodily fluids. Three samples held a mix of human and animal DNA, which may have arrived through water or sediment. Of the five, three were mostly female, one mostly male, and one could not be determined. The two Covarón samples were linked to Western hunter-gatherers, a population that lived in parts of Europe before farming became widespread. A bird-bone airbrush from Altamira Cave gave no ancient human DNA, probably because of heavy modern contamination and a very small sample."
+    ],
+    "bigPicture": "The researchers say this finding could give archaeologists a way to study prehistoric people without disturbing buried deposits. If enough DNA survives, cave surfaces might one day show the sex and ancestry of ancient visitors and which parts of a cave they explored. The team stresses that the DNA cannot be directly tied to making the art, so the identity of the artists remains an open question. Even so, the study suggests new questions about how people used caves long ago.",
+    "source": "ScienceDaily",
+    "date": "2026-12-17T02:04:31.000Z",
+    "link": "https://www.sciencedaily.com/releases/2026/12/261213004702.htm",
+    "originalTitle": "Ancient cave walls have been hiding human DNA for thousands of years"
+   },
    {
     "id": "science-1797424712000-30",
     "headline": "Crystals in an Ancient Bone Show Skilled Toolmaking in China During an Ice Age",
@@ -174,6 +200,32 @@
   ],
   "medical": [
    {
+    "id": "medical-1797524411000-0",
+    "headline": "Soil Microbe Yields New Antibiotic Candidate That Targets Tuberculosis Bacteria",
+    "summary": [
+     "Researchers at McMaster University in Canada have found a new antibiotic candidate that selectively targets mycobacteria, the group of bacteria behind tuberculosis and other serious infections. They named it saskemycin, after the Saskatchewan farmer's field where the soil sample containing the producing bacterium was collected. The team describes it as a completely new type of molecule that attacks bacteria in a way no existing antibiotic does. The work was published in the journal Nature.",
+     "Saskemycin was extremely potent against Mycobacterium tuberculosis and related bacteria. It did not affect E. coli or Staphylococcus, and it did not harm human cells. A summary of the study says it works by binding a pocket in the bacterial ribosome and blocking protein production. It cleared mycobacteria from cultured human cells with no detectable toxicity to those cells. A modified version also acted against other bacteria. The discovery took more than a dozen years. It involved screening more than 4,000 extracts from a library of over 10,000 environmental microbes against the slow-growing TB bacterium, in collaboration with a team at the Broad Institute of MIT and Harvard."
+    ],
+    "bigPicture": "Tuberculosis is still described as the deadliest bacterial disease in the world. The World Health Organization estimates that about one in four people globally carry a latent, symptom-free infection. Drug-resistant forms of the disease threaten current treatments, so a drug that works in a new way could be valuable. Saskemycin is still an early drug candidate, and the article does not report any testing in people. If further research goes well, it could become a starting point for more effective TB treatments, and the modified version's activity against other bacteria hints that the discovery might have uses beyond mycobacteria.",
+    "source": "Medical Xpress",
+    "date": "2026-12-17T16:20:11.000Z",
+    "link": "https://medicalxpress.com/news/2026-12-tb-antibiotic-mycobacteria-die.html",
+    "originalTitle": "New TB antibiotic 'just has to look at mycobacteria and they die'"
+   },
+   {
+    "id": "medical-1797505201000-25",
+    "headline": "Adding a fourth drug helps delay myeloma progression in newly diagnosed patients, trial finds",
+    "summary": [
+     "Researchers at Sylvester Comprehensive Cancer Center, part of the University of Miami Miller School of Medicine, tested whether adding a fourth drug to a standard three-drug treatment could help people with newly diagnosed multiple myeloma. The ADVANCE trial enrolled 288 patients. It compared carfilzomib, lenalidomide and dexamethasone with the same combination plus daratumumab, an antibody that targets myeloma cells. The results were published in JAMA Oncology.",
+     "Among patients who received four drugs, 54.7% had no detectable cancer cells on a highly sensitive test (called MRD negativity) and also showed a very good partial response or better. In the three-drug group, the figure was 27.9%. The four-drug group also had a 65% lower relative hazard of disease progression or death during follow-up, which had a median potential length of 26.7 months. The study found no new safety signals, though severe drops in infection-fighting white blood cells were more common with four drugs. Stopping treatment because of side effects was similar in both groups."
+    ],
+    "bigPicture": "Multiple myeloma often returns even after treatment works, so finding ways to suppress it more deeply and keep it away longer is an important goal. These results suggest that a four-drug approach could help more patients reach that point, and that sensitive testing might help tailor treatment to each person's response. But the researchers say longer follow-up is needed to confirm the progression-free benefit, and it is not yet known whether the treatment improves overall survival. MRD negativity also does not necessarily mean a patient is cured.",
+    "source": "Medical Xpress",
+    "date": "2026-12-17T11:00:01.000Z",
+    "link": "https://medicalxpress.com/news/2026-12-drug-treatment-myeloma-death-clinical.html",
+    "originalTitle": "Four-drug treatment reduces risk of myeloma progression or death, clinical trial finds"
+   },
+   {
     "id": "medical-1797436845000-25",
     "headline": "New Cell Therapy Uses Dendritic Cells to Help Immune System Attack Solid Tumors in Mice",
     "summary": [
@@ -341,48 +393,35 @@
     "date": "2026-12-10T20:20:10.000Z",
     "link": "https://medicalxpress.com/news/2026-12-drug-brain-tumors-her2-patients.html",
     "originalTitle": "Drug works against brain tumors in HER2-low patients"
-   },
-   {
-    "id": "medical-1796908041000-35",
-    "headline": "Experimental Drug Overloads Cancer Cells With Sugar Breakdown While Blocking Fat Use",
-    "summary": [
-     "Researchers led by a team at The University of Texas at Austin have developed an experimental drug that attacks cancer cells' energy supply in two ways at once. It pushes the cells to break down far more sugar than usual, and it also blocks their ability to get energy from fat. The work was published in the journal Nature Chemical Biology.",
-     "The drug has two parts. One part, called XJ-4-85, acts on an enzyme named PFKL and speeds up the breakdown of sugar. After it binds, it releases a second compound that interferes with an enzyme called CPT2, which normally helps cells draw energy from fatty acids. The researchers say this creates severe metabolic stress that many cancer cells cannot survive."
-    ],
-    "bigPicture": "The research is still at an early stage, and much more laboratory testing is needed before the drug could be tested in people. The team also sees the work as a model for a wider group of medicines, which they call electrophile-drug conjugates. These would pair a targeted chemical interaction with a therapeutic compound. They describe the approach as a smaller, easier-to-make counterpart to antibody-drug conjugates, one that might reach targets inside cells. One of the researchers suggested it could prove useful for other diseases beyond cancer, though that remains a possibility rather than a result.",
-    "source": "ScienceDaily",
-    "date": "2026-12-10T13:07:21.000Z",
-    "link": "https://www.sciencedaily.com/releases/2026/12/261209060300.htm",
-    "originalTitle": "Scientists discover a way to kill cancer cells by making them consume more sugar"
-   },
-   {
-    "id": "medical-1796854208000-17",
-    "headline": "Five years of statins in middle age linked to heart benefits 30 years later",
-    "summary": [
-     "A long-term follow-up of the West of Scotland Coronary Prevention Study (WOSCOPS), led by the University of Glasgow and published in JAMA, suggests that a few years of preventive statin treatment can protect the heart for decades. The original trial began in 1989-1991 and enrolled 6,595 middle-aged men in western Scotland who had high cholesterol but had not had a heart attack. Half were given a statin for about five years and half were given a placebo.",
-     "Thirty years on, the researchers used routine National Health Service records to track hospital admissions and deaths for more than 99% of participants. Men who had been assigned to statins, who averaged 55 years old when they joined, had a 16% lower rate of cardiovascular death and fewer hospitalizations for cardiovascular causes than those given the placebo. This held even though most people in the placebo group were prescribed statins after the trial ended."
-    ],
-    "bigPicture": "These findings suggest that a relatively short period of cholesterol-lowering treatment may shape heart disease risk for the rest of a person's life. The researchers say the lack of long-term safety concerns could support wider use of statins for prevention, noting that statin uptake in many populations is still too low for their full benefits to be realized. The study involved only middle-aged men, so it does not directly tell us about other groups. Anyone wondering whether statins are right for them should talk with their doctor.",
-    "source": "Medical Xpress",
-    "date": "2026-12-09T22:10:08.000Z",
-    "link": "https://medicalxpress.com/news/2026-12-statins-middle-age-health-benefits.html",
-    "originalTitle": "Taking preventive statins in middle age offers health benefits for up to 30 years, follow-up study finds"
-   },
-   {
-    "id": "medical-1796850001000-27",
-    "headline": "Spinal cord stimulation lets 47 people with paralysis voluntarily move their legs",
-    "summary": [
-     "Researchers at Kessler Foundation reported that electrical stimulation of the spinal cord, delivered through surgically implanted electrodes, allowed all 47 participants with motor-complete spinal cord injury to move their legs on purpose. The results appeared in the journal PNAS and came from the largest study of its kind. The participants varied widely: they were 20 to 61 years old, had injuries at levels from C3 to T5, and were anywhere from 0.5 to 38 years past their injury. The stimulation was too weak to cause movement by itself, so the participants were the ones starting each movement.",
-     "Voluntary movement with spinal stimulation had been shown before. What stands out here is how consistently it worked across such different people. A second paper, in Neurotrauma Reports, described a 35-year-old man who moved his legs on command 13 years after his injury using electrodes placed on the skin, with no surgery. The researchers noted that his movement was smooth and controlled, and it appeared quickly, even without training."
-    ],
-    "bigPicture": "For a long time, a diagnosis of motor-complete injury has often been taken to mean that voluntary movement below the injury is not possible. These results suggest that some nerve pathways may stay usable even after such injuries, which could change how researchers think about paralysis. They may also encourage further study of both implanted and noninvasive stimulation as tools for rehabilitation. However, the researchers stress that more work is needed to learn whether stimulation-enabled movement can lead to lasting functional improvements, greater independence or wider clinical use.",
-    "source": "Medical Xpress",
-    "date": "2026-12-09T21:00:01.000Z",
-    "link": "https://medicalxpress.com/news/2026-12-spinal-cord-people-paralysis-legs.html",
-    "originalTitle": "Spinal cord stimulation helps people with paralysis move their legs on command"
    }
   ],
   "technology": [
+   {
+    "id": "technology-1797523213000-2",
+    "headline": "Portable Mars-inspired wind turbine could bring power to disaster zones",
+    "summary": [
+     "Researchers Victor Mendoza and Hans Bernhoff at Uppsala University are developing a wind turbine that fits in a box. It is meant to be set up quickly, without a crane or specialized tools. The idea began when the space sector asked Bernhoff for project ideas, which led the team to think about wind power on Mars. Mars has strong gusts, but its thin atmosphere means a conventional turbine would produce almost no power there, so the team turned to inflatable blades.",
+     "Advisers told the researchers that a market on Mars is likely a couple of decades away, but the technology could be useful on Earth now. The full-size design aims for 4 kilowatts and weighs about 70 kilograms. Mendoza says that is roughly 10 times lighter than a conventional turbine with the same output. It is also built for winds of around 6 meters per second, about half what conventional turbines need. Unlike diesel generators, it needs no fuel, and it can run alone or alongside solar panels or a generator. A 500-watt demonstrator is expected in early 2027, and a full-scale prototype is scheduled for the end of 2027. The researchers have founded a company called Red Winds to bring it to market."
+    ],
+    "bigPicture": "After an earthquake or other disaster, roads can be cut off and fuel can be hard to deliver. A light, fuel-free power source that arrives in a box could help keep services such as health care, communications, water and sanitation running. If the demonstrator and prototype work as hoped, the turbine might also serve places beyond the reach of the power grid. Mendoza hopes it will become an established power source for supporting life in extreme environments, though that depends on the testing still to come.",
+    "source": "Tech Xplore",
+    "date": "2026-12-17T16:00:13.000Z",
+    "link": "https://techxplore.com/news/2026-12-mars-turbine-aims-power-disaster.html",
+    "originalTitle": "Mars wind turbine aims to power disaster zones"
+   },
+   {
+    "id": "technology-1797519606000-7",
+    "headline": "Quantum Signals Share Ordinary Internet Fibers in Chicago Demonstration",
+    "summary": [
+     "At the Supercomputing 2026 conference in Chicago in November 2026, researchers showed that quantum signals can travel through the same optical fibers that carry everyday internet traffic. A team led by Professor Prem Kumar and researcher Gina Talcott of Northwestern University, working with the networking company Ciena, sent pairs of entangled photons across about 35 kilometers (22 miles) of existing fiber. Entanglement links the properties of two particles, even when they are far apart. One photon from each pair went toward Evanston, and its partner went toward the conference venue, McCormick Place.",
+     "The trick was to give each kind of signal its own wavelength of light, using a method called dense wavelength division multiplexing. Quantum signals are faint and can be drowned out by the stronger light carrying regular data, so they have often needed dedicated fibers. The team kept the two signals in different bands, but still needed careful filtering, synchronized measurements across three sites, and corrections for changes to the light along the way. A separate demonstration by the Poznań Supercomputing and Networking Center showed quantum key distribution, a way to create secret encryption keys, using the same fibers as regular internet traffic."
+    ],
+    "bigPicture": "If quantum and conventional signals can share cables, building a quantum internet might not require a whole new network, which could lower costs. The article says a quantum internet would not replace today's internet but would do different jobs. Possible uses include extra protection for especially sensitive messages, linked sensors that measure changes in groundwater or melting ice, and connected quantum computers that might help with molecule and material simulations. Challenges remain, including keeping fragile quantum information intact over longer distances and limiting interference.",
+    "source": "Tech Xplore",
+    "date": "2026-12-17T15:00:06.000Z",
+    "link": "https://techxplore.com/news/2026-12-quantum-internet.html",
+    "originalTitle": "The quantum internet is coming—here's what it will do and why we need it"
+   },
    {
     "id": "technology-1797429600000-18",
     "headline": "Bots now make up most web traffic, Cloudflare's yearly review finds",
@@ -538,45 +577,6 @@
     "date": "2026-12-11T00:20:01.000Z",
     "link": "https://techxplore.com/news/2026-12-critical-component-power-grid-uc.html",
     "originalTitle": "Critical component of the power grid tested on the UC San Diego shake table"
-   },
-   {
-    "id": "technology-1796912404000-22",
-    "headline": "MIT Rover Finds Its Position Without GPS, Using Only Aerial Images and a Camera",
-    "summary": [
-     "Engineers at MIT have built a new algorithm called Meridian that lets a robot work out where it is without GPS. In a recent test, a briefcase-sized rover drove around the MIT campus carrying only an aerial image of the area and an onboard camera. As it moved along a sidewalk and then doubled back, it correctly identified its coordinates by comparing what it saw on the ground with the view from above.",
-     "Meridian turns an aerial image into a simple map of lines and dots. Lines stand for continuous borders such as the edge of a field or a trail, and dots stand for distinct objects such as a bench or a tree. The algorithm does the same with the robot's camera images and tracks the distance the robot has driven and the turns it has made. It then looks for the place on the aerial map where those patterns line up with the robot's own motion. Unlike many similar methods, it needs no prior training and is meant to work in natural, undeveloped places as well as cities."
-    ],
-    "bigPicture": "GPS is not always available, and a robot that can match what it sees to aerial pictures might be able to keep navigating when signals are blocked, restricted or missing. The researchers suggest Meridian could help robots travel in remote regions or on the moon and Mars, where satellites have photographed the surface over many years. One of the researchers says it could support meter-level navigation in places no person or ground vehicle has visited. These uses are possibilities the team envisions, not results that have been shown so far.",
-    "source": "Tech Xplore",
-    "date": "2026-12-10T14:20:04.000Z",
-    "link": "https://techxplore.com/news/2026-12-gps-problem-rover-meters.html",
-    "originalTitle": "No GPS? No problem: Rover pinpoints its location within about 2 meters without GPS"
-   },
-   {
-    "id": "technology-1796900400000-35",
-    "headline": "Study Suggests Most Gas Stations Could Close Before Drivers Face Real Inconvenience",
-    "summary": [
-     "A new study looked at what could happen to gas stations as more people switch to electric vehicles. Researchers used real station locations and simulated city trips across Alberta, Canada. They measured a \"convenience distance,\" meaning how far out of the way a driver must go to fill up. The study was published in Communications Earth & Environment.",
-     "For most cities, that distance grows slowly until about 70% to 80% of stations are gone, and then it rises much faster. In Alberta's cities, about 94% of stations could be removed while still supporting drivers. The study measured travel distance, not how many people stations can serve, so long lines would still be likely if many stations closed today. For now, only about 3% of cars on the road are electric, and EVs make up 20% of new vehicle sales globally."
-    ],
-    "bigPicture": "The findings suggest that planning ahead could matter, since a late-stage drop in fuel access may mostly affect people with older cars, who on average have lower incomes. In Spruce Grove, every simulated minimum network included the same four stations, which could be candidates to keep open. The researchers say more work is needed, including studies that look at areas with high EV adoption and more rural places. The results might also help explain EV range anxiety, since people may be used to having far more gas stations than they strictly need.",
-    "source": "MIT Technology Review",
-    "date": "2026-12-10T11:00:00.000Z",
-    "link": "https://www.technologyreview.com/2026/12/10/1152063/gas-stations-closing/",
-    "originalTitle": "The EV transition is coming. What happens to gas stations?"
-   },
-   {
-    "id": "technology-1796850603000-1",
-    "headline": "Imaging Shows Protective Layer in Lithium-Metal Batteries Thins During Discharge",
-    "summary": [
-     "Researchers led by UCLA have taken the first look inside lithium-metal batteries while they discharge. Lithium-metal technology is still being developed, and it can hold double the energy of the lithium-ion batteries in many of today's devices. The team froze small batteries at different moments during operation and imaged them, then put the pictures in order, much like frames in a movie.",
-     "They focused on the solid electrolyte interphase (SEI), a corrosion layer that forms on an electrode. It uses up some lithium but can also shield the lithium from constantly reacting with the liquid electrolyte. The team found that the layer gets noticeably thinner during discharge and thickens again during charging. This surprised them, since the SEI had been seen as a fixed film that stays the same once it forms."
-    ],
-    "bigPicture": "Batteries that hold more energy could, in principle, extend the range of electric vehicles, keep drones flying longer and even support electric-powered aviation. This work suggests the SEI can be adjusted rather than simply accepted, which may help with two familiar problems: calendar aging and capacity loss over many charge cycles. The researchers say it might one day be possible to grow and remove the layer on purpose, and they describe reaching 100% efficiency as an ambitious goal. That remains a possibility, and the technology is still under development.",
-    "source": "Tech Xplore",
-    "date": "2026-12-09T21:10:03.000Z",
-    "link": "https://techxplore.com/news/2026-12-discharging-lithium-metal-batteries-reveals.html",
-    "originalTitle": "First look inside discharging lithium-metal batteries reveals a shrinking protective layer"
    }
   ],
   "ai": [
@@ -607,6 +607,19 @@
     "originalTitle": "AI doomsday fears have permeated Silicon Valley for years. In 2026, they went mainstream"
    },
    {
+    "id": "ai-1797416401000-8",
+    "headline": "Wave of Australian cyberattacks seen by experts as sign of AI-era hacking",
+    "summary": [
+     "A run of cyberattacks on Australian organizations in recent weeks has disrupted banking services, led to the theft of confidential records and crippled the country's largest grocery chain. Security experts told AFP they see it as an early sign of hacking boosted by artificial intelligence. Dennis Desmond, a former U.S. Defense Intelligence Agency officer, said it will get worse before it gets better, and that hackers are using AI tools to attack faster and on a larger scale. He said flaws that once took weeks to find can now be exploited in minutes.",
+     "Woolworths estimates it lost more than $100 million after hackers got into its systems this month. Some store shelves have been emptied because the company is struggling to order stock, and farmers are dumping produce they would normally sell to it. A list compiled by the company Ironsights shows at least 50 Australian organizations have been hit since Nov. 30, including Monash IVF, National Australia Bank and the New South Wales state police. Australia has not named those responsible, and analysts say the attacks look like the work of opportunistic criminals rather than foreign governments."
+    ],
+    "bigPicture": "Experts say Australia is not being singled out, and data from RST Cloud shows it made up 1.8% of worldwide incidents over the past three months. Australian firms were also almost twice as likely as firms worldwide to publicly disclose attacks. The article does not make clear what role AI played in these particular incidents. Still, if the experts are right that AI makes attacks faster and easier to scale, other countries could face similar problems. One researcher argued that stricter data privacy rules, so organizations hold less data they don't need, could help reduce the damage.",
+    "source": "Tech Xplore",
+    "date": "2026-12-16T10:20:01.000Z",
+    "link": "https://techxplore.com/news/2026-12-australia-hacking-crisis-ai-future.html",
+    "originalTitle": "Australia's hacking crisis a sign of AI future to come"
+   },
+   {
     "id": "ai-1797363602000-2",
     "headline": "EU Proposes Ban on AI Firing Workers and a Right to Disconnect",
     "summary": [
@@ -618,6 +631,19 @@
     "date": "2026-12-15T19:40:02.000Z",
     "link": "https://techxplore.com/news/2026-12-companies-ai-workers-eu.html",
     "originalTitle": "Companies must not be allowed to use AI to fire workers, EU says"
+   },
+   {
+    "id": "ai-1797355208000-13",
+    "headline": "UK regulator tells Meta to let rival AI agents use WhatsApp during probe",
+    "summary": [
+     "Britain's competition regulator, the Competition and Markets Authority (CMA), has told Meta to let rival AI agents operate on WhatsApp while it investigates the company. The temporary order was announced late on Monday. The CMA says it is meant to stop Meta from stifling competition to its own AI agent, Muse, while the probe continues.",
+     "The CMA opened the investigation last week. It suspects Meta is abusing its dominant position by blocking competing AI assistants from the messaging app. According to the regulator, Meta launched Muse in Britain in late November, made it readily available to millions of WhatsApp users, and limited access for several competitors. Meta told AFP there was \"no reason for the CMA to intervene.\""
+    ],
+    "bigPicture": "AI agents can carry out tasks such as booking flights or making purchases if they are given access to things like email accounts or credit cards. That makes the question of who can reach people through popular apps like WhatsApp a significant one. The regulator says it wants to protect consumer choice at the moment these services are first reaching the market. The outcome of the investigation could shape how large messaging platforms treat outside AI services, though that remains to be seen.",
+    "source": "Tech Xplore",
+    "date": "2026-12-15T17:20:08.000Z",
+    "link": "https://techxplore.com/news/2026-12-uk-meta-rival-ai-agents.html",
+    "originalTitle": "UK orders Meta to let rival AI agents on WhatsApp"
    },
    {
     "id": "ai-1797331204000-15",
@@ -722,35 +748,35 @@
     "date": "2026-12-10T19:10:01.000Z",
     "link": "https://techxplore.com/news/2026-12-ai-weakness-internet-digital-privacy.html",
     "originalTitle": "AI helped find a weakness in internet security—what it means for your digital privacy"
-   },
-   {
-    "id": "ai-1796905201000-10",
-    "headline": "OpenAI Shares First Detailed Figures on ChatGPT's Electricity and Water Use",
-    "summary": [
-     "OpenAI has published its first detailed study of how much electricity and water ChatGPT uses. The company counted an average query as one request plus everything needed to process it, including cooling and backup equipment. By that measure, the average query used 2.9 watt-hours of electricity, about the same as a little over two minutes of television viewing.",
-     "On average, each query also used nearly one milliliter of water at the data center, roughly one-fifth of a teaspoon. Generating the electricity for OpenAI's U.S. facilities took another 11 milliliters per query, or 0.37 fluid ounces. OpenAI says the amount varies by task: overhauling code takes far more resources than asking for recipe advice. The report also showed a large gap between median and average figures."
-    ],
-    "bigPicture": "Energy and water use by AI data centers is a contentious issue. Some communities are angry about rising utility bills, and there are concerns about carbon footprints. Sasha Luccioni of Sustainable AI Group called the report the most comprehensive disclosure from any AI developer so far, noting it includes median, average and 90th-percentile figures. Alex de Vries-Gao of Digiconomist said that AI has become more energy efficient in recent years, but its total energy use has still grown rapidly. He added that the full size of OpenAI's footprint remains unknown, so this report may be one step toward clearer reporting rather than the final word.",
-    "source": "Tech Xplore",
-    "date": "2026-12-10T12:20:01.000Z",
-    "link": "https://techxplore.com/news/2026-12-openai-reveals-extent-chatgpt-electricity.html",
-    "originalTitle": "OpenAI reveals extent of ChatGPT's water, electricity consumption"
-   },
-   {
-    "id": "ai-1796896822000-21",
-    "headline": "AI-linked attacks hit unemployment systems in at least 17 states; several portals go offline",
-    "summary": [
-     "A government official told The Associated Press that attacks involving artificial intelligence have hit the unemployment systems of at least 17 states over six days. At least seven of those states took their online portals offline. The official, who works in an affected state and was not authorized to speak publicly, said the U.S. Labor Department was briefed in a meeting with states on Wednesday. The attacks began on Friday.",
-     "The official described spikes in claims filed in the names of deceased people, along with an unusual number of changes to claimants' email and banking details. The activity varied from state to state. On Wednesday evening, the AP found sites down in at least nine states: Kansas, Maryland, Missouri, New Jersey, Pennsylvania, South Carolina, South Dakota, Texas and Wisconsin, though it is unclear whether every outage was tied to the attacks. Some states posted notices telling people to call about their claims. Wisconsin's governor's office said it took its portal offline to protect claimants' information, and that claims were still being processed while IT staff worked to restore it. The Labor Department did not immediately respond to the AP's questions."
-    ],
-    "bigPicture": "These outages come after several recent cyberattacks that appeared to involve AI tools, including reported incidents involving the Canadian government, Britain's pensions department and an unclassified CIA system. Haywood Talcove of LexisNexis Risk Solutions Government warned that the attacks could be more widespread than currently known and that agencies may need to block AI agents for now. He also worried about the effect on state revenue departments and the cost to taxpayers and people in need. More broadly, powerful AI models that can find software weaknesses have set off a rush to patch systems, and those patches can sometimes cause new glitches of their own.",
-    "source": "Tech Xplore",
-    "date": "2026-12-10T10:00:22.000Z",
-    "link": "https://techxplore.com/news/2026-12-ai-states-unemployment-portals-offline.html",
-    "originalTitle": "AI attacks hit at least 17 states' unemployment systems and 7 take portals offline"
    }
   ],
   "ourworld": [
+   {
+    "id": "ourworld-1797502871000-13",
+    "headline": "Scientists forecast major coral bleaching across tropical reefs over the next six months",
+    "summary": [
+     "Researchers have issued the first forecast of a coming coral bleaching event. They expect it to affect more than 90% of tropical reefs off Australia and across Asia and Africa. The forecast covers December 2026 to May 2027 and comes from the Climate Risk Lab at the University of Cape Town and the Barcelona Supercomputing Center. About 75% of reefs in the Coral Triangle, the Great Barrier Reef and the Indian Ocean face a \"severe\" risk of bleaching.",
+     "The team combined projections of ocean temperatures with historical bleaching data to estimate when and where the next major event could happen. The study has not yet been peer reviewed. For many parts of the Coral Triangle and the Great Barrier Reef, the risk could reach \"catastrophic\" levels. Bleaching happens when hot water makes corals expel the tiny algae that give them color and energy, leaving them white."
+    ],
+    "bigPicture": "Reefs are estimated to support more than 1 million species and the livelihoods of hundreds of millions of people in coastal communities, so widespread bleaching could affect both nature and people. The authors say human-caused warming is the main driver of the risk, while El Niño adds a temporary boost. One co-author explained that corals are generally adapted to El Niño's regular peaks, but a warmer ocean baseline now pushes those peaks into heat waves corals cannot tolerate. The scientific consensus is that 70% to 90% of tropical reefs would disappear at 1.5C of warming, a threshold just years away, which shows what could be at stake. As this is a preliminary forecast, the actual outcome may differ.",
+    "source": "Phys.org",
+    "date": "2026-12-17T10:21:11.000Z",
+    "link": "https://phys.org/news/2026-12-scientists-coral-reefs-brink-event.html",
+    "originalTitle": "Scientists warn coral reefs on brink of new bleaching event"
+   },
+   {
+    "id": "ourworld-1797476236000-19",
+    "headline": "NASA's Roman Space Telescope Captures Over 300 Million Stars in One Milky Way Image",
+    "summary": [
+     "NASA's Nancy Grace Roman Space Telescope has produced a wide view of the Milky Way that shows more than 300 million stars. The image is about 10 gigapixels and was captured in under a day. It was released on a Monday, and it covers a large part of the bright band of the galaxy that we see stretching across the night sky.",
+     "The team says the picture was taken before the telescope's focus was fully tuned, so Roman is now collecting even sharper images. Looking at the galaxy's center was not part of the original plan for the weeks after its August 30 launch. But the instruments worked so well, even before the optics were precisely aligned, that astronomers had time to try an early preview of a major science program called the Galactic Bulge Time-Domain Survey."
+    ],
+    "bigPicture": "Roman's repeated observations of the galaxy's center could give astronomers a new way to study planets, stars and black holes over time, rather than in single snapshots. Researchers say the survey may find planets similar to those in our own solar system, and it could even reach some that orbit in a star's habitable zone. It may also detect, for the first time, a cluster of smaller black holes thought to surround the galaxy's central supermassive black hole. These are expectations rather than results, and what Roman actually finds will become clear as its observations build up.",
+    "source": "ScienceDaily",
+    "date": "2026-12-17T02:57:16.000Z",
+    "link": "https://www.sciencedaily.com/releases/2026/12/261212012820.htm",
+    "originalTitle": "NASA’s Roman Space Telescope just captured 300 million stars in a single image"
+   },
    {
     "id": "ourworld-1797448939000-1",
     "headline": "Wildfires Behind Record Jump in Atmospheric Carbon Dioxide in 2024, Study Finds",
@@ -919,22 +945,35 @@
     "date": "2026-12-10T21:00:13.000Z",
     "link": "https://phys.org/news/2026-12-deep-space-hera-asteroid-mission.html",
     "originalTitle": "Deep-space first: Hera asteroid mission learns to fly itself"
-   },
-   {
-    "id": "ourworld-1796907164000-37",
-    "headline": "Astronomers Find a Giant Planet That Vanished From View as Its Orbit Tilted",
-    "summary": [
-     "A team led by UCLA has reported what it calls the first known \"disappearing planet.\" The planet, TOI-2535 b, is a hot Jupiter about 1,000 light-years away. It is a gas giant about the size of Jupiter that sits very close to its star and circles it every 8.25 days. NASA's TESS satellite watched the system from April 2019 to March 2026 and saw the planet cross in front of its star, which slightly dims the starlight. Over those seven years the crossings grew shorter and blocked less light, and by 2026 they had stopped.",
-     "The planet has not gone anywhere. The researchers say an unseen neighboring planet is pulling on it with gravity, which slowly changes the tilt of its orbit, a bit like a wobbling spinning top. As a result, the planet no longer lines up with our view from Earth. Astronomers estimate it will not cross its star again, from our perspective, for another 30 to 50 years. The hidden neighbor could start producing visible crossings sooner. The study appears in Astrophysical Journal Letters."
-    ],
-    "bigPicture": "Hot Jupiters puzzle astronomers because giant planets are thought to form far from their stars, in colder regions, so it is unclear how they end up so close. The team is looking at two ideas: a violent encounter that flings a planet inward, or a slower, gentler drift inward. Because TOI-2535 b has a close neighbor, lead researcher Samuel Yee suggests it probably spiraled in slowly, which may be an uncommon but interesting path. If further study backs this up, systems like this one could help show how some of the most extreme planets came to be where they are.",
-    "source": "ScienceDaily",
-    "date": "2026-12-10T12:52:44.000Z",
-    "link": "https://www.sciencedaily.com/releases/2026/12/261209060225.htm",
-    "originalTitle": "Astronomers discover the first known “disappearing planet”"
    }
   ],
   "wellbeing": [
+   {
+    "id": "wellbeing-1797512849000-0",
+    "headline": "Large swings in blood pressure over time linked to higher stroke and death risk",
+    "summary": [
+     "Researchers looked at how much blood pressure changed from one medical visit to the next, instead of only looking at average readings. They analyzed data from 57,611 UK Biobank participants, with an average age of 55.4 years. People were followed for a median of 5.1 years, and during that time 571 had a stroke and 1,460 died. The work was led by Dr. Fariba Ahmadizar of Amsterdam University Medical Center and presented at a European diabetes meeting in Milan.",
+     "Bigger swings in all four blood pressure measures were linked to a higher risk of death, even after the team accounted for average blood pressure, blood sugar status and other factors. Each standard-deviation increase in systolic variability went with an 11% higher risk of death. Greater swings in diastolic pressure and mean arterial pressure were also tied to a higher stroke risk. People with type 2 diabetes and high systolic variability had 2.8 times the risk of death of those with normal blood sugar and low variability. Estimated 10-year risk of death was about 2.9% in that group, compared with about 1.0%. No significant link to dementia was found."
+    ],
+    "bigPicture": "Doctors usually rely on average blood pressure readings, so tracking how much the numbers change could possibly help identify people at higher risk who might otherwise be missed. The study was observational, so it shows associations and cannot prove that the fluctuations cause strokes or deaths. The authors say more research is needed before this measure is recommended for routine care. Open questions include whether these fluctuations can be reduced, and whether doing so would lower the risk of stroke or death.",
+    "source": "ScienceDaily",
+    "date": "2026-12-17T13:07:29.000Z",
+    "link": "https://www.sciencedaily.com/releases/2026/12/261214215242.htm",
+    "originalTitle": "Fluctuating blood pressure may be more dangerous than previously thought"
+   },
+   {
+    "id": "wellbeing-1797511759000-2",
+    "headline": "Pets lift owners' moods, but probably not by easing stress in the moment",
+    "summary": [
+     "Researchers in the Netherlands studied how time with cats and dogs affects owners' emotions. Over five days, participants got 10 app notifications a day asking about their feelings, what they were doing, and whether they were near or interacting with their pets. This produced nearly 8,000 real-time reports. When people interacted more with their pets, they reported more positive emotions and fewer negative ones, and the benefits were very similar for cat owners and dog owners.",
+     "The team also checked whether interacting with a pet softened the effect of stress on mood. It did not. For dog owners, interaction did not raise or lower negative feelings during stress. Among cat owners, more interaction was sometimes linked to stronger negative emotions, but the researchers urge caution. Few cat owners took part, and the pattern did not show up in every analysis. The work was published in Frontiers in Psychology."
+    ],
+    "bigPicture": "The results suggest that the mood boost from pets may come from something other than stress relief, and the researchers say the true reason is not yet known. One idea from the team is that pets provide companionship and help people feel less alone, though this is only a possibility. The researchers also say that choosing between a cat and a dog may come down more to personality and preference than to the species. Further studies could help clarify why pets make people feel better and whether the cat finding holds up.",
+    "source": "ScienceDaily",
+    "date": "2026-12-17T12:49:19.000Z",
+    "link": "https://www.sciencedaily.com/releases/2026/12/261215225742.htm",
+    "originalTitle": "Your pet may not be the stress reliever you think it is"
+   },
    {
     "id": "wellbeing-1797425450000-0",
     "headline": "Red dragon fruit peel extract makes bread more antioxidant-rich and slower to digest in lab tests",
@@ -1077,32 +1116,6 @@
     "date": "2026-12-11T00:59:55.000Z",
     "link": "https://www.sciencedaily.com/releases/2026/12/261209060303.htm",
     "originalTitle": "This simple weekly habit is linked to up to 67% lower dementia risk"
-   },
-   {
-    "id": "wellbeing-1796906604000-1",
-    "headline": "Preschoolers Who Eat More Ultra-Processed Foods Show More Behavior Difficulties by Age Five",
-    "summary": [
-     "A University of Toronto-led study found a link between how much ultra-processed food children ate at age three and their emotional and behavioral health two years later. Children who ate more of these foods were more likely to show anxiety, fearfulness, aggression and hyperactivity. The work was published in JAMA Network Open. In Canada, nearly half of preschoolers' calories come from these manufactured foods.",
-     "The researchers drew on the CHILD Cohort Study, which began enrolling pregnant women between 2009 and 2012. They looked at the diets of more than 2,000 children at age three, then assessed behavior at age five with the Child Behavior Checklist. For every 10 percentage point rise in calories from ultra-processed foods, children scored higher on behavioral difficulties. Sugary or artificially sweetened drinks and convenience foods such as French fries and macaroni and cheese showed especially strong links. Models also suggested that swapping 10% of calories from ultra-processed foods for minimally processed foods, like fruits and vegetables, was associated with lower scores."
-    ],
-    "bigPicture": "The study shows an association and does not prove that ultra-processed foods cause behavior problems. Still, the findings hint that small, manageable changes, such as adding a serving of whole fruit or choosing water over a sugary drink, might support children's development. The lead researcher noted that many families face limits on access, time and tools, so any change would need to be gradual and realistic. The authors say the results could point toward support for parents and caregivers, public health campaigns, nutrition standards for child-care providers and reformulated packaged foods, though those steps remain possibilities rather than outcomes.",
-    "source": "ScienceDaily",
-    "date": "2026-12-10T12:43:24.000Z",
-    "link": "https://www.sciencedaily.com/releases/2026/12/261208005155.htm",
-    "originalTitle": "Scientists link popular childhood foods to anxiety, aggression, and hyperactivity"
-   },
-   {
-    "id": "wellbeing-1796904899000-3",
-    "headline": "Sleep history suggests people have always struggled to rest, and worrying may not help",
-    "summary": [
-     "A new six-volume work, A Cultural History of Sleep and Dreaming, looks at 3,000 years of beliefs, customs, myths and remedies around sleep. It brings together 56 historians, literary scholars and social anthropologists. The editors say people have never simply drifted off and woken with the sun. How we sleep has always reflected our society, values and beliefs.",
-     "The research shows that sleeplessness troubled well-known figures such as Caligula, Queen Elizabeth I, Karl Marx and William Gladstone. Past remedies ranged from odd to dangerous. They included animal parts tied to the head, scented cloths, protective charms, and plants such as wild lettuce, poppy and mandrake. Some writers of the time warned that too much of certain remedies could cause death. In the 1860s, new insomnia drugs were introduced, sometimes with tragic results. During the early part of World War II, major combatants also tested amphetamines to keep soldiers awake."
-    ],
-    "bigPicture": "Knowing that people have struggled with sleep for thousands of years may help some readers feel less alone with their own restless nights. The researchers suggest this history offers both reassurance and cautionary tales. It could also encourage people to question online sleep hacks and the pressure to sleep perfectly. Understanding how bedtime routines and social beliefs shape sleep might, in time, help people approach their own habits with a little more calm.",
-    "source": "ScienceDaily",
-    "date": "2026-12-10T12:14:59.000Z",
-    "link": "https://www.sciencedaily.com/releases/2026/12/261209235634.htm",
-    "originalTitle": "Our obsession with perfect sleep may be what’s keeping us awake"
    }
   ]
  }
