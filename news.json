@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-18T16:10:02.672Z",
+ "updated": "2026-12-19T15:27:07.826Z",
  "categories": {
   "science": [
+   {
+    "id": "science-1797685204000-5",
+    "headline": "Ice age woman's DNA in France reveals far-reaching human contacts 23,000 years ago",
+    "summary": [
+     "Researchers sequenced the genomes of six people from southwestern France who lived during and after the last glacial maximum, a period 25,000 to 20,000 years ago when ice sheets covered much of northern Europe. During this time, hunter-gatherers took shelter in two southern refuges: one in southern France and Iberia, and another in Italy and the Balkans. Scientists had assumed these two populations stayed separate. The study, published in Nature, suggests otherwise.",
+     "The oldest person was a woman who lived 23,000 years ago, whose tooth was found at Cuzoul de Vers. Her DNA showed ancestry from both southern refuges, plus ancestry from Siberia. Very similar Siberian ancestry appears in a 24,000-year-old individual from Mal'ta, near Lake Baikal, about 6,900 km away. The researchers suggest that groups with Siberian and Balkan-Italian ancestry met in Eastern Europe, and their descendants later reached France and mixed with local people."
+    ],
+    "bigPicture": "The findings suggest that ice age people were less isolated than researchers had assumed, and that some groups travelled or exchanged genes across thousands of kilometres in harsh conditions. The woman's population does not appear to have survived the glacial maximum, since her Siberian ancestry does not show up in Europe again for another 10,000 years. This hints at how fragile these communities were. Further genomes from other sites could help clarify how these ancient groups met, moved and mixed.",
+    "source": "Phys.org",
+    "date": "2026-12-19T13:00:04.000Z",
+    "link": "https://phys.org/news/2026-12-woman-france-years-siberian-dna.html",
+    "originalTitle": "A woman buried in France 23,000 years ago carried Siberian DNA, revealing long-distance contacts during the ice age"
+   },
    {
     "id": "science-1797609605000-1",
     "headline": "Scientists grow glowing wood using a fungus, and the light can last for years",
@@ -27,6 +40,19 @@
     "date": "2026-12-18T14:00:04.000Z",
     "link": "https://phys.org/news/2026-12-army-ants-aid-wounded-nestmates.html",
     "originalTitle": "Army ants give first aid to wounded nestmates while raids are still underway"
+   },
+   {
+    "id": "science-1797593568000-35",
+    "headline": "Ancient Animal Waste May Have Helped Spark an Explosion of Early Marine Life",
+    "summary": [
+     "Scientists led by Flinders University in Australia suggest that animal poop may have helped drive the Cambrian Explosion, which began about 540 million years ago. In this relatively brief period, complex marine ecosystems emerged and most major animal groups began to appear. The team, which includes researchers from Australia and Germany, calls the idea the 'fecal revolution.' Their proposal was published in the journal Trends in Ecology & Evolution.",
+     "The researchers looked at fossil evidence from more than 35 deposits around the world. It shows fossilized waste and digestive structures becoming larger, more varied and more complex as the Cambrian went on. As animals developed more advanced digestive systems, they could eat a wider range of foods. Their waste may then have spread nutrients and organic carbon through the oceans, possibly supporting more diverse ecosystems. The authors say this is one factor among others, such as rising oxygen levels, and that it has often been overlooked."
+    ],
+    "bigPicture": "This work offers another way to think about why animal life diversified so quickly long ago. It points to something as ordinary as waste as a possible part of the story. The researchers link the way ancient feeding habits moved nutrients and carbon around to the conditions we see in modern oceans, and later on land. The idea is a proposal, so it may prompt further study of how digestion and ecosystems shaped each other.",
+    "source": "ScienceDaily",
+    "date": "2026-12-18T11:32:48.000Z",
+    "link": "https://www.sciencedaily.com/releases/2026/12/261214013835.htm",
+    "originalTitle": "How prehistoric poop may have changed life on Earth forever"
    },
    {
     "id": "science-1797486658000-34",
@@ -170,35 +196,35 @@
     "date": "2026-12-12T17:30:01.000Z",
     "link": "https://phys.org/news/2026-12-ancient-human-butchered-giant-elephant.html",
     "originalTitle": "Ancient human relatives butchered a giant elephant 2.6 million years ago, providing snapshot of hominin behavior"
-   },
-   {
-    "id": "science-1797083103000-12",
-    "headline": "ATLAS Finds Strong Evidence of Very Rare Higgs Decay Into Two Muons",
-    "summary": [
-     "Physicists on the ATLAS Collaboration at CERN have made their most precise measurement yet of an extremely rare Higgs boson decay, in which the particle turns into two muons. They combined data from two operating periods of the Large Hadron Collider, 2015-2018 and 2022-2026. The result is strong evidence for the decay, at 4.3 standard deviations of statistical significance. The Standard Model predicts that only about one in 5,000 Higgs bosons decays this way.",
-     "The Standard Model says fundamental particles called fermions get their mass by interacting with the Higgs field, and heavier particles interact more strongly. This has been checked to about 10% precision for the three heaviest fermions: the top quark, bottom quark and tau lepton. Lighter, second-generation particles like the muon have been much harder to test, and this decay is the best chance at the LHC to do it."
-    ],
-    "bigPicture": "The result offers a direct, independent test of how second-generation particles such as the muon get their mass, and it supports the Standard Model's account so far. The evidence is strong, but it is not yet a definitive observation. The High-Luminosity LHC is expected to deliver about 3,000 fb-1 of data, and physicists anticipate that this could eventually turn the current evidence into a firm observation. Whether later measurements keep matching the Standard Model's prediction remains to be seen.",
-    "source": "ScienceDaily",
-    "date": "2026-12-12T13:45:03.000Z",
-    "link": "https://www.sciencedaily.com/releases/2026/12/261210215141.htm",
-    "originalTitle": "A one-in-5,000 higgs boson decay could reveal a fundamental secret of nature"
-   },
-   {
-    "id": "science-1797028804000-13",
-    "headline": "Divers find building remains and tombs of a Bronze Age town under Israel's sea",
-    "summary": [
-     "Archaeologists have found parts of an ancient settlement under the Mediterranean off Israel. The remains belong to Tel Nami, a Late Bronze Age trading town that had already been studied on land. Sea levels may be at least 2 meters (6.6 feet) higher now than they were about 3,200 years ago, so the full size of the town was unclear.",
-     "Between 2017 and 2025, a team from the University of Haifa and two other universities surveyed Neve Yam Bay, south of Haifa. At depths as shallow as 0.4 meters (1.3 feet), they found what were probably stone foundations of mudbrick walls. Some stones had carved recesses that may once have held door fittings."
-    ],
-    "bigPicture": "Together, these finds help researchers work out how the ancient town was laid out, from homes and burial grounds to places linked to sea trade. Two boulder walls nearby remain undated. The researchers suspect one may have been a facility the town's rulers used to manage maritime activity, but that is not confirmed. The findings could also support further study of ancient sea levels, coastline change and human activity along the eastern Mediterranean.",
-    "source": "Phys.org",
-    "date": "2026-12-11T22:40:04.000Z",
-    "link": "https://phys.org/news/2026-12-divers-uncover-submerged-bronze-age.html",
-    "originalTitle": "Divers uncover submerged parts of a Bronze Age settlement off the coast of Israel"
    }
   ],
   "medical": [
+   {
+    "id": "medical-1797634803000-8",
+    "headline": "FDA approves Khondaya, a new treatment for adults with severe Sjögren disease",
+    "summary": [
+     "The U.S. Food and Drug Administration has approved Khondaya (ianalumab-bdux) for adults with severe Sjögren disease. It is an injection given once every four weeks. It lowers the number of B cells, which helps calm the immune system's attack on the body's own tissues.",
+     "The approval rests on two clinical trials of adults with moderate-to-severe Sjögren disease. Compared with people who received a placebo, those given Khondaya had meaningful drops in disease activity across several organ systems, including the joints, lungs, kidneys and nervous system."
+    ],
+    "bigPicture": "Sjögren disease is an immune condition in which the body's defenses attack its own tissues. An FDA official called this approval a turning point and described the drug as a new way of treating the disease, because it targets the immune cells involved in that attack. For people with severe disease, this could open up a new option to discuss with their doctors. The infection risk and other side effects are part of that decision, and how the drug performs for patients over time will become clearer with further use.",
+    "source": "Medical Xpress",
+    "date": "2026-12-18T23:00:03.000Z",
+    "link": "https://medicalxpress.com/news/2026-12-fda-khondaya-severe-sjgren-disease.html",
+    "originalTitle": "FDA approves Khondaya for severe Sjögren disease"
+   },
+   {
+    "id": "medical-1797618005000-25",
+    "headline": "Redesigned drug reaches the brain and restores memory in Alzheimer's mouse model",
+    "summary": [
+     "Researchers at University of Utah Health have designed an experimental Alzheimer's drug that improved learning and memory to healthy levels in a mouse model of the disease. In Alzheimer's, a brain protein called tau stops working properly, which destabilizes the internal structure of brain cells. The new drug is based on paclitaxel, a compound under study in preclinical models because it helps stabilize that structure and has helped cognition in mice. Ordinary paclitaxel does not reach the brain efficiently, which limits its usefulness.",
+     "To get around this, the team attached a peptide that works like a molecular passport. Cells of the blood-brain barrier recognize it and carry the drug into the brain. In cell culture and mouse experiments, the new drug entered the brain more easily than paclitaxel and was less toxic to cells. In the Alzheimer's mouse model, it also reduced brain inflammation and brought performance on a memory and cognition task up to healthy levels. The results appear in the Journal of Controlled Release."
+    ],
+    "bigPicture": "Current Alzheimer's treatments have shown only modest success at slowing the disease, so new approaches are of real interest. This work suggests that getting a brain-strengthening drug past the blood-brain barrier may be possible. The findings come from mice, and the researchers say more preclinical work is needed to test toxicity, confirm the cognitive benefits and find the best dose and timing. If that work goes well, it could open the way to clinical trials. The team also plans to test the drug in other neurological diseases, such as ALS.",
+    "source": "Medical Xpress",
+    "date": "2026-12-18T18:20:05.000Z",
+    "link": "https://medicalxpress.com/news/2026-12-drug-experimental-alzheimer-treatment-brain.html",
+    "originalTitle": "New drug design helps experimental Alzheimer's treatment reach the brain"
+   },
    {
     "id": "medical-1797556804000-33",
     "headline": "Study links lingering spike protein in tiny blood vessels to long COVID",
@@ -367,22 +393,35 @@
     "date": "2026-12-12T22:00:04.000Z",
     "link": "https://medicalxpress.com/news/2026-12-short-immunotherapy-multiple-myeloma-patients.html",
     "originalTitle": "Short-course immunotherapy eliminates detectable multiple myeloma in 92% of patients in clinical trial"
-   },
-   {
-    "id": "medical-1797083532000-4",
-    "headline": "Large study links tirzepatide to fewer serious infections and heart problems in type 2 diabetes",
-    "summary": [
-     "Researchers from the Technical University of Munich and Harvard Medical School studied US health insurance records to see how tirzepatide, sold as Mounjaro, compares with another diabetes drug. The people studied had type 2 diabetes and obesity. The comparison drug was sitagliptin, an established medicine thought to have a neutral effect on the heart and circulation. The work was published in The BMJ.",
-     "Within one year, 4.4 percent of people taking sitagliptin had a heart attack, a stroke or died, compared with 2.9 percent of those taking tirzepatide. That is a relative reduction of about one-third. People taking tirzepatide also had a 36 percent lower risk of an infection serious enough to need hospital care, and their risk of dying from an infection was as much as 60 percent lower."
-    ],
-    "bigPicture": "Mounjaro and similar drugs have only been available for a relatively short time, so large studies of their wider health effects are still few. Studies based on everyday medical records, like this one, could add to evidence from traditional clinical trials. The lead author hopes such findings may give patients and doctors another source of information when weighing treatment options, and could help guide recommendations from medical societies and regulators. Because this kind of study shows an association, it does not by itself prove that the drug caused the lower risks.",
-    "source": "ScienceDaily",
-    "date": "2026-12-12T13:52:12.000Z",
-    "link": "https://www.sciencedaily.com/releases/2026/12/261210215149.htm",
-    "originalTitle": "Popular weight-loss drug Mounjaro linked to a stunning 60% lower risk of death from infections"
    }
   ],
   "technology": [
+   {
+    "id": "technology-1797687601000-0",
+    "headline": "Iron and zinc replace nickel in salt batteries designed for grid storage",
+    "summary": [
+     "Researchers at the Helmholtz-Zentrum Dresden-Rossendorf, working with Empa in Switzerland and the battery maker HORIEN, have tested a version of the sodium metal chloride battery, also called a salt battery, that uses iron and zinc instead of nickel. Nickel is classed as a critical raw material in the EU, and it is also in demand from the steel industry. HORIEN has made these batteries in Ticino, Switzerland, for more than two decades. They are used for emergency power at cell towers, on oil platforms and in mining.",
+     "The team tested single cells and modules, including a module of five cells. They also compared larger modules with conventional nickel-iron batteries, using load patterns that imitated a solar power system and a household's electricity use. One researcher said the most expensive components can be replaced without a major hit to performance. However, the new cells currently produce lower voltage and cannot handle the same high charge and discharge rates as the nickel version."
+    ],
+    "bigPicture": "Large wind and solar installations need storage that is safe and made from widely available materials. The researchers see this technology's greatest potential there. If the durability questions are answered, batteries that avoid nickel could ease competition for that metal. Salt batteries already in use are recycled industrially, and the simpler makeup of the iron-zinc cells could make recycling easier still. For now, these are possibilities, and further development is needed on voltage, charge rates and long-term performance.",
+    "source": "Tech Xplore",
+    "date": "2026-12-19T13:40:01.000Z",
+    "link": "https://techxplore.com/news/2026-12-salt-battery-reliance-critical-materials.html",
+    "originalTitle": "New salt battery design cuts reliance on critical materials for grid storage"
+   },
+   {
+    "id": "technology-1797614408000-9",
+    "headline": "Robot Leg With Electrical Reflexes Lands Gently on Potato Chips",
+    "summary": [
+     "Researchers at the Max Planck Institute for Intelligent Systems in Stuttgart, Germany, have built a robotic leg that adjusts how stiff or soft it feels in just 0.1 to 0.2 milliseconds. The team says that is about 1,000 times faster than the reaction of animals. Animals such as guinea fowl and ostriches cushion a sudden stumble within tens of milliseconds, using muscles and tendons rather than conscious thought. Robots have struggled to match this, because a hole or slippery patch can easily topple a legged machine.",
+     "The new leg uses soft artificial muscles called HASEL actuators, which are flexible, oil-filled pouches that contract when voltage is applied. A simple controller switches small capacitors and resistors connected to the muscle. Changing the capacitance alters the leg's stiffness, and changing the resistance adjusts its damping, meaning how quickly it settles after impact."
+    ],
+    "bigPicture": "Legged robots that can soften or stiffen in a fraction of a millisecond might one day cope better with uneven or unexpected ground. The design also relies on a few lightweight parts, a capacitor and a resistor, instead of extra motors or shock absorbers, which could help keep robots simpler and lighter. This is a lab demonstration with a single leg, so how it would work in full robots outside the lab remains to be seen.",
+    "source": "Tech Xplore",
+    "date": "2026-12-18T17:20:08.000Z",
+    "link": "https://techxplore.com/news/2026-12-faster-snap-robot-leg-reacts.html",
+    "originalTitle": "Faster than a snap: Robot leg reacts up to 1,000 times faster than nature"
+   },
    {
     "id": "technology-1797588000000-4",
     "headline": "AI Data Centers' Off-Grid Gas Engines Could Raise Methane Emissions, Analysts Warn",
@@ -512,61 +551,22 @@
     "date": "2026-12-14T11:31:17.000Z",
     "link": "https://www.sciencedaily.com/releases/2026/12/261213004654.htm",
     "originalTitle": "Tiny wires that outperform copper could revolutionize computer chips"
-   },
-   {
-    "id": "technology-1797080416000-0",
-    "headline": "Stacked Solar Cells Hold Up on an Electric Car's Roof in Real-World Test",
-    "summary": [
-     "A research team led by scientists in China has found a way to make stacked solar cells more stable, which could help electric cars travel farther between charges. The cells combine silicon with a material called perovskite. The two absorb different parts of sunlight, so together they capture more of the sun's energy. One weakness of perovskite is that sunlight can make ions drift and build up in the material, which lowers its power output.",
-     "To tackle this, the team tested several chemical additives and settled on a molecule called DCPI. It helps the perovskite crystals form in a more orderly way, leaving fewer defects. It also moves to the edges of the perovskite layer as the material sets, where it helps limit ion movement. The results were published in the journal Nature."
-    ],
-    "bigPicture": "Putting solar panels on cars is an appealing idea, but vehicles have little surface area, so every bit of efficiency and durability matters. This study suggests that stacked cells can keep working after months of daily driving and parking. If that holds up in further testing, solar panels could one day supply some extra energy to electric vehicles in a range of climates. The range figures come from simulations rather than road measurements, so real-world results may differ.",
-    "source": "Tech Xplore",
-    "date": "2026-12-12T13:00:16.000Z",
-    "link": "https://techxplore.com/news/2026-12-solar-cells-electric-vehicles-thousands.html",
-    "originalTitle": "Two types of solar cells working together could give electric vehicles thousands of extra miles a year"
-   },
-   {
-    "id": "technology-1797070801000-0",
-    "headline": "US Proposes Export Licensing Rules for Quantum Computing Software and Equipment",
-    "summary": [
-     "The U.S. Commerce Department has proposed new limits on exporting certain quantum computing technology. The plan covers specialized cryogenic computer design software, large-scale cooling systems, and other key infrastructure that quantum computing depends on. Under the proposal, anyone wanting to send these items outside the United States would need a license, no matter which country they are going to.",
-     "The department said it is important to control quantum and advanced semiconductor technologies so they are not used in military modernization efforts or other uses that raise national security concerns. The restrictions are slated to take effect on Tuesday."
-    ],
-    "bigPicture": "This proposal shows that U.S. officials are looking beyond AI chips and now see quantum computing as a technology that needs tighter oversight. A license requirement for every destination could mean more paperwork and delays for companies and researchers who work with this equipment. It could also shape how quantum technology is developed and shared internationally, though the full effects will depend on how the rules are put into practice.",
-    "source": "Tech Xplore",
-    "date": "2026-12-12T10:20:01.000Z",
-    "link": "https://techxplore.com/news/2026-12-impose-export-quantum-technology.html",
-    "originalTitle": "US to impose export controls on quantum computing technology"
-   },
-   {
-    "id": "technology-1797068404000-2",
-    "headline": "Researcher exposes weak border systems, revealing world leaders' passport pages through Nigeria's database",
-    "summary": [
-     "Independent cybersecurity researcher Eaton Zveare published a detailed blog post about how he broke into the border control systems of six countries: Nigeria, Ethiopia, Fiji, Sri Lanka, Zambia and Ghana. The most striking finding came from Nigeria, where weaknesses in its electronic migration system let him find passport photo pages of well-known people. He posted those pages online with some details blurred. They included Prince Harry and Meghan, OpenAI CEO Sam Altman, French President Emmanuel Macron, Boris Johnson, Tony Blair and India's Prime Minister Narendra Modi.",
-     "Zveare said all the flaws have been fixed, there is no active threat, and sensitive details were redacted in his examples. He also said he could have flagged a traveler for investigation or added someone to a watchlist in Nigeria's border management control center, but did not try. He said he spent more than a year trying to help governments secure the weaknesses, and sometimes could not reach officials through official channels. Nigeria's government called the incident a cyberattack, though the article says it looks more like an ethical hack. OpenAI confirmed Altman was affected and said he had replaced his passport."
-    ],
-    "bigPicture": "Passports hold a person's full name, date and place of birth and photo, and exposed details like these can be used for identity theft, loans taken out in someone's name, or convincing phishing messages. Privacy International points out that replacing a passport does not change a person's name or face, which is why it worries about this kind of collection. Zveare also warned that AI could now make this kind of hacking possible in a day with little human effort, so weak government systems abroad could become a wider concern. The story arrived in a week of other reported data breaches, which suggests that careful handling of personal data matters more and more.",
-    "source": "Tech Xplore",
-    "date": "2026-12-12T09:40:04.000Z",
-    "link": "https://techxplore.com/news/2026-12-hacker-exposed-vips-passports-probing.html",
-    "originalTitle": "A hacker exposed VIPs' passports by probing weaknesses in an immigration database"
-   },
-   {
-    "id": "technology-1797067129000-5",
-    "headline": "Maryland Declares Emergency After Cyberattacks Disrupt State Government Websites Across the U.S.",
-    "summary": [
-     "Maryland Gov. Wes Moore declared a state of emergency on Friday in response to a wave of cyberattacks. Over the past week, the attacks have led to shutdowns of government web portals in states around the country. Moore, a Democrat, is the first governor to take this step.",
-     "Maryland took its unemployment insurance portal offline in response. The attacks have affected unemployment or payment systems, and in some cases both, in more than a dozen states. They are believed to have been assisted by artificial intelligence tools. A federal investigation is now underway."
-    ],
-    "bigPicture": "The attacks have raised concerns about how vulnerable state computer systems are. Unemployment and payment portals are services many people rely on, so disruptions to them can matter to everyday households. The emergency declaration and the federal investigation could draw more attention to how states protect their systems, though the material does not say what steps might follow. The belief that AI tools helped the attackers may also become part of that wider discussion.",
-    "source": "Tech Xplore",
-    "date": "2026-12-12T09:18:49.000Z",
-    "link": "https://techxplore.com/news/2026-12-maryland-state-declare-emergency-cyberattacks.html",
-    "originalTitle": "Maryland becomes first state to declare emergency over cyberattacks targeting government agencies"
    }
   ],
   "ai": [
+   {
+    "id": "ai-1797603605000-5",
+    "headline": "Evolution-Inspired AI Points Toward Cameras Built for Machines, Not Human Eyes",
+    "summary": [
+     "An international research team has created a machine learning method, called Evolutionary Conservation Optimization, that looks at how color vision changed in animals over more than 500 million years. The work was led by Assistant Professor Lin Gu of Tohoku University, with researchers from Peking University, the Chinese Academy of Sciences, Vanderbilt University and the University of Tokyo. The method includes a computational \"opsin layer\" that mimics how light-sensitive proteins in the retina respond to different wavelengths. By limiting how those responses can change, the team simulated evolutionary shifts and tested how different forms of color vision handled visual recognition tasks.",
+     "In one simulation, a model with two types of color receptors did better than a four-receptor model in dim light. This fits the idea that early mammals lost some color vision as they adapted to life at night. The team also ran simulations on how primates developed three-color vision, which helps tell fruit from leaves, and on visual changes linked to deep-sea settings."
+    ],
+    "bigPicture": "This research suggests that cameras for AI do not have to copy human vision and could instead be shaped around a specific job. If the results hold up beyond computer experiments, it could lead to more capable and efficient vision systems for areas such as planetary exploration and medical diagnosis. The team also notes that its approach takes manufacturing limits into account, which may matter if such designs are ever built. For now, the findings come from simulations, so real-world performance remains to be seen.",
+    "source": "Tech Xplore",
+    "date": "2026-12-18T14:20:05.000Z",
+    "link": "https://techxplore.com/news/2026-12-ai-recreates-million-years-vision.html",
+    "originalTitle": "AI recreates 500 million years of color vision evolution to inspire new cameras"
+   },
    {
     "id": "ai-1797598399000-0",
     "headline": "Researchers Test AI That Listens to Speech for Early Signs of Dementia",
@@ -579,6 +579,19 @@
     "date": "2026-12-18T12:53:19.000Z",
     "link": "https://www.sciencedaily.com/releases/2026/12/261215225746.htm",
     "originalTitle": "AI could spot early signs of Alzheimer’s in under a minute"
+   },
+   {
+    "id": "ai-1797590859000-8",
+    "headline": "AI 'speech clock' links how people sound to how fast they age",
+    "summary": [
+     "Researchers have built a \"speech clock,\" a machine-learning tool that guesses a person's age from how they talk. It looks at hundreds of features, such as speaking speed, pauses, pitch, emotional expression, vocabulary, and how clearly and in what order people share their thoughts. The study, published in Science Advances, used data from 2,928 Spanish-speaking people in Argentina, Chile, Colombia, Mexico, and Peru. They included healthy adults and people with mild cognitive impairment, Alzheimer's disease, or forms of frontotemporal dementia.",
+     "The team focused on the \"speech age gap,\" the difference between someone's real age and the age their speech suggests. People whose speech sounded older than their years tended to show faster aging on brain imaging and on three DNA-based aging measures. They also did worse on tests of thinking and memory, including tests that did not involve language. Healthy people had the smallest gaps, and the gaps grew larger among those with Alzheimer's and other dementias. Among people with Alzheimer's, a larger gap was linked to higher blood levels of p-tau217, a biomarker of the disease. Older-sounding speech was also tied to more lifelong social hardship, such as limited education, money worries, food insecurity, and poor access to healthcare."
+    ],
+    "bigPicture": "Many ways of measuring biological aging need MRI scans, blood samples, or lab tests, which can be costly. Speech can be recorded remotely, repeatedly, and cheaply, so a tool like this might one day help in places where advanced medical technology is scarce. For now, the researchers say it is not a diagnostic tool for dementia. The study looked at people at one point in time, so it cannot show whether an older-sounding voice predicts later decline. More research that follows people over time, across other languages and cultures, and in everyday conversation would be needed first.",
+    "source": "ScienceDaily",
+    "date": "2026-12-18T10:47:39.000Z",
+    "link": "https://www.sciencedaily.com/releases/2026/12/261213035442.htm",
+    "originalTitle": "Your voice may reveal how fast your brain and body are aging"
    },
    {
     "id": "ai-1797541200000-2",
@@ -696,35 +709,22 @@
     "date": "2026-12-14T09:43:01.000Z",
     "link": "https://techxplore.com/news/2026-12-anthropic-ceo-dont-ai.html",
     "originalTitle": "Anthropic CEO warns 'we don't know how' AI models work"
-   },
-   {
-    "id": "ai-1797067549000-0",
-    "headline": "OpenAI releases Astra 6.3 as calls grow to slow AI development",
-    "summary": [
-     "OpenAI released a new AI model called Astra 6.3 on Friday. The company says it handles many kinds of tasks more efficiently, including coding, visual design, mechanical engineering, gaming, entertainment and banking. It can also understand audio and video directly, without first relying on transcripts or snapshots. OpenAI says safety remained a priority, and that the model is no more or less powerful than earlier ones in cybersecurity, biological and chemical research, and recursive self-improvement.",
-     "Recursive self-improvement, or RSI, is when AI models create new versions of themselves without human oversight. CEO Sam Altman said he would not think of Astra 6.3 as an RSI model in any way. Thibault Sottiaux, who leads product development at OpenAI, described the previous version, Astra 6.2, as a bit of a rough diamond that needed polishing. The launch comes as calls to slow advanced AI research are growing, both inside and outside the industry. On Thursday, economists at Anthropic released a report saying there is a better-than-even chance that AI will be vastly more capable than the best humans at most thinking tasks by the end of 2028. On Monday, California lawmakers introduced several bills to slow advanced AI development, including one that would cap computing power for RSI and another that would temporarily pause it."
-    ],
-    "bigPicture": "The release shows the tension between companies racing to build more capable AI and growing worry about keeping it under human control. Altman said safety is increasingly a commercial advantage, and US labs are also competing with Chinese developers that favor open-weight models, which limit oversight. If the California bills move forward, they could shape how and how fast advanced AI research proceeds. That remains uncertain, since the proposals have only just been introduced.",
-    "source": "Tech Xplore",
-    "date": "2026-12-12T09:25:49.000Z",
-    "link": "https://techxplore.com/news/2026-12-openai-ai.html",
-    "originalTitle": "OpenAI launches new model amid growing calls to slow AI race"
-   },
-   {
-    "id": "ai-1797066985000-0",
-    "headline": "Trump gives federal agencies 90 days to check internet-facing systems for security risks",
-    "summary": [
-     "President Trump has told civilian federal agencies to spend the next 90 days assessing the cybersecurity risks to their internet-accessible systems. The instructions came in a memorandum the White House published on Friday. Trump said many of the country's digital systems are aging and increasingly vulnerable to cyberattack, and that threats have grown in recent months because of fast advances in artificial intelligence.",
-     "Agencies may use AI to look for weaknesses in their systems where that is authorized, appropriate and effective. Each one must also draw up a plan within a year to retire or replace obsolete systems, subject to available funding. The memo does not call for extra money for this work."
-    ],
-    "bigPicture": "Many public services depend on older computer systems, and this memo shows that keeping them secure is becoming a more urgent concern as AI tools advance. The 90-day assessments could give agencies a clearer picture of where their weak points are. How far the replacement plans go may depend on funding, since the memo does not provide additional money. The state unemployment disruptions show how cyber incidents can affect people's ability to get benefits, though it remains to be seen how the federal and state responses will connect.",
-    "source": "Tech Xplore",
-    "date": "2026-12-12T09:16:25.000Z",
-    "link": "https://techxplore.com/news/2026-12-trump-federal-agencies-cyber-vulnerabilities.html",
-    "originalTitle": "Trump orders federal agencies to hunt down cyber vulnerabilities amid AI-fueled risks"
    }
   ],
   "ourworld": [
+   {
+    "id": "ourworld-1797647719000-4",
+    "headline": "Tectonic forces near Japan may have helped pull Baja California from Mexico",
+    "summary": [
+     "A new study suggests that geological activity on the far side of the Pacific Ocean may have sped up the separation of Baja California from mainland Mexico. That split began nearly 12 million years ago and eventually created the Gulf of California. The research was published in Science and led by teams from The University of Texas at Austin, the Czech Academy of Sciences, the Helmholtz Center for Geosciences, and Roma Tre University.",
+     "The researchers built a 3D computer model based on the laws of physics, using an open-source software package called ASPECT. It pointed to a double subduction zone in the western Pacific, where one zone formed alongside an earlier one. In subduction, one tectonic plate sinks beneath another into Earth's mantle. The combined pull increased the stretching stress on plates near Baja California, and the model showed this effect there but not in other places."
+    ],
+    "bigPicture": "The work shows that tectonic forces in one part of the world can shape how land breaks apart far away. The researchers hope their modeling approach can help scientists understand plate interactions in complex regions prone to earthquakes. One possibility they raise is that extra pulls on an active rift, such as the one in East Africa, could change how it develops. Better global models might also improve understanding of how plate boundaries evolve and how geological hazards could change.",
+    "source": "ScienceDaily",
+    "date": "2026-12-19T02:35:19.000Z",
+    "link": "https://www.sciencedaily.com/releases/2026/12/261214215233.htm",
+    "originalTitle": "How powerful forces near Japan helped rip Baja California away from Mexico"
+   },
    {
     "id": "ourworld-1797591601000-16",
     "headline": "Ancient Star With Very Little Iron Has a Puzzling Chemical Mix",
@@ -737,6 +737,19 @@
     "date": "2026-12-18T11:00:01.000Z",
     "link": "https://phys.org/news/2026-12-star-billion-years-reveals-unexpected.html",
     "originalTitle": "Star that may be over 13 billion years old reveals an unexpected mix of elements"
+   },
+   {
+    "id": "ourworld-1797554406000-39",
+    "headline": "Astronomers Report Three Possible Moons Orbiting a Distant Planet in Orion",
+    "summary": [
+     "Astronomers have claimed they spotted three candidate moons around a faraway planet called STORM 58. The findings appear in The Astrophysical Journal Letters. The team used repeated infrared observations from the James Webb Space Telescope. They looked for small, brief drops in the planet's brightness, which can happen when a moon passes in front of it.",
+     "STORM 58 sits in the Orion Nebula, about 1,300 light-years away, and has 8.5 times the mass of Jupiter. The possible moons are roughly three, five and seven times the size of Earth. That is far heavier than anything in our solar system. The planet is probably only about a million years old and may not orbit a star at all."
+    ],
+    "bigPicture": "If these moons are confirmed, it would show that moons around planets are not unique to our solar system. Exomoons also interest scientists searching for life. Some icy moons in our own solar system are thought to have liquid water under their surfaces, kept from freezing by tidal heating and internal radioactivity. Exomoons might one day be studied as possible habitable places, though these particular candidates are described as unusual and nothing in the material says they could support life. Confirming even one would give astronomers a new kind of world to study.",
+    "source": "Phys.org",
+    "date": "2026-12-18T00:40:06.000Z",
+    "link": "https://phys.org/news/2026-12-exomoons-thought-orbit-planets-solar.html",
+    "originalTitle": "'Exomoons' thought to orbit planets beyond the solar system could be places to look for alien life"
    },
    {
     "id": "ourworld-1797528006000-44",
@@ -880,19 +893,6 @@
     "date": "2026-12-13T12:14:08.000Z",
     "link": "https://www.sciencedaily.com/releases/2026/12/261209235644.htm",
     "originalTitle": "Astronomers discover a record-breaking pair of supermassive black holes"
-   },
-   {
-    "id": "ourworld-1797080090000-3",
-    "headline": "NASA's Roman Telescope Releases Billion-Pixel Image of the Carina Nebula With Over 2 Million Stars",
-    "summary": [
-     "NASA's Nancy Grace Roman Space Telescope has produced its first image of the Carina Nebula Complex, a busy star-forming region about 7,500 light-years away. The panorama holds more than 2 million stars and covers roughly 19,000 square light-years. It was made by combining three wide fields of view, and the observations took 9 hours. Earlier telescopes would have needed more than a month to cover the same area at similar sharpness.",
-     "The picture shows stars at nearly every stage of life. One standout is Gum 31, a glowing bubble carved out by radiation from young stars in the cluster NGC 3324. In the lower right is another cluster, NGC 3293, nicknamed the Little Jewel Box Cluster. Many bright stars show a 12-spike pattern, which comes from the supports that hold Roman's secondary mirror and acts as a signature of the telescope's design."
-    ],
-    "bigPicture": "Looking at stars of different ages and surroundings can help astronomers understand how the universe makes and spreads chemical elements, forms new worlds, and changes over time. Roman's planned Galactic Plane Survey will cover the whole Carina region and much more of the Milky Way, and it is expected to reveal tens of billions of stars, including some hidden behind thick dust clouds. Scientists involved say this image is only a small sample of what the telescope is meant to do. What the full survey will actually reveal remains to be seen.",
-    "source": "ScienceDaily",
-    "date": "2026-12-12T12:54:50.000Z",
-    "link": "https://www.sciencedaily.com/releases/2026/12/261212012807.htm",
-    "originalTitle": "NASA’s Roman Telescope captures 2 million stars in a breathtaking billion-pixel image"
    }
   ],
   "wellbeing": [
@@ -921,6 +921,19 @@
     "date": "2026-12-18T04:48:39.000Z",
     "link": "https://www.sciencedaily.com/releases/2026/12/261215075919.htm",
     "originalTitle": "A few days of high-fat eating could fuel inflammation for weeks"
+   },
+   {
+    "id": "wellbeing-1797554496000-1",
+    "headline": "Repeated antibiotic use from childhood linked to higher odds of IBS by age 24",
+    "summary": [
+     "Research presented at UEG Week 2026 found that people who took antibiotics from childhood into early adulthood had higher odds of irritable bowel syndrome (IBS) by age 24. The more antibiotic prescriptions someone had received, the higher those odds tended to be. IBS is a common digestive condition involving abdominal pain and changes in bowel habits, and it affects more than 60 million people across Europe.",
+     "The team looked at 2,853 people in a Swedish birth cohort called BAMSE. Instead of relying on memory, they used official prescription records starting when participants were 9 to 11 years old. By age 24, 10.0% had IBS. Among those with IBS, 87.8% had received antibiotics, compared with 80.2% of those without it. After adjusting for sex and family socioeconomic status, people who had taken antibiotics had 1.5 times the odds of IBS."
+    ],
+    "bigPicture": "This study shows an association only and does not establish that antibiotics cause IBS. The researchers did not test why the link might exist, but one possibility is that repeated antibiotic courses cause lasting changes in the gut microbiome. Larger, long-term studies could help clarify whether antibiotic use comes before IBS and whether timing or antibiotic type matters. The lead author stressed that antibiotics remain important when needed, and that the findings add to the reasons to avoid unnecessary prescriptions.",
+    "source": "ScienceDaily",
+    "date": "2026-12-18T00:41:36.000Z",
+    "link": "https://www.sciencedaily.com/releases/2026/12/261213035423.htm",
+    "originalTitle": "Antibiotic use from childhood linked to higher odds of IBS in young adulthood"
    },
    {
     "id": "wellbeing-1797512849000-0",
@@ -1038,19 +1051,6 @@
     "date": "2026-12-13T05:47:39.000Z",
     "link": "https://www.sciencedaily.com/releases/2026/12/261212222006.htm",
     "originalTitle": "Creatine may help build muscle and strength even without exercise"
-   },
-   {
-    "id": "wellbeing-1797041186000-3",
-    "headline": "Experimental compound rebuilds bone and slows bone loss in older mice, study finds",
-    "summary": [
-     "Researchers at the University of California San Diego School of Medicine tested an experimental compound called NO-Cbi in 22-month-old mice, roughly comparable in age to 70-year-old people. Osteoporosis develops when the body breaks down bone faster than it replaces it. Most current treatments slow bone loss, and few help build new bone. In the mice, the compound encouraged new bone to form and reduced the breakdown of existing bone.",
-     "After three months, treated male mice had more than 50% more spongy bone in their thigh bones than untreated mice. Their bones also showed better internal structure and proved stronger in mechanical tests. The treated mice had less oxidative stress and fewer signs of DNA damage and cellular aging. In lab experiments, bone-forming cells from older mice showed less DNA damage and fewer aging markers after three to five days of exposure to the compound. This suggests that some aging-related cell damage may be eased rather than requiring the affected cells to be removed."
-    ],
-    "bigPicture": "The work has not been tested in humans, so it is too early to say whether it could help people with osteoporosis. The researchers say more studies are needed to show whether the approach is safe and effective. Their next step is to see whether medications that act on the same biological pathway, several of which are already approved for other conditions, offer similar bone benefits to older adults. If that works, it could eventually lead to new treatments that help the body build bone again, but that remains a possibility rather than a result.",
-    "source": "ScienceDaily",
-    "date": "2026-12-12T02:06:26.000Z",
-    "link": "https://www.sciencedaily.com/releases/2026/12/261209235639.htm",
-    "originalTitle": "Scientists discover a way to rebuild aging bones and slow bone loss"
    }
   ]
  }
