@@ -1,7 +1,33 @@
 {
- "updated": "2026-12-19T15:27:07.826Z",
+ "updated": "2026-12-20T15:38:21.503Z",
  "categories": {
   "science": [
+   {
+    "id": "science-1797771601000-3",
+    "headline": "Researchers catch fleeting steps as 'forever chemicals' break down under heat",
+    "summary": [
+     "Scientists at New Jersey Institute of Technology and the University of Missouri have found new evidence of how PFAS, often called \"forever chemicals,\" break down when heated. These chemicals are used in nonstick coatings, water-resistant fabrics and firefighting foams, and their strong chemical bonds make them hard to destroy. Heat sets off a chain of reactions, but many of the in-between compounds last only fractions of a second, so the exact order of events has been hard to confirm.",
+     "The team placed a high-resolution mass spectrometer close to a flame to capture these short-lived compounds before they vanished. They also used isotope labeling and chemical trapping to work out how the compounds formed. The results support proposed pathways in which the molecules' carbon chains gradually shorten and certain bonds, including carbon-carbon, carbon-fluorine and carbon-sulfur, break. In one test, adding hydrogen peroxide during heating improved aspects of the breakdown. The findings appear in Nature Communications."
+    ],
+    "bigPicture": "Many heat-based treatments for PFAS-contaminated soil, waste and used filters were not designed specifically for PFAS, and they can create unwanted compounds that damage equipment or raise maintenance costs. Knowing the in-between steps might help engineers find operating conditions that destroy more PFAS with fewer byproducts, and possibly with less energy and lower costs than simply raising temperatures. That remains a possibility rather than a result. The researchers caution that spotting the first steps does not show the chemicals are fully destroyed, and they still need to track where the fluorine ends up. They also plan to study other PFAS compounds, different treatment conditions and approaches such as electrochemical degradation.",
+    "source": "Phys.org",
+    "date": "2026-12-20T13:00:01.000Z",
+    "link": "https://phys.org/news/2026-12-uncovers-hidden-chemicals.html",
+    "originalTitle": "New research uncovers hidden steps in breaking down 'forever chemicals'"
+   },
+   {
+    "id": "science-1797712201000-9",
+    "headline": "Tiny new shrew species found in Colorado's mountains, a first for the U.S. in decades",
+    "summary": [
+     "Scientists have described a new species of shrew from the southern Rocky Mountains. The Miipuvuchi shrew is about 3 inches (7.6 centimeters) long from nose to rump and weighs less than a nickel. Its name comes from the Ute word for \"tiny.\" It is the first new U.S. land mammal described from newly collected specimens since 1938, when a pocket mouse was found in Texas.",
+     "The work was led by Christy McCain, an ecology and evolutionary biology professor at the University of Colorado Boulder, and published in the Journal of Mammalogy. Seven shrews were accidentally caught in 2012 in traps meant for insects. After studying their bones, teeth and skulls, McCain saw a combination of features not known in other shrews. She caught two more in 2024. CT scans and genomic analysis then showed they belong to a genetically separate branch of the long-tailed shrew genus, Sorex."
+    ],
+    "bigPicture": "The discovery shows that even well-studied regions can still hold unknown animals. McCain thinks other shrew species may be waiting to be found, partly because few researchers study them. She also hopes the find could inspire kids to take an interest in nature and science. She believes the shrew's population is likely pretty good, since the animals are isolated and reproduce quickly, though climate change and human development remain possible threats.",
+    "source": "Phys.org",
+    "date": "2026-12-19T20:30:01.000Z",
+    "link": "https://phys.org/news/2026-12-shrew-rockies.html",
+    "originalTitle": "New shrew found hiding out in the Rockies"
+   },
    {
     "id": "science-1797685204000-5",
     "headline": "Ice age woman's DNA in France reveals far-reaching human contacts 23,000 years ago",
@@ -157,48 +183,35 @@
     "date": "2026-12-14T10:57:00.000Z",
     "link": "https://www.sciencedaily.com/releases/2026/12/261213004658.htm",
     "originalTitle": "45,000-year-old bones reveal we may have had ancient human diets all wrong"
-   },
-   {
-    "id": "science-1797167600000-12",
-    "headline": "Some quantum theories imply time has a tiny, unavoidable uncertainty",
-    "summary": [
-     "An international team of physicists has explored what some unconventional quantum theories would mean for time. The study was led by Nicola Bortolotti, a PhD student at the Enrico Fermi Museum and Research Centre in Rome. It was supported by the Foundational Questions Institute and published in Physical Review Research. The work centers on a long-standing puzzle: tiny particles can exist in several states at once, yet everyday objects always seem to be in one definite place.",
-     "The researchers examined two \"spontaneous collapse\" models, which suggest that quantum systems settle into a single outcome on their own, without anyone measuring them. One is the Diósi-Penrose model, which links this process to gravity. The other is Continuous Spontaneous Localization, which relies on weak random effects that matter more for larger objects. The team drew a quantitative link between the second model and gravitational fluctuations in spacetime for the first time. Their calculations suggest that if either model describes nature, time has a built-in uncertainty, which would set a limit on how precisely any clock could measure it. The predicted effect is far too small for today's atomic clocks, or those expected in the foreseeable future, to detect. The researchers say it has no practical effect on everyday timekeeping."
-    ],
-    "bigPicture": "The result matters less for clocks than for a bigger question in physics: how to reconcile quantum mechanics with gravity. The two theories treat time very differently. Standard quantum mechanics uses it as an outside reference, while general relativity treats it as a dynamic part of the universe. If collapse models turn out to be right, this uncertainty could be one clue to a hidden link between the two. Because these models change the underlying physics, they make predictions that could, at least in principle, be tested against conventional quantum mechanics. Whether that ever happens remains an open question.",
-    "source": "ScienceDaily",
-    "date": "2026-12-13T13:13:20.000Z",
-    "link": "https://www.sciencedaily.com/releases/2026/12/261212222916.htm",
-    "originalTitle": "Time itself may have a tiny flaw that no clock can escape"
-   },
-   {
-    "id": "science-1797140824000-17",
-    "headline": "Fossilized Vomit Hints at How Plesiosaurs Fed and Rested Off Ancient Norway",
-    "summary": [
-     "A paleontologist has identified what he believes is fossilized vomit from plesiosaurs, the long-necked marine reptiles of the Jurassic seas. Dr. Dirk Knaust studied more than 20 of these fossils, called regurgitalites, which ranged from the size of a walnut to the size of a mango. They were found in rock cores taken about 50 kilometers off the coast of Norway, from deposits that formed in ancient river deltas. The work was published in Geological Magazine.",
-     "The shells inside the vomit were a clue. They came from animals that needed steady saltiness, like that of open ocean, yet they turned up in a delta where fresh river water would have made salt levels swing. Knaust concluded that plesiosaurs probably picked up shellfish from the seabed in deeper water, then moved into shallow coastal water and brought up the hard leftovers they could not digest. Their teeth seem poorly suited to crushing shells, so their stomachs may have packed these remains into pellets, much as owls do today."
-    ],
-    "bigPicture": "Fossilized vomit is a rare record of behavior, showing not just what an animal ate but where it went afterward. Knaust suggests plesiosaurs may have rested in shallow coastal waters after hunting in deeper, possibly riskier areas, though this is an interpretation rather than a certainty. The study also shows that drill cores taken for industrial work, here including a CO2 storage site, can hold clues about ancient life. Similar careful comparisons of fossil vomit could help researchers learn more about how other prehistoric animals lived.",
-    "source": "ScienceDaily",
-    "date": "2026-12-13T05:47:04.000Z",
-    "link": "https://www.sciencedaily.com/releases/2026/12/261213004704.htm",
-    "originalTitle": "Fossilized vomit reveals the secret lives of Jurassic sea monsters"
-   },
-   {
-    "id": "science-1797096601000-8",
-    "headline": "Early human relatives butchered a giant elephant in Ethiopia 2.6 million years ago",
-    "summary": [
-     "Researchers working at a site called Ali Toyta 2 in northern Ethiopia's Afar region have found evidence that early human relatives, known as hominins, butchered a giant straight-tusked elephant about 2.6 million years ago. The team found skull fragments and most of the vertebrae and ribs, buried about 9 feet (3 meters) down. Stone tools were scattered among the bones, and some lay underneath them. The work was published in the journal Nature by a team from 29 organizations in nine countries.",
-     "At least 17 sets of stones fit back together like a 3D puzzle, which shows how the toolmakers shaped cutting edges and moved around the carcass. A large hammer-like stone lay among the skull pieces, surrounded by small chips, suggesting that at least one individual went after the fat-rich brain. Tooth marks show that other carnivores also fed on the elephant. Which hominin species did the butchering is still unknown, with Australopithecus and Paranthropus among the possible candidates."
-    ],
-    "bigPicture": "The period from about 3 to 2.5 million years ago was a key one in human evolution, when our ancestors began moving away from a mostly plant-based diet and treating large animals as food. A find like this gives a detailed look at that shift. Eating animals bigger than oneself may be linked to other traits seen in modern humans, such as fueling large brains with calorie-rich food and sharing meals widely. Finding out which species made the tools could help researchers better understand who took these early steps.",
-    "source": "Phys.org",
-    "date": "2026-12-12T17:30:01.000Z",
-    "link": "https://phys.org/news/2026-12-ancient-human-butchered-giant-elephant.html",
-    "originalTitle": "Ancient human relatives butchered a giant elephant 2.6 million years ago, providing snapshot of hominin behavior"
    }
   ],
   "medical": [
+   {
+    "id": "medical-1797717605000-2",
+    "headline": "Natural compound saskemycin attacks tuberculosis bacteria at a previously unknown ribosome site",
+    "summary": [
+     "Tuberculosis, caused by mycobacteria, is the deadliest bacterial infectious disease in the world. An international team from the University of Hamburg, McMaster University in Canada and the University of Illinois Chicago has now described a natural antibiotic that looks promising against it. The compound, called saskemycin, was found in a Streptomyces bacterial strain, a group known for producing natural substances that act against other microbes. The work is published in Nature.",
+     "Saskemycin targets the ribosome, the cell's protein-making machinery, at a spot that no antibiotic in clinical use is known to target. It binds to the decoding center, which keeps certain building blocks from attaching properly. Protein production is disrupted and bacterial growth is held back. The team also found that the bacterium making saskemycin shields itself with two enzymes, SasO and SasN, which alter one building block of its own ribosomal RNA so the compound cannot bind. By adjusting how saskemycin is made, the researchers produced variants that were active against different ranges of bacteria."
+    ],
+    "bigPicture": "Antibiotics that work in a new way are valuable because they act at sites that current medicines do not touch. Saskemycin could become a starting point for new drugs against tuberculosis and possibly a wider range of bacterial infections, though this is only a hope at this stage. The ability to tune which bacteria the compound affects may help researchers design more selective treatments. The study describes the discovery and its mechanism, and the material does not report any testing as a medicine in people.",
+    "source": "Medical Xpress",
+    "date": "2026-12-19T22:00:05.000Z",
+    "link": "https://medicalxpress.com/news/2026-12-natural-antibiotic-tackles-tuberculosis-bacteria.html",
+    "originalTitle": "Natural antibiotic tackles tuberculosis bacteria by hitting a newfound target"
+   },
+   {
+    "id": "medical-1797698401000-6",
+    "headline": "Ready-made T cells that spot solid tumors in three ways show promise in early tests",
+    "summary": [
+     "Researchers at the UCLA Broad Stem Cell Research Center have built an experimental, off-the-shelf T-cell therapy that can recognize cancer in three different ways. It is meant to help with a major problem in solid tumors: cells within one tumor can carry different molecular markers, so some escape therapies that aim at a single target. The work was published in the Proceedings of the National Academy of Sciences.",
+     "The T cells are made from blood stem cells in donated umbilical cord blood. They use two engineered receptors, one aimed at mesothelin on the surface of tumor cells and one that detects fragments of the protein NY-ESO-1. They also use natural killer cell receptors that pick up signs of stress on cancer cells. Because the cells can be frozen and stored, they could be available when needed instead of being made separately for each patient."
+    ],
+    "bigPicture": "Solid tumors such as ovarian and lung cancers have been hard to treat with T-cell therapies, partly because their cells are so varied. This platform might let researchers mix and match receptors to suit different cancers, and a ready-made product could make treatment easier to supply. These are early results from lab dishes and mice, though. More studies are needed to see how the cells handle the more complex tumors found in patients and to establish safety before any clinical testing.",
+    "source": "Medical Xpress",
+    "date": "2026-12-19T16:40:01.000Z",
+    "link": "https://medicalxpress.com/news/2026-12-scientists-ready-cells-solid-tumors.html",
+    "originalTitle": "Scientists engineer ready-to-use T cells that recognize solid tumors in 3 distinct ways"
+   },
    {
     "id": "medical-1797634803000-8",
     "headline": "FDA approves Khondaya, a new treatment for adults with severe Sjögren disease",
@@ -354,48 +367,22 @@
     "date": "2026-12-15T01:40:01.000Z",
     "link": "https://medicalxpress.com/news/2026-12-therapy-term-remission-child-rare.html",
     "originalTitle": "Targeted therapy leads to long-term remission in child with rare kidney cancer"
-   },
-   {
-    "id": "medical-1797127244000-6",
-    "headline": "Researchers map how yew trees make taxol and reproduce it in tobacco plants",
-    "summary": [
-     "Scientists have worked out the full set of biological steps that yew trees use to make taxol, a cancer drug also known as paclitaxel. It is used to treat several cancers, including breast, ovarian and lung cancer. Until now, the exact sequence of reactions inside the tree had never been fully established, even though the drug has been used for decades. The findings were published in Nature Chemical Biology.",
-     "To test their map, the team moved more than twenty yew tree genes into a tobacco relative called Nicotiana benthamiana, a plant often used in research because it grows fast and is easy to modify. The engineered plants produced taxol at levels comparable to those found naturally in yew bark. Today, taxol is made by extracting related compounds from plants and converting them through a long series of complex chemical reactions, which adds to its cost. The researchers say the next challenge is to build plants that carry the yew genes permanently, so the genes do not have to be added each time."
-    ],
-    "bigPicture": "The new pathway acts as a blueprint that could be used in plants, yeast or other systems. If one of these methods proves workable at larger scale, it might make taxol easier to produce and more affordable. The researchers point to possible benefits for low-income countries, where the cost of treatment can be a major barrier. Practical large-scale production has not yet been shown, and more work is needed first.",
-    "source": "ScienceDaily",
-    "date": "2026-12-13T02:00:44.000Z",
-    "link": "https://www.sciencedaily.com/releases/2026/12/261212075349.htm",
-    "originalTitle": "Scientists crack nature’s secret recipe for a lifesaving cancer drug"
-   },
-   {
-    "id": "medical-1797125401000-7",
-    "headline": "Pediatricians widen early measles shot guidance for babies as cases keep spreading",
-    "summary": [
-     "The American Academy of Pediatrics (AAP) has issued new guidance that lets more babies get an early measles-mumps-rubella (MMR) shot. Routinely, children get a first dose at 12 to 15 months and a second between ages 4 and 6. Doctors could already give an extra early dose, called \"Dose 0,\" to babies aged 6 to 11 months who were traveling overseas. Babies in that age range may now also qualify if local measles spread or travel raises their risk of exposure.",
-     "Parents are advised to ask their pediatrician whether an early dose makes sense. Ideally it should be given two or more weeks before a trip, though a later dose still helps. A baby who gets Dose 0 still needs two more doses after the first birthday, at least four weeks apart, and does not need the shot at ages 4 to 6 if finished this way."
-    ],
-    "bigPicture": "The guidance reflects how long measles has been circulating in the U.S., which the AAP says is almost two years. Early shots come with a trade-off: babies vaccinated before age 1, especially at 6 to 8 months, may build weaker long-lasting immunity, so the standard schedule stays in place for lower-risk children. Two doses given after 12 months are about 97% effective, so the early dose is meant as extra protection for higher-risk babies, not a replacement. Families may also lower risk by making sure everyone at home and frequent visitors are fully vaccinated, to protect babies too young for any shot.",
-    "source": "Medical Xpress",
-    "date": "2026-12-13T01:30:01.000Z",
-    "link": "https://medicalxpress.com/news/2026-12-doctors-urge-early-measles-shots.html",
-    "originalTitle": "Doctors now urge early measles shots for more babies"
-   },
-   {
-    "id": "medical-1797112804000-1",
-    "headline": "Short immunotherapy course clears detectable myeloma in most patients in early trial",
-    "summary": [
-     "A phase 2 trial led by researchers at the University of Miami's Sylvester Comprehensive Cancer Center tested a short course of an immunotherapy drug called linvoseltamab in people with multiple myeloma. These patients had already responded well to initial combination therapy, but a very sensitive test still found a small amount of remaining cancer, known as minimal residual disease (MRD). After the short course, 92% of patients no longer had detectable MRD. All 10 patients who had reached the one-year mark were still MRD negative while on standard maintenance therapy.",
-     "Linvoseltamab is an antibody that links immune T cells to myeloma cells so the immune system can attack them. The treatment was given in 28-day cycles, and the number of cycles depended on MRD status. The researchers reported no treatment-related deaths, no cases of cytokine release syndrome or a related nerve-and-brain complication, and no grade 4 adverse events. Common side effects included low white blood cell counts, upper respiratory infections, rash, diarrhea and low platelet counts, and one patient's disease progressed during maintenance therapy. The results were presented at the American Society of Hematology annual meeting."
-    ],
-    "bigPicture": "Multiple myeloma has no established cure, and even patients who respond very well may still carry a few cancer cells that can affect their long-term outlook. These early findings suggest a brief, targeted course might one day offer another option alongside autologous stem cell transplantation, which these patients might otherwise undergo. However, the data are early: only 10 patients had reached the one-year check, and the median follow-up was 7.36 months. Longer follow-up will be needed to show how long the responses last and how this approach compares with existing treatments.",
-    "source": "Medical Xpress",
-    "date": "2026-12-12T22:00:04.000Z",
-    "link": "https://medicalxpress.com/news/2026-12-short-immunotherapy-multiple-myeloma-patients.html",
-    "originalTitle": "Short-course immunotherapy eliminates detectable multiple myeloma in 92% of patients in clinical trial"
    }
   ],
   "technology": [
+   {
+    "id": "technology-1797696601000-0",
+    "headline": "Northwestern Engineers 3D Print Soft, Transparent Artificial Muscles That Can Sense Their Own Movement",
+    "summary": [
+     "Researchers at Northwestern University have developed artificial muscles made from clear, fluid-filled silicone tubes that look like glass noodles. Each fiber has a stretchable silicone shell around a conductive liquid, called an ionic liquid, that works as a soft electrode. When an electric field is applied between fibers, they can stretch, contract or change shape in a way that resembles biological muscle.",
+     "The team made the fibers with an extrusion process that forms the liquid core and the silicone shell at the same time. Ultraviolet light quickly hardens the silicone as it leaves the nozzle, which traps the liquid inside. This lets the researchers print fibers continuously in different shapes and sizes. Changes in the liquid electrodes' resistance can also be tracked, so the fibers have built-in sensing of their own motion."
+    ],
+    "bigPicture": "Soft, quiet and nearly see-through actuators could one day help robots handle fragile objects more gently. They might also let robots observe wildlife underwater without disturbing animals or sensitive ecosystems. The researchers also suggest that smaller versions could be used as artificial muscles in biomedical applications. The team says the approach opens new directions for improvement, and it connects to a wider effort to develop more dexterous robotic hands.",
+    "source": "Tech Xplore",
+    "date": "2026-12-19T16:10:01.000Z",
+    "link": "https://techxplore.com/news/2026-12-liquid-electrodes-silicone-tubes-opportunities.html",
+    "originalTitle": "Liquid electrodes in silicone tubes offer new opportunities for soft, self-sensing artificial muscles"
+   },
    {
     "id": "technology-1797687601000-0",
     "headline": "Iron and zinc replace nickel in salt batteries designed for grid storage",
@@ -421,6 +408,19 @@
     "date": "2026-12-18T17:20:08.000Z",
     "link": "https://techxplore.com/news/2026-12-faster-snap-robot-leg-reacts.html",
     "originalTitle": "Faster than a snap: Robot leg reacts up to 1,000 times faster than nature"
+   },
+   {
+    "id": "technology-1797610808000-9",
+    "headline": "Smarter LiDAR Placement Cuts a Cleaning Robot's Blind Spots in Simulation",
+    "summary": [
+     "Pavement-cleaning robots share space with pedestrians, cyclists, curbs and lampposts, and many use LiDAR, which sweeps laser pulses around to measure distance. A large robot usually needs several of these sensors, and until now designers have mostly chosen where to put them by hand. Researchers at the Singapore University of Technology and Design have described a method that does this automatically, based on where the robot most needs to see. Their paper appears in Scientific Reports.",
+     "The designer supplies a top-down image of the robot's outline, and a simulator checks what each sensor can see, including areas blocked by the robot's own body. Layouts are scored with priority weights: the front counts most, the sides count half as much, and the rear counts least. For a pavement-sweeping robot called Panthera, a typical hand-placed layout with three sensors left 18% of the surrounding area unseen. The optimized layout, using the same three sensors, left 0.3% unseen."
+    ],
+    "bigPicture": "A sensor's placement sets a limit on what a robot can perceive, and software cannot fix a spot that no sensor reaches. Because the method works from a footprint image, such as a design drawing, engineers might be able to use it before building a prototype. So far the work has only been tested in simulation, in a flat 2D plane, and it does not yet account for practical issues like cable routing. The team plans to extend it to 3D, handle moving parts like robotic arms, and test the layouts on real robots against hand-placed ones.",
+    "source": "Tech Xplore",
+    "date": "2026-12-18T16:20:08.000Z",
+    "link": "https://techxplore.com/news/2026-12-robot-eyes-smarter-lidar-sensors.html",
+    "originalTitle": "Where should a robot keep its eyes? A smarter way to place LiDAR sensors"
    },
    {
     "id": "technology-1797588000000-4",
@@ -554,6 +554,32 @@
    }
   ],
   "ai": [
+   {
+    "id": "ai-1797621613000-0",
+    "headline": "AI Lowers the Cost of Working Abroad, but Politics Raises the Cost of Access",
+    "summary": [
+     "A new research article in Rutgers Business Review argues that the cost of doing business across borders has split in two. Coordination costs, such as communicating, translating, quoting prices and serving faraway customers, are falling quickly as AI takes over that work. Permission costs, meaning the price of winning and keeping the right to operate through tariffs, export controls, investment reviews and data rules, are rising as governments link market access to national security.",
+     "The authors use Nvidia's H200 chips as an example. Washington cleared their sale to China in December 2025, and Chinese buyers reportedly ordered more than 2 million. On Nov. 16, the U.S. Commerce Department barred advanced American chips from foreign data centers serving Chinese customers remotely, and Nvidia said the next day it would stop selling the H200 in China. The researchers say the company could still reach its customers; what it lost was permission."
+    ],
+    "bigPicture": "The research suggests that success in global business may depend less on how well a company coordinates and more on how well it manages access. Companies might need to track where their products end up two or three steps down the supply chain, since limited visibility is described as a major risk. Skills such as checking AI output for errors and predicting how foreign regulators will react could become more valuable, while routine research and language skills alone may lose value. Small startups that can operate globally from day one might also be the most exposed to rising barriers, and the authors say predictable trade rules would help companies plan.",
+    "source": "Tech Xplore",
+    "date": "2026-12-18T19:20:13.000Z",
+    "link": "https://techxplore.com/news/2026-12-ai-cheaper-global-politics-harder.html",
+    "originalTitle": "AI makes it cheaper to go global. Politics makes it harder"
+   },
+   {
+    "id": "ai-1797619209000-1",
+    "headline": "UC Santa Cruz team runs billion-parameter language model on just 2.5 watts",
+    "summary": [
+     "Engineers at the University of California, Santa Cruz, led by Assistant Professor Jason Eshraghian, built what they believe is the most energy-efficient language model of its size. Their design drops matrix multiplication, the math-heavy step at the core of most modern AI. It uses much lighter operations inspired by how the brain works. The study appears in Nature Computational Science.",
+     "The team worked with Intel and ran the model on its Loihi 2 neuromorphic chip. The model produced about 100 tokens, roughly 100 words, per second using 2.5 watts, about what a small LED nightlight needs. Eshraghian says it used over 96% less energy than comparable transformer models on GPUs. The model comes in three sizes: 370 million, 1.3 billion and 2.7 billion parameters."
+    ],
+    "bigPicture": "Running useful language models on very little power could make AI cheaper to operate. Eshraghian points out that models of this size could run on devices like phones or wearables, which larger models cannot. They could also handle smaller tasks or work alongside other models on harder problems. The researchers say smaller, effective models might give AI companies a lower-cost option instead of relying on trillion-parameter systems. Whether this approach carries over to other hardware and uses remains to be seen.",
+    "source": "Tech Xplore",
+    "date": "2026-12-18T18:40:09.000Z",
+    "link": "https://techxplore.com/news/2026-12-world-energy-efficient-billion-parameter.html",
+    "originalTitle": "World's most energy-efficient billion-parameter LLM uses brain-inspired chips"
+   },
    {
     "id": "ai-1797603605000-5",
     "headline": "Evolution-Inspired AI Points Toward Cameras Built for Machines, Not Human Eyes",
@@ -713,6 +739,19 @@
   ],
   "ourworld": [
    {
+    "id": "ourworld-1797710402000-5",
+    "headline": "Roman Space Telescope's First Images Show It Is Working Well",
+    "summary": [
+     "The first images from NASA's new Nancy Grace Roman Space Telescope were shown on Dec. 7 at the American Geophysical Union meeting in San Francisco. Cornell's Dmitry Savransky, who leads part of the project, says they show how well the telescope is performing. He also says these very first results rival, and sometimes surpass, data gathered over decades with other facilities. Five datasets were released, and only the images of Beta Carinae, a nearby star in the constellation Carina, used the coronagraph.",
+     "A coronagraph blocks the direct light from a bright star so that dimmer things nearby, such as exoplanets, can be seen. It works in repeated rounds: data goes to Earth, new commands are calculated and sent back, and more of the star's light is cancelled each time. The team is still analyzing how well it did compared with pre-launch predictions, and its true limits will not be clear until it has more observing time. Plans for January and February include a handful of bright nearby stars with known exoplanets and disks, plus some wide-field observations."
+    ],
+    "bigPicture": "Roman is designed to tackle big questions about dark energy, exoplanets and infrared astrophysics. Its 2.4-meter mirror is the same size as Hubble's, and it will be the first to attempt direct imaging of exoplanets in visible light. If the coronagraph keeps performing well, it could bring that goal closer. The team also expects the wide-field instrument to keep monitoring the galactic bulge of the Milky Way whenever it is in view, which could reveal parts of the universe not seen before.",
+    "source": "Phys.org",
+    "date": "2026-12-19T20:00:02.000Z",
+    "link": "https://phys.org/news/2026-12-images-roman-telescope-bright-future.html",
+    "originalTitle": "First images from Roman telescope foretell bright future"
+   },
+   {
     "id": "ourworld-1797647719000-4",
     "headline": "Tectonic forces near Japan may have helped pull Baja California from Mexico",
     "summary": [
@@ -724,6 +763,19 @@
     "date": "2026-12-19T02:35:19.000Z",
     "link": "https://www.sciencedaily.com/releases/2026/12/261214215233.htm",
     "originalTitle": "How powerful forces near Japan helped rip Baja California away from Mexico"
+   },
+   {
+    "id": "ourworld-1797622808000-17",
+    "headline": "November 2026 Was Over 2°C Above Preindustrial Levels, and El Niño Was Only One Cause",
+    "summary": [
+     "For the first time in modern records, the global average surface air temperature for a whole month, November 2026, was more than 2 degrees Celsius (3.6 degrees Fahrenheit) warmer than in preindustrial times. The article says the main driver of long-term warming is human activity. Burning coal, oil and natural gas releases carbon dioxide, which stays in the air for decades to centuries and traps heat near Earth's surface.",
+     "A very strong El Niño added a temporary boost. The article says El Niño usually changes global temperature by about 0.1 to 0.2 degrees Celsius, and that the 2026–2027 event is likely the strongest on record. Unusual air circulation over northern continents and the Arctic, along with little or no snow cover there, also helped make the month so warm."
+    ],
+    "bigPicture": "One hot month does not mean the long-term limit in the Paris climate agreement has been passed, since that limit refers to warming sustained over several years. Still, the article says rising temperatures are increasing the risks of extreme weather, marine heat waves and higher sea levels. El Niño's extra warmth is expected to fade after 2027, and the planet could swing toward its cooler counterpart, La Niña. The underlying warming from greenhouse gases would remain, though, so heat and heavy rain could stay serious concerns.",
+    "source": "Phys.org",
+    "date": "2026-12-18T19:40:08.000Z",
+    "link": "https://phys.org/news/2026-12-drove-extraordinary-storms-el-nio.html",
+    "originalTitle": "What drove 2026's extraordinary heat and storms? El Niño is only part of the answer"
    },
    {
     "id": "ourworld-1797591601000-16",
@@ -880,19 +932,6 @@
     "date": "2026-12-13T22:00:01.000Z",
     "link": "https://phys.org/news/2026-12-images-nasa-roman-telescope-distant.html",
     "originalTitle": "First images from NASA's Roman telescope show the distant cosmos as we've never seen it before"
-   },
-   {
-    "id": "ourworld-1797164048000-11",
-    "headline": "Telescopes confirm closest pair of supermassive black holes from the early universe",
-    "summary": [
-     "Astronomers using NASA's Chandra X-ray Observatory have confirmed a record-breaking pair of supermassive black holes in a distant system called MG B2016+112. The two black holes are only 570 light-years apart. That makes them the closest confirmed pair from a time when the universe was about two billion years old. The system lies roughly 11.8 billion light-years from Earth.",
-     "Normally, telescopes cannot tell two black holes apart at such a small separation and such a great distance. The team got around this with gravitational lensing, where a massive object between us and a faraway source bends and magnifies its light. Earlier observations showed at least one black hole, but the second object might have been a magnified jet of material from the first. Deeper Chandra observations showed that its X-rays could only be explained by a second black hole hidden inside a thick cocoon of gas and other material. X-rays can pass through that cocoon, which blocks many other kinds of light. The findings appear in two coordinated studies in The Astrophysical Journal and The Astrophysical Journal Letters, which combine Chandra data with measurements from the Very Large Telescope's MUSE instrument."
-    ],
-    "bigPicture": "The researchers suspect the black holes came together when their host galaxies collided and merged, so this pair may help explain how very large black holes and their galaxies grew in the billions of years after the Big Bang. The two are not yet bound to each other, which would require a distance of well under 100 light-years. If gravity from surrounding stars and gas keeps drawing them closer, they could eventually orbit each other tightly enough to produce gravitational waves. That process could take about two billion years and might end with a single, more massive black hole.",
-    "source": "ScienceDaily",
-    "date": "2026-12-13T12:14:08.000Z",
-    "link": "https://www.sciencedaily.com/releases/2026/12/261209235644.htm",
-    "originalTitle": "Astronomers discover a record-breaking pair of supermassive black holes"
    }
   ],
   "wellbeing": [
@@ -1025,32 +1064,6 @@
     "date": "2026-12-14T10:31:34.000Z",
     "link": "https://www.sciencedaily.com/releases/2026/12/261214013840.htm",
     "originalTitle": "5 things Stanford scientists say you’re getting wrong about protein"
-   },
-   {
-    "id": "wellbeing-1797168351000-0",
-    "headline": "Small study finds some weight-loss drug users eat too little and miss key nutrients",
-    "summary": [
-     "A small exploratory study in BMJ Nutrition Prevention & Health looked at people taking appetite-suppressing medications such as Wegovy and Mounjaro. Researchers asked 14 patients from one general practice in England to record everything they ate over two days. They compared the results with UK recommended nutrient levels.",
-     "On average, participants ate about 1,231 calories a day, roughly 58.5% of their estimated energy needs. Three people reported under 800 calories daily. Protein intake was well above the recommended amount, but more than three-quarters fell short on fiber and vitamin D, and half fell short on iron. None reached the recommended 400 grams of fruit and vegetables a day."
-    ],
-    "bigPicture": "Appetite-suppressing medications are widely used, yet this study suggests that eating far less can go unnoticed without regular check-ins. The researchers point out that current UK dietary advice was not designed for people on these drugs and that no drug-specific nutritional monitoring framework exists. If larger studies find similar patterns, routine dietary assessments and more structured nutritional guidance might become part of care. For now, the findings are a prompt for further research rather than proof, and anyone with concerns about their diet while on these medications could talk with their healthcare provider.",
-    "source": "ScienceDaily",
-    "date": "2026-12-13T13:25:51.000Z",
-    "link": "https://www.sciencedaily.com/releases/2026/12/261213004700.htm",
-    "originalTitle": "Popular weight-loss drugs may have a hidden health risk that users don’t even notice"
-   },
-   {
-    "id": "wellbeing-1797140859000-1",
-    "headline": "Creatine supplement linked to lean tissue and strength gains in middle-aged adults, even without workouts",
-    "summary": [
-     "Researchers at Texas A&M University ran a 12-week study of healthy adults aged 45 to 65 to see how creatine supplementation affects muscle and body composition. A total of 64 people completed it. Participants chose whether to join a structured exercise and weight loss diet program or stay outside it, and within each group they were randomly given either 10 grams of creatine monohydrate or a placebo daily. Among those who did not follow the exercise program, the creatine takers gained about 2.4 pounds of lean tissue and improved their leg press and bench press strength.",
-     "The authors note that lean tissue includes water, and creatine can increase water held in muscle cells, so the gain does not necessarily equal new muscle. Still, the strength improvements suggest the benefit went beyond body composition. In the exercise group, which did resistance and aerobic training three times a week and followed a moderately reduced-calorie diet, those taking creatine gained nearly three pounds of lean tissue and lowered body fat. They also had a larger drop in body fat percentage, while the placebo group saw little change in lean tissue. Creatine did not appear to add any improvement in aerobic capacity."
-    ],
-    "bigPicture": "Muscle mass and strength decline naturally with age, and that can eventually lead to sarcopenia, which affects mobility, balance and independence. Findings like these suggest creatine could possibly help people keep muscle while losing fat, which is a common challenge when cutting calories. This was a fairly small study of 12 weeks, so more research would be needed to confirm the results and show how far they apply. Anyone curious about supplements may want to talk with a health professional first.",
-    "source": "ScienceDaily",
-    "date": "2026-12-13T05:47:39.000Z",
-    "link": "https://www.sciencedaily.com/releases/2026/12/261212222006.htm",
-    "originalTitle": "Creatine may help build muscle and strength even without exercise"
    }
   ]
  }
