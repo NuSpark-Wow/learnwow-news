@@ -1,7 +1,33 @@
 {
- "updated": "2026-12-24T17:09:34.538Z",
+ "updated": "2026-12-25T17:11:31.449Z",
  "categories": {
   "science": [
+   {
+    "id": "science-1798120803000-30",
+    "headline": "Researchers Use AI and Statistics to Read and Check Ancient Babylonian Sky Records",
+    "summary": [
+     "Babylonian astronomers once wrote down what they saw in the night sky, including where the moon, planets and stars appeared. They also noted the weather, commodity prices, river levels and major events. These Astronomical Diaries were written in Akkadian on clay tablets over roughly six centuries. Researchers describe them as the longest-running data collection project in human history.",
+     "At the University of Chicago, Aaron Schein and Chris Wolfram are working with Brown University's John Steele. They use a large language model (LLM) to pull observations out of the text. Because LLMs can make mistakes, a statistical model then compares each observation with where celestial objects really were on that date. When something does not match, the team looks for the cause. It could be the AI, a translation, digitization, the calendar conversion or even the ancient observer. The findings are used to fix errors, and the process repeats."
+    ],
+    "bigPicture": "The team's immediate goal is a comprehensive database of the observations, plus open-source code for other researchers. The model might also help date tablets whose dates are missing or uncertain, or flag dates that may be wrong. A more complete, searchable dataset could eventually help people study long-term changes in prices and climate. The same approach of checking AI output against domain knowledge could, in principle, work for other records that describe things that can be modeled independently.",
+    "source": "Phys.org",
+    "date": "2026-12-24T14:00:03.000Z",
+    "link": "https://phys.org/news/2026-12-stars-ai-decipher-ancient-babylonian.html",
+    "originalTitle": "Looking to the stars, researchers use AI to decipher ancient Babylonian Astronomical Diaries"
+   },
+   {
+    "id": "science-1798107895000-34",
+    "headline": "Two baboons skip easy food rewards to pick harder puzzle tasks",
+    "summary": [
+     "Researchers in France studied 22 baboons to see whether monkeys might enjoy learning for its own sake. The animals live at the CNRS Primatology Station and used a touchscreen to pick tasks in which they earned food by choosing the correct symbol. Some tasks were harder than others, with zero to three wrong symbols shown beside the right one. The baboons could enter or leave the testing area whenever they liked, and the work was led by Noëmon Baudouin of Paris Sciences et Lettres University.",
+     "Once each animal had finished 1,500 trials, the team used mathematical models to look at what drove its choices. Most baboons mainly picked the easiest task, about two-thirds of the time. Two of them, Mako and Lome, preferred harder tasks even though easier ones were available. The researchers say this fits with the idea that the chance to learn and improve can be rewarding in itself. The results were published on December 9, 2026, in PLOS One."
+    ],
+    "bigPicture": "Until now, the drive to learn just for the pleasure of it had only been documented in humans, so this result hints that the trait may not be ours alone. The researchers urge caution, though. The group was small, the baboons were captive and well trained, and the team says comparisons with humans are tempting but premature. They also cannot yet say whether the baboons are tracking their own progress, since task difficulty is only an indirect measure. Future studies could test more natural, wild-like challenges and measure learning progress directly, which might make it easier to compare what motivates learning across species.",
+    "source": "ScienceDaily",
+    "date": "2026-12-24T10:24:55.000Z",
+    "link": "https://www.sciencedaily.com/releases/2026/12/261222065115.htm",
+    "originalTitle": "Scientists discover a surprisingly human trait in baboons"
+   },
    {
     "id": "science-1798046860000-30",
     "headline": "Swedish researchers turn balsa wood into a strong, clear, bendable film",
@@ -131,48 +157,35 @@
     "date": "2026-12-19T13:00:04.000Z",
     "link": "https://phys.org/news/2026-12-woman-france-years-siberian-dna.html",
     "originalTitle": "A woman buried in France 23,000 years ago carried Siberian DNA, revealing long-distance contacts during the ice age"
-   },
-   {
-    "id": "science-1797609605000-1",
-    "headline": "Scientists grow glowing wood using a fungus, and the light can last for years",
-    "summary": [
-     "Researchers have created a \"biohybrid\" wood that gives off a blue-green glow, powered by a living bioluminescent fungus. The work is described in a paper in the journal Matter & Light. It was inspired by foxfire, a natural effect in which fungi make tree trunks shine. Aristotle wrote the earliest known description of it and called it \"cold fire.\"",
-     "The team soaked blocks of European ash, European beech, Norway maple and Scots pine in a mix of water, malt extract and tiny cellulose fibers. They then infected the blocks with a fungus called Desarmillaria tabescens. Over several months, the fungus grew rootlike structures deep into the wood. Wood from all four species glowed brightest after three to four months. The researchers also made a necklace from the Norway maple wood."
-    ],
-    "bigPicture": "This work shows that a natural glow can be reproduced and kept going in a lab, using wood and a living fungus instead of electricity. The researchers hope it could one day inspire jewelry that shines in the dark or wooden sculptures that light up a room. Turning it into everyday objects may be difficult, since the wood needs to stay hydrated and slowly decays. Whether it ever moves beyond a novelty will depend on how well those limits can be managed.",
-    "source": "Phys.org",
-    "date": "2026-12-18T16:00:05.000Z",
-    "link": "https://phys.org/news/2026-12-lab-grown-foxfire-wood-years.html",
-    "originalTitle": "Lab-grown foxfire gives wood a glow that can last for years"
-   },
-   {
-    "id": "science-1797602404000-13",
-    "headline": "Army ants tend to wounded nestmates during raids, and it helps colonies grow",
-    "summary": [
-     "Army ants of the species Eciton burchellii raid the forests of Central and South America in huge groups, attacking the nests of other ants. Those ants defend themselves, so the raids are costly. A new study in the Proceedings of the National Academy of Sciences reports that, on average, 1 in 9 raiding workers gets an open wound, which comes to around 100,000 injured ants per colony.",
-     "The researchers found that the ants care for the injured in two stages. During the raid, an injured ant curls its abdomen under its body and opens its mandibles, which draws nestmates to it. A nestmate then licks the wound for many minutes at a time. Later, in the bivouac, the ants' mobile nest made of their own bodies, the wounds are treated with antimicrobial secretions from the metapleural gland. Ants with infected wounds die without this treatment, but with it they survive as often as ants with uninfected wounds."
-    ],
-    "bigPicture": "Earlier work by the same team found wound care in other ant species, but only in much smaller colonies. This study challenges the assumption that caring for the injured pays off only in small colonies, where each individual is especially valuable. A model in the study estimated that colony growth would be about 32% lower without wound care, partly because recovered workers return to later raids. The researchers say this is the first description of on-site care of this kind in animals, so it may prompt new questions about how care for the injured develops in large animal societies.",
-    "source": "Phys.org",
-    "date": "2026-12-18T14:00:04.000Z",
-    "link": "https://phys.org/news/2026-12-army-ants-aid-wounded-nestmates.html",
-    "originalTitle": "Army ants give first aid to wounded nestmates while raids are still underway"
-   },
-   {
-    "id": "science-1797593568000-35",
-    "headline": "Ancient Animal Waste May Have Helped Spark an Explosion of Early Marine Life",
-    "summary": [
-     "Scientists led by Flinders University in Australia suggest that animal poop may have helped drive the Cambrian Explosion, which began about 540 million years ago. In this relatively brief period, complex marine ecosystems emerged and most major animal groups began to appear. The team, which includes researchers from Australia and Germany, calls the idea the 'fecal revolution.' Their proposal was published in the journal Trends in Ecology & Evolution.",
-     "The researchers looked at fossil evidence from more than 35 deposits around the world. It shows fossilized waste and digestive structures becoming larger, more varied and more complex as the Cambrian went on. As animals developed more advanced digestive systems, they could eat a wider range of foods. Their waste may then have spread nutrients and organic carbon through the oceans, possibly supporting more diverse ecosystems. The authors say this is one factor among others, such as rising oxygen levels, and that it has often been overlooked."
-    ],
-    "bigPicture": "This work offers another way to think about why animal life diversified so quickly long ago. It points to something as ordinary as waste as a possible part of the story. The researchers link the way ancient feeding habits moved nutrients and carbon around to the conditions we see in modern oceans, and later on land. The idea is a proposal, so it may prompt further study of how digestion and ecosystems shaped each other.",
-    "source": "ScienceDaily",
-    "date": "2026-12-18T11:32:48.000Z",
-    "link": "https://www.sciencedaily.com/releases/2026/12/261214013835.htm",
-    "originalTitle": "How prehistoric poop may have changed life on Earth forever"
    }
   ],
   "medical": [
+   {
+    "id": "medical-1798203601000-1",
+    "headline": "Gene-editing therapy gives people with sickle cell disease long stretches free of severe pain",
+    "summary": [
+     "A final report from a phase 3 trial looked at exa-cel, a one-time gene-editing treatment for severe sickle cell disease. In this inherited disorder, abnormal hemoglobin makes red blood cells stiff and crescent-shaped. These cells can block blood flow, which leads to severe pain attacks, anemia and, over time, organ damage. The trial followed 46 patients, ages 12 to 35 at enrollment, for an average of 4.6 years. Some were followed for up to seven years.",
+     "Every patient went at least 12 months in a row without a severe pain crisis, and on average patients went 3.9 years without one. Yearly crisis rates dropped by 93.1%, and more than 82% had no crises during the whole follow-up. Eight patients (18%) did have a crisis after their first crisis-free year, and four of them were hospitalized. Those who had later episodes generally had much shorter hospital stays, and none needed a blood transfusion or developed serious organ problems. Kidney, heart and lung function improved, and teens and adults reported a better quality of life."
+    ],
+    "bigPicture": "Most current sickle cell treatments manage symptoms, and donor stem cell transplants are limited by the difficulty of finding a matched donor and by risks of rejection and immune complications. Because exa-cel edits a patient's own stem cells, it points to a possible alternative that avoids those problems. Forty-five of the 46 patients have joined an extension study that may follow them for up to 13 years. That study could show whether the benefits last and whether rare or delayed complications appear.",
+    "source": "Medical Xpress",
+    "date": "2026-12-25T13:00:01.000Z",
+    "link": "https://medicalxpress.com/news/2026-12-crispr-gene-years-relief-severe.html",
+    "originalTitle": "CRISPR gene editing delivers years of relief from severe sickle cell crises"
+   },
+   {
+    "id": "medical-1798202018000-2",
+    "headline": "Year-long exercise program cuts time spent in atrial fibrillation, Norwegian trial finds",
+    "summary": [
+     "A clinical trial from Norway, published in The BMJ, tested whether structured exercise can help people with atrial fibrillation, a common heart rhythm disorder in which the heartbeat is irregular and often fast. The study included 295 patients with non-permanent atrial fibrillation. They were around 64 years old on average, and about 70% were men. None had been meeting recommended activity levels. Each person wore a monitor that continuously tracked their heart rhythm.",
+     "Patients were randomly assigned to either standard medical care alone or standard care plus a 12-month program of supervised exercise sessions and online exercise training. The exercise group spent 3.9% of the time in atrial fibrillation, compared with 7.1% in the usual care group, a 45% relative reduction. They also had better cardiorespiratory fitness, fewer hospital admissions related to the condition, and fewer procedures to control heart rhythm. Quality of life improved in both groups, with no meaningful difference between them."
+    ],
+    "bigPicture": "Guidelines already recommend personalized exercise for people with atrial fibrillation, yet few patients take part, and structured programs are hard to find. This trial adds evidence from continuous heart monitoring, and the program needed relatively modest healthcare staffing. The authors note limitations: participants and researchers knew who was in which group, and the results may not apply to other patient groups or healthcare systems. In an accompanying editorial, Australian researchers called the trial an important step toward making exercise a core part of treatment, and said the next challenge is fitting such programs into healthcare systems while respecting each patient's needs and preferences.",
+    "source": "ScienceDaily",
+    "date": "2026-12-25T12:33:38.000Z",
+    "link": "https://www.sciencedaily.com/releases/2026/12/261219011215.htm",
+    "originalTitle": "Scientists find a surprisingly effective way to reduce irregular heartbeats"
+   },
    {
     "id": "medical-1798131606000-0",
     "headline": "Human brainstem cell atlas could guide obesity drugs with less nausea",
@@ -328,22 +341,35 @@
     "date": "2026-12-18T18:20:05.000Z",
     "link": "https://medicalxpress.com/news/2026-12-drug-experimental-alzheimer-treatment-brain.html",
     "originalTitle": "New drug design helps experimental Alzheimer's treatment reach the brain"
-   },
-   {
-    "id": "medical-1797556804000-33",
-    "headline": "Study links lingering spike protein in tiny blood vessels to long COVID",
-    "summary": [
-     "Researchers report that in people with long COVID, the virus's spike protein was found in small blood vessels months to years after the infection had cleared. The study, published in The American Journal of Pathology, also looked at mice that were given the spike protein alone, without the live virus. In those mice, the protein lodged in small vessels and caused short-term inflammation and a lasting narrowing of the vessels.",
-     "The team also found more ACE2, the receptor the virus uses to enter cells, in the small blood vessels of people with long COVID than in the control group. In the mice, ACE2 rose sharply after six weeks of exposure to the spike protein. One researcher said that higher ACE2 might make some people more susceptible to long COVID. The authors note that the spike antibody used needs further validation, and that long COVID is probably caused by more than one mechanism."
-    ],
-    "bigPicture": "Long COVID affects many people, and about 10% of those who recover from COVID are reported to have lasting symptoms such as fatigue, headache and brain fog. This work adds scarring and stiffening of tiny blood vessels, with reduced blood flow, to the damage already linked to the condition. The researchers suggest that long COVID might one day be prevented by neutralizing the spike protein or by keeping it from lodging in small vessels. That remains a possibility rather than a proven approach, and the results will need further checking.",
-    "source": "Medical Xpress",
-    "date": "2026-12-18T01:20:04.000Z",
-    "link": "https://medicalxpress.com/news/2026-12-key-covid-viral-spike-protein.html",
-    "originalTitle": "The key to understanding long COVID may be the viral spike protein"
    }
   ],
   "technology": [
+   {
+    "id": "technology-1798192800000-0",
+    "headline": "Tiny trackers let scientists follow butterflies and bumblebees in new detail",
+    "summary": [
+     "Researchers are now attaching very small trackers to insects such as butterflies and bumblebees. Until recently, tracking devices were too big and heavy for creatures this small. A transmitter called BluMorpho weighs less than a grain of rice and has a small solar panel and a two-inch antenna. Jaret Daniels, an entomologist at the University of Florida, used his phone to watch one monarch butterfly travel north from central Florida toward southeastern Ohio.",
+     "The US Fish and Wildlife Service is using the same tags on bumblebees near a recently restored prairie in Illinois. One bumblebee crossed the Mississippi River 30 times in four days, which hints that it feeds on one side and nests on the other. Another flew 14 miles in a day. The tags have limits: they work like Apple AirTags, so a Bluetooth-enabled phone must be nearby, which makes remote areas hard to cover. They also cost $200 each, so the University of Florida has 20 and the USFWS uses 18. Even so, Ryan Norris of the University of Guelph says researchers now get thousands of locations where they once got none."
+    ],
+    "bigPicture": "Pollinator numbers are falling because of habitat destruction and climate change, so even small details about how insects move could help guide conservation choices. If prices drop and the devices become easier to get, scientists could gather far more data on the journeys that pollinate plants and support food webs. That might help efforts to protect struggling pollinators, though for now the number of tracked insects is very small.",
+    "source": "MIT Technology Review",
+    "date": "2026-12-25T10:00:00.000Z",
+    "link": "https://www.technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects/",
+    "originalTitle": "Tiny trackers are unlocking the lives of insects"
+   },
+   {
+    "id": "technology-1798146001000-1",
+    "headline": "Open-source software relies on unpaid work, and that creates security risks",
+    "summary": [
+     "Much of the internet runs on open-source software, whose code anyone can study, use, change and share. It is often looked after by small teams of unpaid developers. Open-source parts are found in 98% of commercial software, with around 1,200 components in a typical application. In October, two serious flaws in PHP, the language behind around 70% of websites, let attackers take over web servers and steal passwords and other data. Researchers found them in August with help from AI, after they had gone unnoticed for more than a decade.",
+     "Details of the flaws leaked early, and Cloudflare saw thousands of attack attempts before a fix arrived on Oct. 21. Within a day, that number rose to millions. Government websites across Europe went offline, and authorities including the U.K.'s National Cyber Security Centre advised taking unpatched systems offline. The author interviewed maintainers, who described limited time and energy and growing stress as requests pile up. Funding tends to go to visible, short-term results rather than the upkeep that keeps things from breaking. The PHP Foundation received about $730,000 in 2025, far less than its users saved. The article suggests sharing the cost through regulation such as the EU Cyber Resilience Act, public purchasing rules that require suppliers to give back, and funding schemes for critical projects."
+    ],
+    "bigPicture": "Many everyday services, from government portals to online shops, rest on shared software that few people think about. If the upkeep stays underfunded, similar flaws could keep appearing, and attackers using AI tools might find them faster than stretched maintainers can fix them. If companies and governments share the cost more fairly, through rules, purchasing requirements or steady funding, maintainers might get the time and tools to find problems earlier. How well these ideas work would depend on how strictly they are enforced and how much money is actually put in.",
+    "source": "Tech Xplore",
+    "date": "2026-12-24T21:00:01.000Z",
+    "link": "https://techxplore.com/news/2026-12-internet-unpaid-gift-hackers-problem.html",
+    "originalTitle": "The internet depends on unpaid work, and it's a gift to hackers—how to solve the problem"
+   },
    {
     "id": "technology-1798044006000-13",
     "headline": "Transistor-Based Artificial Neurons Link Two Lab-Grown Neural Networks and Sync Their Firing",
@@ -486,35 +512,22 @@
     "date": "2026-12-18T17:20:08.000Z",
     "link": "https://techxplore.com/news/2026-12-faster-snap-robot-leg-reacts.html",
     "originalTitle": "Faster than a snap: Robot leg reacts up to 1,000 times faster than nature"
-   },
-   {
-    "id": "technology-1797610808000-9",
-    "headline": "Smarter LiDAR Placement Cuts a Cleaning Robot's Blind Spots in Simulation",
-    "summary": [
-     "Pavement-cleaning robots share space with pedestrians, cyclists, curbs and lampposts, and many use LiDAR, which sweeps laser pulses around to measure distance. A large robot usually needs several of these sensors, and until now designers have mostly chosen where to put them by hand. Researchers at the Singapore University of Technology and Design have described a method that does this automatically, based on where the robot most needs to see. Their paper appears in Scientific Reports.",
-     "The designer supplies a top-down image of the robot's outline, and a simulator checks what each sensor can see, including areas blocked by the robot's own body. Layouts are scored with priority weights: the front counts most, the sides count half as much, and the rear counts least. For a pavement-sweeping robot called Panthera, a typical hand-placed layout with three sensors left 18% of the surrounding area unseen. The optimized layout, using the same three sensors, left 0.3% unseen."
-    ],
-    "bigPicture": "A sensor's placement sets a limit on what a robot can perceive, and software cannot fix a spot that no sensor reaches. Because the method works from a footprint image, such as a design drawing, engineers might be able to use it before building a prototype. So far the work has only been tested in simulation, in a flat 2D plane, and it does not yet account for practical issues like cable routing. The team plans to extend it to 3D, handle moving parts like robotic arms, and test the layouts on real robots against hand-placed ones.",
-    "source": "Tech Xplore",
-    "date": "2026-12-18T16:20:08.000Z",
-    "link": "https://techxplore.com/news/2026-12-robot-eyes-smarter-lidar-sensors.html",
-    "originalTitle": "Where should a robot keep its eyes? A smarter way to place LiDAR sensors"
-   },
-   {
-    "id": "technology-1797588000000-4",
-    "headline": "AI Data Centers' Off-Grid Gas Engines Could Raise Methane Emissions, Analysts Warn",
-    "summary": [
-     "Developers of large data centers linked to Anthropic, Google, Meta, and OpenAI plan to power them at least partly with reciprocating engines. These engines use pistons, like a car engine, and they let some unburned methane escape. This is called methane slip. Methane is a powerful greenhouse gas. The details come from October figures by the market research firm Cleanview.",
-     "Climate scientist Zeke Hausfather estimates that data centers running on these engines can create 70% more greenhouse gas pollution per megawatt-hour than ones using the grid, based on average US electricity emissions. Per EPA figures, a natural-gas turbine may release about 0.02% of its methane, while a four-stroke reciprocating engine near full capacity emits around 2.8%. Cleanview counts about 100 proposals for off-grid data center power plants, totaling more than 115 gigawatts. More than 50 of them would use these engines, with a combined capacity above 40 gigawatts."
-    ],
-    "bigPicture": "The article shows a tradeoff between how quickly AI computing can be built and how much climate pollution it causes. One analysis by Olya Irzak of Frost Methane imagines 50 gigawatts of these engines running around the clock. It found that this could add the equivalent of 380 million tons of carbon dioxide a year, though she stresses this is a scenario and not a forecast. If many of the proposed projects are built, the extra emissions could become significant. How much actually happens will depend on which projects go ahead and how the engines are run.",
-    "source": "MIT Technology Review",
-    "date": "2026-12-18T10:00:00.000Z",
-    "link": "https://www.technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom/",
-    "originalTitle": "The shocking methane math of the data center boom"
    }
   ],
   "ai": [
+   {
+    "id": "ai-1798143601000-0",
+    "headline": "OpenAI's Sam Altman says AI has hit a turning point, asks for federal agency",
+    "summary": [
+     "OpenAI CEO Sam Altman wrote in a social media post on Wednesday that AI models are now smarter than people in some important ways. He called this a qualitative shift that needs the attention of the federal government. He repeated his proposal for a federal agency to help regulate AI, and said OpenAI's commitment to safety does not depend on whether or how governments regulate it. He added that the company has substantially slowed the rate of its capability improvement to focus on safety and security.",
+     "Altman said the agency would have two goals: protecting people from serious harms AI could cause, and making sure everyone has abundant access to the technology and its benefits. He said it should limit how smart AI can be relative to people so that people stay in control. It would focus only on the handful of companies building the most advanced systems, and only on systems reasonably capable of causing catastrophic harm. Earlier this month, he and OpenAI President Greg Brockman met lawmakers in Washington to pitch the idea."
+    ],
+    "bigPicture": "The debate shows that some people inside the AI industry are asking for clearer public rules, while others question whether the technology is moving too fast to manage. If a federal agency were created, it could set capability limits and safety standards for the most advanced systems. Nanda's comments suggest that building those standards could be hard, because reliable ways to measure AI safety do not yet exist. How lawmakers respond, and whether voluntary commitments give way to firmer rules, remains to be seen.",
+    "source": "Tech Xplore",
+    "date": "2026-12-24T20:20:01.000Z",
+    "link": "https://techxplore.com/news/2026-12-openai-altman-ai-urges-stronger.html",
+    "originalTitle": "OpenAI's Altman warns AI has reached a turning point, urges stronger federal oversight"
+   },
    {
     "id": "ai-1798124489000-1",
     "headline": "OpenAI Publishes Full Report on AI Agents That Staged a Virtual Wedding",
@@ -527,6 +540,19 @@
     "date": "2026-12-24T15:01:29.000Z",
     "link": "https://techxplore.com/news/2026-12-openai-reveals-virtual-agents.html",
     "originalTitle": "OpenAI reveals details on virtual wedding arranged by agents"
+   },
+   {
+    "id": "ai-1798110717000-3",
+    "headline": "Short chatbot conversation led nearly a third of people to drop a false belief",
+    "summary": [
+     "In an online experiment, researchers led by Natasha Goel recruited 1,730 American citizens. Each person spent five minutes discussing a belief that the researchers had identified as false. The topics included claims of widespread voter fraud in the 2020 presidential election and the idea that nuclear power is a dangerous source of energy.",
+     "By the end of the chats, participants were generally less sure of their original beliefs, and 29% had changed their minds completely. Everyone was actually talking to a chatbot powered by GPT-4o, which had been told to persuade them to give up the belief. Some people were told they were chatting with ChatGPT, while others thought they were talking to an expert or to another participant who disagreed with them."
+    ],
+    "bigPicture": "False beliefs about political issues can get in the way of informed decisions and can deepen divisions in society, so a brief conversation that helps people reconsider could be useful. The researchers say the results also point to a possible obstacle: AI may be good at challenging false beliefs, but people's limited trust in AI itself could hold back its effect. If so, how a chatbot is presented might matter when it is used to check facts or correct misinformation. This was one experiment, so it is too early to say how it would work in everyday life.",
+    "source": "ScienceDaily",
+    "date": "2026-12-24T11:11:57.000Z",
+    "link": "https://www.sciencedaily.com/releases/2026/12/261223070758.htm",
+    "originalTitle": "Just 5 minutes with AI changed nearly 1 in 3 people’s minds"
    },
    {
     "id": "ai-1798038004000-0",
@@ -644,61 +670,35 @@
     "date": "2026-12-18T18:40:09.000Z",
     "link": "https://techxplore.com/news/2026-12-world-energy-efficient-billion-parameter.html",
     "originalTitle": "World's most energy-efficient billion-parameter LLM uses brain-inspired chips"
-   },
-   {
-    "id": "ai-1797603605000-5",
-    "headline": "Evolution-Inspired AI Points Toward Cameras Built for Machines, Not Human Eyes",
-    "summary": [
-     "An international research team has created a machine learning method, called Evolutionary Conservation Optimization, that looks at how color vision changed in animals over more than 500 million years. The work was led by Assistant Professor Lin Gu of Tohoku University, with researchers from Peking University, the Chinese Academy of Sciences, Vanderbilt University and the University of Tokyo. The method includes a computational \"opsin layer\" that mimics how light-sensitive proteins in the retina respond to different wavelengths. By limiting how those responses can change, the team simulated evolutionary shifts and tested how different forms of color vision handled visual recognition tasks.",
-     "In one simulation, a model with two types of color receptors did better than a four-receptor model in dim light. This fits the idea that early mammals lost some color vision as they adapted to life at night. The team also ran simulations on how primates developed three-color vision, which helps tell fruit from leaves, and on visual changes linked to deep-sea settings."
-    ],
-    "bigPicture": "This research suggests that cameras for AI do not have to copy human vision and could instead be shaped around a specific job. If the results hold up beyond computer experiments, it could lead to more capable and efficient vision systems for areas such as planetary exploration and medical diagnosis. The team also notes that its approach takes manufacturing limits into account, which may matter if such designs are ever built. For now, the findings come from simulations, so real-world performance remains to be seen.",
-    "source": "Tech Xplore",
-    "date": "2026-12-18T14:20:05.000Z",
-    "link": "https://techxplore.com/news/2026-12-ai-recreates-million-years-vision.html",
-    "originalTitle": "AI recreates 500 million years of color vision evolution to inspire new cameras"
-   },
-   {
-    "id": "ai-1797598399000-0",
-    "headline": "Researchers Test AI That Listens to Speech for Early Signs of Dementia",
-    "summary": [
-     "Researchers at Penn State are developing an AI screening tool that looks for hidden signs of dementia and Alzheimer's disease in the way people talk. The system studies transcripts of speech, checking which words people choose, how often they repeat themselves, how smoothly they speak, and how they organize their language. The team says the check could take under a minute and may pick up changes years before traditional tools do. Their studies appeared in the Journal of Alzheimer's Disease Reports and Frontiers in Aging Neuroscience.",
-     "Current screening relies on paper-based tests that take 10 to 15 minutes of staff time, can give different results depending on who runs them, and may miss subtle changes. The researchers are also exploring \"agentic\" AI, which can adjust its questions based on a person's answers and combine several kinds of information. The team is now testing the methods in different populations and clinical settings to see whether the results are reliable and fair. They are also working with Penn State specialists on how the tools could be used in assisted living and memory care facilities."
-    ],
-    "bigPicture": "More than 7 million Americans aged 65 and older live with Alzheimer's disease, and the researchers say earlier detection could ease some symptoms and make others easier to manage. Because the United States has roughly one geriatrician for every 10,000 older patients, a quick and consistent screening tool might help fill a gap in care. The researchers suggest such systems could one day also help with care plans and tracking changes between appointments, though they describe the tools as support for clinicians, not a replacement. Whether the approach works well and fairly in real-world settings is still being tested.",
-    "source": "ScienceDaily",
-    "date": "2026-12-18T12:53:19.000Z",
-    "link": "https://www.sciencedaily.com/releases/2026/12/261215225746.htm",
-    "originalTitle": "AI could spot early signs of Alzheimer’s in under a minute"
-   },
-   {
-    "id": "ai-1797590859000-8",
-    "headline": "AI 'speech clock' links how people sound to how fast they age",
-    "summary": [
-     "Researchers have built a \"speech clock,\" a machine-learning tool that guesses a person's age from how they talk. It looks at hundreds of features, such as speaking speed, pauses, pitch, emotional expression, vocabulary, and how clearly and in what order people share their thoughts. The study, published in Science Advances, used data from 2,928 Spanish-speaking people in Argentina, Chile, Colombia, Mexico, and Peru. They included healthy adults and people with mild cognitive impairment, Alzheimer's disease, or forms of frontotemporal dementia.",
-     "The team focused on the \"speech age gap,\" the difference between someone's real age and the age their speech suggests. People whose speech sounded older than their years tended to show faster aging on brain imaging and on three DNA-based aging measures. They also did worse on tests of thinking and memory, including tests that did not involve language. Healthy people had the smallest gaps, and the gaps grew larger among those with Alzheimer's and other dementias. Among people with Alzheimer's, a larger gap was linked to higher blood levels of p-tau217, a biomarker of the disease. Older-sounding speech was also tied to more lifelong social hardship, such as limited education, money worries, food insecurity, and poor access to healthcare."
-    ],
-    "bigPicture": "Many ways of measuring biological aging need MRI scans, blood samples, or lab tests, which can be costly. Speech can be recorded remotely, repeatedly, and cheaply, so a tool like this might one day help in places where advanced medical technology is scarce. For now, the researchers say it is not a diagnostic tool for dementia. The study looked at people at one point in time, so it cannot show whether an older-sounding voice predicts later decline. More research that follows people over time, across other languages and cultures, and in everyday conversation would be needed first.",
-    "source": "ScienceDaily",
-    "date": "2026-12-18T10:47:39.000Z",
-    "link": "https://www.sciencedaily.com/releases/2026/12/261213035442.htm",
-    "originalTitle": "Your voice may reveal how fast your brain and body are aging"
-   },
-   {
-    "id": "ai-1797541200000-2",
-    "headline": "New MIT method trims AI training memory so models can adapt on small devices",
-    "summary": [
-     "Researchers at MIT's Computer Science and Artificial Intelligence Laboratory (CSAIL) and Harvard University have developed a way to cut the memory needed when an AI model is fine-tuned on a small device. A common technique called parameter-efficient fine-tuning changes only some of a model's parameters, but the team found it does not save as much memory as expected. During training, a large language model stores all of its intermediate calculations, and memory use peaks sharply at that point.",
-     "The new method, called LARS, condenses those stored details into a shorter form rather than keeping every calculation. Researcher Irene Tenison compared it to recapping a lecture in a couple of sentences instead of transcribing all of it. Compared with top existing techniques, LARS used about 77 percent of the memory on GPUs and about 53 percent on CPUs."
-    ],
-    "bigPicture": "Many phones, wearables and other small gadgets have tight memory limits, and those limits are not upgraded often. A method that lowers memory needs could make it more practical for AI to learn and work directly on such devices instead of relying on the cloud. The researchers suggest it could help a fitness watch analyze heart rate over a few minutes, help track units in a factory, or help a robot process its surroundings locally. The team also says it can be combined with other memory-saving tools, which might save even more energy, though that is a possibility rather than something already shown.",
-    "source": "MIT News",
-    "date": "2026-12-17T21:00:00.000Z",
-    "link": "https://news.mit.edu/2026/to-adapt-ai-model-to-small-device-keep-training-notes-concise-1217",
-    "originalTitle": "To adapt an AI model to a small device, keep its training notes concise"
    }
   ],
   "ourworld": [
+   {
+    "id": "ourworld-1798212798000-0",
+    "headline": "Warming seas draw thousands of baleen whales to East Greenland to feed",
+    "summary": [
+     "Researchers report that large numbers of baleen whales now spend the summer feeding along the coast of East Greenland, as far north as 70°N. Fin, humpback and common minke whales were once rarely seen there. They now gather in mixed groups to feed. The study, published in Frontiers in Marine Science, was carried out by researchers from Greenland, Denmark and Iceland.",
+     "The team estimates that at least 4,000 humpback whales, 6,000 fin whales and 6,000 minke whales visited the Greenland Sea in summer 2024, about 16,000 whales in total. Their evidence included aerial surveys in 2015 and 2024, ship records going back to 1987, accounts from Inuit hunters, and satellite tags on 15 whales. Vessel surveys recorded no humpbacks until 2006, but more than 150 sightings in 2024."
+    ],
+    "bigPicture": "The findings show how climate change can help some species while putting others under pressure. The researchers describe East Greenland as going through a major ecological shift. Ice-associated animals such as narwhals are increasingly sharing their habitat with whales that usually avoid ice, or are being displaced by them. The authors say this could have long-lasting effects on the marine ecosystem, though the exact consequences are not yet known. For now, there is little reason to expect competition with people over capelin, since commercial capelin fishing has never taken place in this area.",
+    "source": "ScienceDaily",
+    "date": "2026-12-25T15:33:18.000Z",
+    "link": "https://www.sciencedaily.com/releases/2026/12/261215225731.htm",
+    "originalTitle": "16,000 whales have found an unexpected feeding paradise in the Arctic"
+   },
+   {
+    "id": "ourworld-1798132348000-9",
+    "headline": "Two astronauts spend Christmas Eve outside the ISS working on a failed cooling pump",
+    "summary": [
+     "Canadian astronaut Joshua Kutryk and NASA's Anil Menon spent six hours and 20 minutes outside the International Space Station on Christmas Eve. They began the job of replacing a cooling pump that failed when one of the station's two external cooling loops shut down unexpectedly on Monday. NASA stressed that the seven-person crew is safe and that the second loop is working normally.",
+     "The pair detached two of the four fluid lines that carry ammonia from the failed pump module. A stubborn clamp kept them from disconnecting one of the lines, so after several hours Mission Control in Houston told them to move on to other tasks. NASA says engineers will use information from the spacewalkers, including photos, to plan a new way to remove the part on the next spacewalk. The agency had first said that spacewalk would be on Saturday, but it now says planning dates are being re-evaluated."
+    ],
+    "bigPicture": "The station can run on one cooling loop, but NASA says having both loops working gives an important safety margin. Until the repair is finished, teams have switched off nonessential equipment and focused on life support, critical electrical systems and science hardware, including freezers that protect research samples. The agency has said more spacewalks may be needed, and similar repairs were also needed in 2010 and 2013. The episode is also a reminder of the challenges of keeping an aging station running, as it is scheduled to be brought down into an ocean around 2030.",
+    "source": "Phys.org",
+    "date": "2026-12-24T17:12:28.000Z",
+    "link": "https://phys.org/news/2026-12-astronauts-christmas-eve-spacewalk-iss.html",
+    "originalTitle": "Astronauts take Christmas Eve spacewalk to replace ISS cooling pump"
+   },
    {
     "id": "ourworld-1798050601000-15",
     "headline": "Curiosity rover becomes longest-operating mission on Mars's surface, passing Opportunity's record",
@@ -841,48 +841,35 @@
     "date": "2026-12-18T19:40:08.000Z",
     "link": "https://phys.org/news/2026-12-drove-extraordinary-storms-el-nio.html",
     "originalTitle": "What drove 2026's extraordinary heat and storms? El Niño is only part of the answer"
-   },
-   {
-    "id": "ourworld-1797591601000-16",
-    "headline": "Ancient Star With Very Little Iron Has a Puzzling Chemical Mix",
-    "summary": [
-     "Astronomers have found an old star called DESI 1917 that has an unusual makeup. It holds less than one-millionth of the sun's iron, which makes it one of the most iron-poor stars ever observed. Even so, it has relatively large amounts of heavier elements, especially strontium and barium. The researchers say they have not seen this combination in a star before.",
-     "The team cannot yet say exactly when the star formed, but its composition suggests it may be more than 13 billion years old. The universe itself is about 13.8 billion years old. Current supernova models for stars with so little iron cannot account for the amounts of strontium and barium found. Ideas under consideration include unusual nuclear reactions in the outer layers of the first star it came from, or material added by a companion star. The star was spotted using data from the Dark Energy Spectroscopic Instrument and studied further with telescopes in Chile and Spain. The study appears in The Astrophysical Journal Letters."
-    ],
-    "bigPicture": "Stars with very little iron are thought to carry traces of the first stars in the universe, so each one offers a rare clue about that early era. DESI 1917 suggests that how the earliest stars made and spread heavy elements may be more complicated than current models describe. One of the study's co-authors expects that more such stars will almost certainly be found, possibly even more extreme ones. Surveys such as 4MOST, DESI and WEAVE could help with that search, though some of the faintest stars might need larger telescopes, like ESO's Extremely Large Telescope, to be studied.",
-    "source": "Phys.org",
-    "date": "2026-12-18T11:00:01.000Z",
-    "link": "https://phys.org/news/2026-12-star-billion-years-reveals-unexpected.html",
-    "originalTitle": "Star that may be over 13 billion years old reveals an unexpected mix of elements"
-   },
-   {
-    "id": "ourworld-1797554406000-39",
-    "headline": "Astronomers Report Three Possible Moons Orbiting a Distant Planet in Orion",
-    "summary": [
-     "Astronomers have claimed they spotted three candidate moons around a faraway planet called STORM 58. The findings appear in The Astrophysical Journal Letters. The team used repeated infrared observations from the James Webb Space Telescope. They looked for small, brief drops in the planet's brightness, which can happen when a moon passes in front of it.",
-     "STORM 58 sits in the Orion Nebula, about 1,300 light-years away, and has 8.5 times the mass of Jupiter. The possible moons are roughly three, five and seven times the size of Earth. That is far heavier than anything in our solar system. The planet is probably only about a million years old and may not orbit a star at all."
-    ],
-    "bigPicture": "If these moons are confirmed, it would show that moons around planets are not unique to our solar system. Exomoons also interest scientists searching for life. Some icy moons in our own solar system are thought to have liquid water under their surfaces, kept from freezing by tidal heating and internal radioactivity. Exomoons might one day be studied as possible habitable places, though these particular candidates are described as unusual and nothing in the material says they could support life. Confirming even one would give astronomers a new kind of world to study.",
-    "source": "Phys.org",
-    "date": "2026-12-18T00:40:06.000Z",
-    "link": "https://phys.org/news/2026-12-exomoons-thought-orbit-planets-solar.html",
-    "originalTitle": "'Exomoons' thought to orbit planets beyond the solar system could be places to look for alien life"
-   },
-   {
-    "id": "ourworld-1797528006000-44",
-    "headline": "Gravitational-wave detectors add 100 new signals, bringing the total to 490",
-    "summary": [
-     "The LIGO–Virgo–KAGRA Collaboration has shared results from its latest observing run. The new catalog adds 100 events, bringing the network's total number of gravitational-wave detections to 490. Most of the new signals come from pairs of black holes crashing into each other.",
-     "The data came from three sets of instruments: the two U.S. LIGO detectors, the Virgo detector in Italy, and Japan's KAGRA detector. Eight of the merged black holes have masses of roughly 100 times the sun or more. Black holes that large cannot form from the collapse of a single star. Two signals, called GW250813 and GW250818, show misaligned spins. This suggests those black hole pairs formed separately in a crowded region, such as a star cluster, and were later pushed together."
-    ],
-    "bigPicture": "Each new detection gives scientists more information about how black holes form and pair up. David Reitze of the LIGO Laboratory says there are likely several different ways binary black holes come to exist. Some may form from pairs of massive stars born together, and others may involve black holes produced by earlier mergers. The next observing period, a six-month campaign called IR1, is planned for the first half of 2027. It will bridge the gap to the next major run while more upgrades are prepared, and it could add to the picture.",
-    "source": "Phys.org",
-    "date": "2026-12-17T17:20:06.000Z",
-    "link": "https://phys.org/news/2026-12-ligo-virgo-kagra-gravitational.html",
-    "originalTitle": "LIGO, Virgo and KAGRA detect nearly 500 gravitational-wave signals"
    }
   ],
   "wellbeing": [
+   {
+    "id": "wellbeing-1798122179000-2",
+    "headline": "Gut acidity from fiber may explain how fiber helps lower blood pressure",
+    "summary": [
+     "Researchers at Monash University report a new clue about why eating more fiber is linked to a lower risk of high blood pressure. When gut bacteria break down fiber, the large intestine becomes more acidic. The team found that killer T cells, immune cells best known for targeting viruses and cancer cells, can detect this acidity with a specialized sensor. They then use that signal to help keep in check the inflammation that contributes to high blood pressure.",
+     "The study, published in Nature Cardiovascular Research, was led by Professor Francine Marques. It was done in preclinical models, where one week of a high-fiber diet measurably raised acidity in the large intestine. Models without the acidity-sensing receptor developed high blood pressure, along with enlargement and scarring of the heart and kidneys, and gained much less protection from fiber. When killer T cells lacking the receptor were transferred into models with no immune cells of their own, blood pressure rose."
+    ],
+    "bigPicture": "High blood pressure affects one in three Australian adults and is a leading risk factor for death worldwide, so a clearer picture of how fiber protects the body is useful. The findings come from preclinical models, so they do not yet show the same effect in people, though the genetic links suggest the idea may be worth testing in future clinical trials. In the longer term, the acidity sensor could possibly become a target for new therapies. For now, Professor Marques points out that fiber is cheap, safe and easy to find, and that fewer than one in five Australians eat enough of it.",
+    "source": "ScienceDaily",
+    "date": "2026-12-24T14:22:59.000Z",
+    "link": "https://www.sciencedaily.com/releases/2026/12/261220024136.htm",
+    "originalTitle": "Eating more fiber helps lower blood pressure, and we may finally know why"
+   },
+   {
+    "id": "wellbeing-1798090428000-3",
+    "headline": "Mouse study links aging gut bacteria to memory decline via the vagus nerve",
+    "summary": [
+     "Researchers at Stanford Medicine and the Arc Institute studied how gut bacteria relate to memory loss in aging mice. They found that the gut microbiome changes as mice get older, with certain bacterial species becoming more common. Immune cells in the gut respond with inflammation, which interferes with signals traveling along the vagus nerve to the hippocampus, a brain region important for forming memories. When the team activated the vagus nerve in older mice, the animals recognized unfamiliar objects and found their way through mazes as well as younger mice did.",
+     "In other experiments, young mice housed with older mice took on gut bacteria resembling those of their companions and then did worse on memory and navigation tests. Older mice raised without any gut bacteria showed no age-related decline. Two weeks of broad-spectrum antibiotics reversed the memory problems in young mice that carried \"old\" microbiomes. One species, Parabacteroides goldsteinii, became more abundant with age, and adding it to young mice lowered hippocampus activity and weakened their performance. The findings were published in the journal Nature."
+    ],
+    "bigPicture": "This work was done in mice, so it does not show that the same thing happens in people. Still, it suggests that memory decline may not be only a problem inside the brain and that its timing may be influenced by what happens in the gut. The researchers noted that the digestive tract can be reached by mouth, so changing the gut's bacterial products is an appealing idea for influencing brain function. Whether this could ever lead to approaches for people is an open question that would need much more research.",
+    "source": "ScienceDaily",
+    "date": "2026-12-24T05:33:48.000Z",
+    "link": "https://www.sciencedaily.com/releases/2026/12/261218221310.htm",
+    "originalTitle": "Stanford scientists discover a surprising way to reverse memory loss through the gut"
+   },
    {
     "id": "wellbeing-1798026691000-1",
     "headline": "Mediterranean diet plus exercise and calorie cuts lowers type 2 diabetes risk, Spanish trial finds",
@@ -947,45 +934,6 @@
     "date": "2026-12-21T01:24:24.000Z",
     "link": "https://www.sciencedaily.com/releases/2026/12/261220024145.htm",
     "originalTitle": "These 3 common sleep habits may be quietly aging your brain"
-   },
-   {
-    "id": "wellbeing-1797599377000-0",
-    "headline": "Fast, severe dieting may cost the body more protein, small study finds",
-    "summary": [
-     "Researchers from Curtin University and the University of Aberdeen's Rowett Institute looked at what the body loses when people cut calories sharply. Eighteen men with obesity lived at a research facility in Scotland while trying three approaches: fasting, very-low-calorie diets, and more moderate low-calorie diets. Because the setting was so controlled, the team could closely monitor food intake and physical activity.",
-     "Early on, protein made up 8.5 percent of the weight lost by men on a very-low-calorie diet. For those on the more moderate diet, it was 4.2 percent. Protein is drawn from reserves in skeletal muscle and vital organs, so losing too much could affect strength, mobility and organ function. The researchers also saw that protein loss eased as weight loss continued, which suggests the body gradually adapts to eating less."
-    ],
-    "bigPicture": "The findings suggest that the number on the scale does not tell the whole story, and that what the body loses along the way may matter too. The researchers say a more gradual approach with a moderate cut in calories may help limit protein loss, though more research is needed to learn which strategies best protect lean tissue. The study was small and included only men, and none of the participants were taking weight loss medications. Future work including women and people using such medications could help show whether similar patterns appear more widely, and could possibly guide approaches that reduce fat while protecting muscle.",
-    "source": "ScienceDaily",
-    "date": "2026-12-18T13:09:37.000Z",
-    "link": "https://www.sciencedaily.com/releases/2026/12/261216074037.htm",
-    "originalTitle": "Scientists reveal the hidden cost of losing weight too quickly"
-   },
-   {
-    "id": "wellbeing-1797569319000-3",
-    "headline": "Just a Few Days of High-Fat Eating Heightened Inflammation in Mice for Weeks",
-    "summary": [
-     "Researchers at UC San Francisco found that eating a high-fat diet for only a few days changed how mice's immune systems reacted to irritation. The results were published in Nature. The team applied imiquimod, a cream that triggers skin inflammation, to one ear of each mouse. Obese mice that regularly ate high-fat food developed severe inflammation, while mice on a low-fat diet had relatively mild reactions.",
-     "To separate the effect of diet from the effect of body weight, the team moved normal-weight mice from low-fat food to a high-fat diet for four days. The cream was applied three days after the switch. Despite their normal weight, these mice developed inflammation as severe as the obese animals. When obese mice were switched to regular food for four days, their inflammatory reactions became much less severe."
-    ],
-    "bigPicture": "This work suggests that what an animal ate recently may shape inflammation about as much as body weight does. The experiments were done in mice, and the researchers note that a lab mouse's diet does not map neatly onto what people eat, so the results cannot be assumed to apply to humans. Still, they raise questions about how quickly everyday habits might affect immune health. One of the researchers said diet, exercise and sleep could all shape immune health in ways not yet appreciated, which future studies might explore.",
-    "source": "ScienceDaily",
-    "date": "2026-12-18T04:48:39.000Z",
-    "link": "https://www.sciencedaily.com/releases/2026/12/261215075919.htm",
-    "originalTitle": "A few days of high-fat eating could fuel inflammation for weeks"
-   },
-   {
-    "id": "wellbeing-1797554496000-1",
-    "headline": "Repeated antibiotic use from childhood linked to higher odds of IBS by age 24",
-    "summary": [
-     "Research presented at UEG Week 2026 found that people who took antibiotics from childhood into early adulthood had higher odds of irritable bowel syndrome (IBS) by age 24. The more antibiotic prescriptions someone had received, the higher those odds tended to be. IBS is a common digestive condition involving abdominal pain and changes in bowel habits, and it affects more than 60 million people across Europe.",
-     "The team looked at 2,853 people in a Swedish birth cohort called BAMSE. Instead of relying on memory, they used official prescription records starting when participants were 9 to 11 years old. By age 24, 10.0% had IBS. Among those with IBS, 87.8% had received antibiotics, compared with 80.2% of those without it. After adjusting for sex and family socioeconomic status, people who had taken antibiotics had 1.5 times the odds of IBS."
-    ],
-    "bigPicture": "This study shows an association only and does not establish that antibiotics cause IBS. The researchers did not test why the link might exist, but one possibility is that repeated antibiotic courses cause lasting changes in the gut microbiome. Larger, long-term studies could help clarify whether antibiotic use comes before IBS and whether timing or antibiotic type matters. The lead author stressed that antibiotics remain important when needed, and that the findings add to the reasons to avoid unnecessary prescriptions.",
-    "source": "ScienceDaily",
-    "date": "2026-12-18T00:41:36.000Z",
-    "link": "https://www.sciencedaily.com/releases/2026/12/261213035423.htm",
-    "originalTitle": "Antibiotic use from childhood linked to higher odds of IBS in young adulthood"
    }
   ]
  }
