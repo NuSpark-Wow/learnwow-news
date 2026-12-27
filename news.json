@@ -1,7 +1,33 @@
 {
- "updated": "2026-12-26T16:11:07.473Z",
+ "updated": "2026-12-27T16:53:13.834Z",
  "categories": {
   "science": [
+   {
+    "id": "science-1798383601000-4",
+    "headline": "Climate shift and disappearing beavers may help explain how Uralic languages spread west",
+    "summary": [
+     "A new study in Quaternary Environments and Humans links the early spread of the Uralic languages, the family that includes Finnish and Hungarian, to a climate event about 4,200 years ago. The researchers combined climate data, archaeology and linguistics. They looked at three threads: changes in habitat, animal herding and trade. Proto-Uralic, the common ancestor, emerged somewhere east of the Ural Mountains and began spreading west and splitting into branches around 4,000 years ago.",
+     "The team suggests that as the Altai Mountains grew colder and drier, less water reached the Irtysh River and its smaller side streams. Beavers that lived there likely left, and without them the dams stopped holding water. The animals that depended on the ponds disappeared too, and the people who relied on those animals may have followed the flowing rivers westward. Along the way, Uralic speakers appear to have borrowed words such as \"horn,\" \"udder,\" \"wheat,\" \"sheep\" and \"cow\" from herders and farmers they met. Bronze weapons were also traded from the Altai as far as Finland between 4,200 and 3,900 years ago, and words like \"bee,\" \"honey\" and \"beeswax\" may be tied to bronze casting."
+    ],
+    "bigPicture": "The study shows how evidence from very different fields can be put together to ask why a language family spread. The researchers are cautious: one linguist said it is impossible to prove such things for certain, and another said the picture is probably a very simple version of what really happened. Still, the work suggests that climate shocks affected different places and people in different ways. It may encourage more studies that link climate records, archaeology and language history.",
+    "source": "Phys.org",
+    "date": "2026-12-27T15:00:01.000Z",
+    "link": "https://phys.org/news/2026-12-beavers-ancestral-language-finnish-hungarian.html",
+    "originalTitle": "Vanishing beavers may have helped spread the ancestral language of Finnish and Hungarian"
+   },
+   {
+    "id": "science-1798259316000-18",
+    "headline": "Tiny 100-million-year-old flower found by chance inside a museum rock",
+    "summary": [
+     "Researchers have identified a flower from about 100 million years ago, during the mid-Cretaceous period, inside a rock that was collected more than 130 years ago. The fossil, named Tomlinsoniella pedicellata, is smaller than a grain of rice. It measures no more than 1.5 millimeters tall and 1.2 millimeters across. The rock came from the Dakota Formation in Kansas and is now kept at the Smithsonian National Museum of Natural History.",
+     "The find was an accident. Paleobotanist Steven Manchester had borrowed the rock to study a different fossil flower. While scanning it with micro-CT, an X-ray method that images layers inside an object without damaging it, he spotted a flower-shaped structure sealed within the stone. The fossil holds no actual flower tissue. After the flower was buried in clay-rich sand, the sediment hardened and the plant material decayed. That left a tiny cavity that preserved the flower's outer shape in fine detail."
+    ],
+    "bigPicture": "Monocots include cereal crops, bananas, yams, orchids, lilies and tulips, and make up about 20% of flowering plants. Few monocot fossils have been found from the mid-Cretaceous or earlier, so this flower fills a gap in the record. It is the oldest known evidence of the classic monocot flower pattern. If the palm identification holds, it could also shed light on the early history of palms. The researchers say more work is needed to pin down where it fits on the family tree, and it may help answer questions about when flowering plants first appeared. The find also shows that old museum collections can still hold surprises when examined with modern tools.",
+    "source": "ScienceDaily",
+    "date": "2026-12-26T04:28:36.000Z",
+    "link": "https://www.sciencedaily.com/releases/2026/12/261216074035.htm",
+    "originalTitle": "Scientists accidentally discover a 100-million-year-old flower hidden inside a rock"
+   },
    {
     "id": "science-1798219201000-3",
     "headline": "New bone study questions whether Neanderthals were really cannibals",
@@ -144,35 +170,35 @@
     "date": "2026-12-21T04:01:18.000Z",
     "link": "https://www.sciencedaily.com/releases/2026/12/261218015834.htm",
     "originalTitle": "Scientists discover a better way to make materials glow in the dark"
-   },
-   {
-    "id": "science-1797771601000-3",
-    "headline": "Researchers catch fleeting steps as 'forever chemicals' break down under heat",
-    "summary": [
-     "Scientists at New Jersey Institute of Technology and the University of Missouri have found new evidence of how PFAS, often called \"forever chemicals,\" break down when heated. These chemicals are used in nonstick coatings, water-resistant fabrics and firefighting foams, and their strong chemical bonds make them hard to destroy. Heat sets off a chain of reactions, but many of the in-between compounds last only fractions of a second, so the exact order of events has been hard to confirm.",
-     "The team placed a high-resolution mass spectrometer close to a flame to capture these short-lived compounds before they vanished. They also used isotope labeling and chemical trapping to work out how the compounds formed. The results support proposed pathways in which the molecules' carbon chains gradually shorten and certain bonds, including carbon-carbon, carbon-fluorine and carbon-sulfur, break. In one test, adding hydrogen peroxide during heating improved aspects of the breakdown. The findings appear in Nature Communications."
-    ],
-    "bigPicture": "Many heat-based treatments for PFAS-contaminated soil, waste and used filters were not designed specifically for PFAS, and they can create unwanted compounds that damage equipment or raise maintenance costs. Knowing the in-between steps might help engineers find operating conditions that destroy more PFAS with fewer byproducts, and possibly with less energy and lower costs than simply raising temperatures. That remains a possibility rather than a result. The researchers caution that spotting the first steps does not show the chemicals are fully destroyed, and they still need to track where the fluorine ends up. They also plan to study other PFAS compounds, different treatment conditions and approaches such as electrochemical degradation.",
-    "source": "Phys.org",
-    "date": "2026-12-20T13:00:01.000Z",
-    "link": "https://phys.org/news/2026-12-uncovers-hidden-chemicals.html",
-    "originalTitle": "New research uncovers hidden steps in breaking down 'forever chemicals'"
-   },
-   {
-    "id": "science-1797712201000-9",
-    "headline": "Tiny new shrew species found in Colorado's mountains, a first for the U.S. in decades",
-    "summary": [
-     "Scientists have described a new species of shrew from the southern Rocky Mountains. The Miipuvuchi shrew is about 3 inches (7.6 centimeters) long from nose to rump and weighs less than a nickel. Its name comes from the Ute word for \"tiny.\" It is the first new U.S. land mammal described from newly collected specimens since 1938, when a pocket mouse was found in Texas.",
-     "The work was led by Christy McCain, an ecology and evolutionary biology professor at the University of Colorado Boulder, and published in the Journal of Mammalogy. Seven shrews were accidentally caught in 2012 in traps meant for insects. After studying their bones, teeth and skulls, McCain saw a combination of features not known in other shrews. She caught two more in 2024. CT scans and genomic analysis then showed they belong to a genetically separate branch of the long-tailed shrew genus, Sorex."
-    ],
-    "bigPicture": "The discovery shows that even well-studied regions can still hold unknown animals. McCain thinks other shrew species may be waiting to be found, partly because few researchers study them. She also hopes the find could inspire kids to take an interest in nature and science. She believes the shrew's population is likely pretty good, since the animals are isolated and reproduce quickly, though climate change and human development remain possible threats.",
-    "source": "Phys.org",
-    "date": "2026-12-19T20:30:01.000Z",
-    "link": "https://phys.org/news/2026-12-shrew-rockies.html",
-    "originalTitle": "New shrew found hiding out in the Rockies"
    }
   ],
   "medical": [
+   {
+    "id": "medical-1798335680000-3",
+    "headline": "Blocking One Protein Changes How Immune Cells Use Energy and Helps Them Attack Cancer",
+    "summary": [
+     "Researchers have found a new way to make the immune system better at fighting cancer. They blocked a protein called Ant2 in T cells, which are white blood cells that help the body find and remove threats, including cancer cells. Blocking the protein changed how the T cells make and use energy. The cells became more active, lasted longer, and were better at destroying tumor cells.",
+     "The work was led by PhD student Omri Yosef and Professor Michael Berger at the Hebrew University Faculty of Medicine. They worked with colleagues at Philipps University of Marburg and the University of Texas MD Anderson Cancer Center. The study, published in Nature Communications, focused on the mitochondria, the parts of a cell that produce much of its energy. The team also showed that drugs, not only genetic modification, could trigger the same metabolic changes."
+    ],
+    "bigPicture": "Many cancer immunotherapies focus on helping immune cells recognize and attack tumors. This study points to another approach: improving the energy machinery that determines how well those cells work. Because drugs could produce the shift, it might eventually offer a more practical route to new treatments. More research and clinical trials are still needed before anyone knows whether this could help patients.",
+    "source": "ScienceDaily",
+    "date": "2026-12-27T01:41:20.000Z",
+    "link": "https://www.sciencedaily.com/releases/2026/12/261222011858.htm",
+    "originalTitle": "Blocking just one protein supercharges the immune system against cancer"
+   },
+   {
+    "id": "medical-1798286782000-10",
+    "headline": "Tel Aviv researchers develop low-cost blood test that can spot lung cancer without DNA sequencing",
+    "summary": [
+     "Researchers at Tel Aviv University have created a blood test that looks for a chemical pattern, or fingerprint, in DNA fragments that cancer cells release into the blood. Instead of reading the DNA through sequencing, the method attaches a fluorescent marker to the fragments and places them on a specially designed DNA chip. An optical scanner then records the light patterns, which are analyzed for the signature linked to lung cancer. The test takes two to three days and costs about $60 per sample.",
+     "In people with stage 2 through 4 lung cancer, the test correctly identified 93.1% of those with the disease and 90.3% of healthy people. The study included 103 participants, 51 with lung cancer and 52 healthy, and the signature covered 170 regions of the genome. The method was then checked in a separate group using blinded analysis. It could also tell apart the two main lung cancer subtypes, adenocarcinoma and squamous cell carcinoma, and early results suggested it might help track how patients respond to treatment. The team stresses that the treatment findings are preliminary and need larger studies. The work was published in Nature Precision Oncology."
+    ],
+    "bigPicture": "Lung cancer is the leading cause of cancer-related deaths worldwide, and CT scans, the main early detection tool, often flag harmless abnormalities that can lead to unnecessary biopsies or surgery. A cheaper, simpler blood test that works in standard clinical laboratories could one day be used alongside imaging to support earlier detection. It might also help doctors judge whether a treatment is working. These are possibilities rather than certainties, since the study was fairly small and larger studies are still needed.",
+    "source": "ScienceDaily",
+    "date": "2026-12-26T12:06:22.000Z",
+    "link": "https://www.sciencedaily.com/releases/2026/12/261213035452.htm",
+    "originalTitle": "Scientists develop $60 blood test that detects lung cancer with remarkable accuracy"
+   },
    {
     "id": "medical-1798203601000-1",
     "headline": "Gene-editing therapy gives people with sickle cell disease long stretches free of severe pain",
@@ -315,45 +341,6 @@
     "date": "2026-12-21T12:31:27.000Z",
     "link": "https://www.sciencedaily.com/releases/2026/12/261221073127.htm",
     "originalTitle": "Boosting one protein helps the brain clear its own Alzheimer’s plaques"
-   },
-   {
-    "id": "medical-1797774242000-35",
-    "headline": "Immune Cell Protein Linked to Parkinson's Spread Blocked by Antibodies in Lab",
-    "summary": [
-     "Researchers at the University of Pennsylvania's Perelman School of Medicine have found a possible way to interrupt how Parkinson's disease moves through the brain. Their work, published in the journal Neuron, focuses on a protein called GPNMB. In laboratory experiments, antibodies designed to block this protein stopped harmful clumps of another protein, alpha-synuclein, from passing from one brain cell to another.",
-     "The team found that a major source of GPNMB is microglia, the brain's immune cells. When these cells meet injured or dying neurons, they make more GPNMB, and enzymes release part of it so it can travel between cells. The researchers suggest this response may unintentionally help the clumps spread, creating a self-reinforcing cycle of damage."
-    ],
-    "bigPicture": "Current Parkinson's treatments, such as levodopa and deep brain stimulation, can help manage symptoms, but none has been shown to slow the disease itself. A treatment aimed at GPNMB could possibly address one of the processes that makes the disease worse, and it might be especially useful for people diagnosed early, when more brain cells are still intact. However, the antibody approach has not yet been tested in patients, and more research is needed to learn whether it is safe and effective. The lead author notes there is still a lot of work to do before this could become a therapy for people.",
-    "source": "ScienceDaily",
-    "date": "2026-12-20T13:44:02.000Z",
-    "link": "https://www.sciencedaily.com/releases/2026/12/261216062030.htm",
-    "originalTitle": "Scientists may have found a way to stop Parkinson’s in its tracks"
-   },
-   {
-    "id": "medical-1797717605000-2",
-    "headline": "Natural compound saskemycin attacks tuberculosis bacteria at a previously unknown ribosome site",
-    "summary": [
-     "Tuberculosis, caused by mycobacteria, is the deadliest bacterial infectious disease in the world. An international team from the University of Hamburg, McMaster University in Canada and the University of Illinois Chicago has now described a natural antibiotic that looks promising against it. The compound, called saskemycin, was found in a Streptomyces bacterial strain, a group known for producing natural substances that act against other microbes. The work is published in Nature.",
-     "Saskemycin targets the ribosome, the cell's protein-making machinery, at a spot that no antibiotic in clinical use is known to target. It binds to the decoding center, which keeps certain building blocks from attaching properly. Protein production is disrupted and bacterial growth is held back. The team also found that the bacterium making saskemycin shields itself with two enzymes, SasO and SasN, which alter one building block of its own ribosomal RNA so the compound cannot bind. By adjusting how saskemycin is made, the researchers produced variants that were active against different ranges of bacteria."
-    ],
-    "bigPicture": "Antibiotics that work in a new way are valuable because they act at sites that current medicines do not touch. Saskemycin could become a starting point for new drugs against tuberculosis and possibly a wider range of bacterial infections, though this is only a hope at this stage. The ability to tune which bacteria the compound affects may help researchers design more selective treatments. The study describes the discovery and its mechanism, and the material does not report any testing as a medicine in people.",
-    "source": "Medical Xpress",
-    "date": "2026-12-19T22:00:05.000Z",
-    "link": "https://medicalxpress.com/news/2026-12-natural-antibiotic-tackles-tuberculosis-bacteria.html",
-    "originalTitle": "Natural antibiotic tackles tuberculosis bacteria by hitting a newfound target"
-   },
-   {
-    "id": "medical-1797698401000-6",
-    "headline": "Ready-made T cells that spot solid tumors in three ways show promise in early tests",
-    "summary": [
-     "Researchers at the UCLA Broad Stem Cell Research Center have built an experimental, off-the-shelf T-cell therapy that can recognize cancer in three different ways. It is meant to help with a major problem in solid tumors: cells within one tumor can carry different molecular markers, so some escape therapies that aim at a single target. The work was published in the Proceedings of the National Academy of Sciences.",
-     "The T cells are made from blood stem cells in donated umbilical cord blood. They use two engineered receptors, one aimed at mesothelin on the surface of tumor cells and one that detects fragments of the protein NY-ESO-1. They also use natural killer cell receptors that pick up signs of stress on cancer cells. Because the cells can be frozen and stored, they could be available when needed instead of being made separately for each patient."
-    ],
-    "bigPicture": "Solid tumors such as ovarian and lung cancers have been hard to treat with T-cell therapies, partly because their cells are so varied. This platform might let researchers mix and match receptors to suit different cancers, and a ready-made product could make treatment easier to supply. These are early results from lab dishes and mice, though. More studies are needed to see how the cells handle the more complex tumors found in patients and to establish safety before any clinical testing.",
-    "source": "Medical Xpress",
-    "date": "2026-12-19T16:40:01.000Z",
-    "link": "https://medicalxpress.com/news/2026-12-scientists-ready-cells-solid-tumors.html",
-    "originalTitle": "Scientists engineer ready-to-use T cells that recognize solid tumors in 3 distinct ways"
    }
   ],
   "technology": [
@@ -499,19 +486,6 @@
     "date": "2026-12-21T10:00:13.000Z",
     "link": "https://techxplore.com/news/2026-12-brain-robotic-thumb-instantly.html",
     "originalTitle": "Brain adapts to robotic 'Third Thumb' almost instantly, study finds"
-   },
-   {
-    "id": "technology-1797734666000-21",
-    "headline": "Researchers Build Prototype That Captures and Recreates Real Light for Holographic Video Calls",
-    "summary": [
-     "A team led by Professor YongKeun Park at KAIST in South Korea has built a real-time holographic communication system. Most 3D technologies use computer models to estimate an object's shape and depth, then create an image that looks three-dimensional. This system instead captures the actual optical wavefront of the light coming from a scene, which holds information about both the amplitude and the phase of that light.",
-     "Cameras normally record only light intensity, not phase. Traditional holography often gets around this with a reference beam, but those setups are sensitive to vibrations and need precise alignment. The KAIST team passed light through a geometric phase diffuser whose properties had been carefully measured beforehand. The diffuser creates a speckle pattern that looks random but holds information about the wavefront. Using a calibrated model and reconstruction algorithms, the researchers pulled out both amplitude and phase from a single intensity image. A spatial light modulator then recreated the 3D optical field."
-    ],
-    "bigPicture": "If this approach continues to improve, it could eventually lead to video calls that feel more like being in the same room, with more natural depth and focus than flat screens give. The researchers also point to possible uses in remote collaboration, education, medical communication, scientific visualization and industrial inspection. Getting there would require color, sharper images, smaller equipment and faster operation, and the article suggests advances in areas such as AI, high-speed cameras and data compression might help. For now, this is a lab prototype, and it is not yet clear when or whether it could reach everyday use.",
-    "source": "ScienceDaily",
-    "date": "2026-12-20T02:44:26.000Z",
-    "link": "https://www.sciencedaily.com/releases/2026/12/261211205619.htm",
-    "originalTitle": "A stunning breakthrough could transform video calls into lifelike 3D holograms"
    }
   ],
   "ai": [
@@ -647,6 +621,32 @@
    }
   ],
   "ourworld": [
+   {
+    "id": "ourworld-1798279707000-5",
+    "headline": "Webb confirms the most distant quasar ever found, from 630 million years after the Big Bang",
+    "summary": [
+     "Astronomers have identified the most distant quasar seen so far. Its light left it just 630 million years after the Big Bang. A quasar is the bright glow around a supermassive black hole as it pulls in gas, and this one is powered by a black hole with several hundred million times the Sun's mass. The team, led by Julien Wolf, calls the object Dún Aonghasa. Its formal name is J1504+6252.",
+     "The object was first spotted in the Euclid Wide Survey. Keck Observatory and Hubble data gave early hints about what it was, and the Large Binocular Telescope and the James Webb Space Telescope then confirmed its redshift of 8.13. It dates from 40 million years earlier than the previous record holder and is the first known quasar with a redshift above eight."
+    ],
+    "bigPicture": "Each new, more distant quasar narrows down the possible explanations for how giant black holes appeared so early in the universe. The current findings appear compatible with direct collapse, in which a huge gas cloud collapses straight into a massive black hole. If quasars turn up even closer to the Big Bang, that explanation could become harder to support, and researchers might consider primordial black holes. These are hypothetical objects that may have formed shortly after the Big Bang. More observations will be needed to tell which explanation is right.",
+    "source": "ScienceDaily",
+    "date": "2026-12-26T10:08:27.000Z",
+    "link": "https://www.sciencedaily.com/releases/2026/12/261214215237.htm",
+    "originalTitle": "James Webb spots a monster black hole from the dawn of time"
+   },
+   {
+    "id": "ourworld-1798266557000-6",
+    "headline": "Under Arctic Sea Ice, Small Animals Survive the Dark Winter in Surprising Numbers",
+    "summary": [
+     "A study led by the Alfred Wegener Institute and published in Nature Ecology and Evolution has taken the first detailed look at how small animals live beneath Arctic sea ice through winter. The ice can seem lifeless during the long polar night, but the water just below it holds a varied community of zooplankton. These are tiny drifting animals such as crustaceans, krill and jellyfish. The researchers say this zone, down to 50 meters, supports many species all year round.",
+     "The team used samples from the MOSAiC expedition, which began in 2019. A remotely operated underwater vehicle pulled a fine net with 0.15-millimeter openings through the top layer of water, so it could catch animals smaller than those found in many earlier surveys. The result is an eight-month record of this habitat. The scientists found three distinct seasonal states: a nursery in spring, a feeding zone in autumn where animals build up reserves, and a refuge in winter."
+    ],
+    "bigPicture": "Zooplankton are part of the food webs that support fish, seals and whales, and they help move carbon toward the seafloor. Because the under-ice habitat has often been overlooked, this new record could help researchers judge how changes in sea ice might affect biodiversity, carbon storage and future fishery resources in the central Arctic Ocean. The authors also say the work is relevant to the Central Arctic Ocean Fisheries Agreement, which aims to prevent unregulated fishing there, and it may add to the science behind that agreement.",
+    "source": "ScienceDaily",
+    "date": "2026-12-26T06:29:17.000Z",
+    "link": "https://www.sciencedaily.com/releases/2026/12/261216074043.htm",
+    "originalTitle": "Arctic sea ice is hiding far more life than scientists expected"
+   },
    {
     "id": "ourworld-1798212798000-0",
     "headline": "Warming seas draw thousands of baleen whales to East Greenland to feed",
@@ -789,35 +789,22 @@
     "date": "2026-12-20T20:30:01.000Z",
     "link": "https://phys.org/news/2026-12-thousands-potential-planets-solar-huge.html",
     "originalTitle": "Thousands of new potential planets outside the solar system announced with one huge data drop from the Gaia telescope"
-   },
-   {
-    "id": "ourworld-1797776537000-28",
-    "headline": "Ancient Greenland Sediment Shows Ice Retreated During a Moderately Warmer Period",
-    "summary": [
-     "Researchers led by the University at Buffalo studied a sediment sample taken from beneath a former U.S. military base in Greenland, called Camp Century. They found that around 416,000 years ago, summers there were about 4.7°C (8.5°F) warmer than they are now. For the ground to be free of ice, the Greenland Ice Sheet would have had to pull back more than 60 miles from its present edge in that area.",
-     "The sample was drilled from nearly a mile below the surface during Project Iceworm, the Cold War plan to hide nuclear missiles under the ice, which was unsuccessful. To estimate past temperatures, the team looked at fatty molecules left behind by bacteria in the sediment. They compared these with similar molecules in modern Arctic lakes. The researchers believe this is the first numerical estimate of summer land temperatures in Greenland from that ancient warm interval."
-    ],
-    "bigPicture": "The Arctic could warm by between 3.3 and 10°C by the end of this century, according to the IPCC, depending on future emissions. The study offers a glimpse of how the Greenland Ice Sheet may respond to sustained warming. The researchers caution that the findings are not reassuring: they say today's human-caused warming is more intense than that ancient period, and projections suggest it could last for hundreds or thousands of years. Both the size and the length of warming may shape what happens to the ice sheet.",
-    "source": "ScienceDaily",
-    "date": "2026-12-20T14:22:17.000Z",
-    "link": "https://www.sciencedaily.com/releases/2026/12/261219011221.htm",
-    "originalTitle": "A secret Cold War project uncovered a 416,000-year-old warning beneath Greenland’s ice"
-   },
-   {
-    "id": "ourworld-1797710402000-5",
-    "headline": "Roman Space Telescope's First Images Show It Is Working Well",
-    "summary": [
-     "The first images from NASA's new Nancy Grace Roman Space Telescope were shown on Dec. 7 at the American Geophysical Union meeting in San Francisco. Cornell's Dmitry Savransky, who leads part of the project, says they show how well the telescope is performing. He also says these very first results rival, and sometimes surpass, data gathered over decades with other facilities. Five datasets were released, and only the images of Beta Carinae, a nearby star in the constellation Carina, used the coronagraph.",
-     "A coronagraph blocks the direct light from a bright star so that dimmer things nearby, such as exoplanets, can be seen. It works in repeated rounds: data goes to Earth, new commands are calculated and sent back, and more of the star's light is cancelled each time. The team is still analyzing how well it did compared with pre-launch predictions, and its true limits will not be clear until it has more observing time. Plans for January and February include a handful of bright nearby stars with known exoplanets and disks, plus some wide-field observations."
-    ],
-    "bigPicture": "Roman is designed to tackle big questions about dark energy, exoplanets and infrared astrophysics. Its 2.4-meter mirror is the same size as Hubble's, and it will be the first to attempt direct imaging of exoplanets in visible light. If the coronagraph keeps performing well, it could bring that goal closer. The team also expects the wide-field instrument to keep monitoring the galactic bulge of the Milky Way whenever it is in view, which could reveal parts of the universe not seen before.",
-    "source": "Phys.org",
-    "date": "2026-12-19T20:00:02.000Z",
-    "link": "https://phys.org/news/2026-12-images-roman-telescope-bright-future.html",
-    "originalTitle": "First images from Roman telescope foretell bright future"
    }
   ],
   "wellbeing": [
+   {
+    "id": "wellbeing-1798387439000-0",
+    "headline": "Salt substitutes could help with blood pressure, but few US adults use them",
+    "summary": [
+     "Preliminary research presented at the American Heart Association's Hypertension Scientific Sessions 2025 found that salt substitutes are rarely used in the United States. Many of these products replace some or all of the sodium chloride in regular salt with potassium chloride. That means people take in less sodium and more potassium, and both changes are linked to blood pressure. Use dropped to about 2.5% of U.S. adults by 2020, and the researchers say it stayed low even among people with high blood pressure.",
+     "The team analyzed national survey data (NHANES) from 2003 to 2020. They also looked separately at adults who would likely be suitable candidates, such as people with normal kidney function who weren't taking medicines or supplements that affect potassium. Lead author Yinying Wei said most people with treated but poorly controlled high blood pressure, and those with untreated high blood pressure, still used regular salt. Cardiologist Amit Khera, who was not part of the study, called the lack of improvement over two decades \"eye-opening.\""
+    ],
+    "bigPicture": "High blood pressure affected an estimated 46.7% of U.S. adults in 2017–2020, so even a small, low-cost change could matter to many households. The study did not measure whether switching products changed anyone's blood pressure, and it relied on self-reported use, so it cannot show how well substitutes work. Salt substitutes are not right for everyone: people with kidney disease or those taking medicines that affect potassium could face dangerous potassium levels, so talking with a health professional first is advised. The researchers suggest future work on why use is low, looking at taste, cost and awareness, which could eventually help shape better-targeted efforts and more conversations between patients and clinicians.",
+    "source": "ScienceDaily",
+    "date": "2026-12-27T16:03:59.000Z",
+    "link": "https://www.sciencedaily.com/releases/2026/12/261221080327.htm",
+    "originalTitle": "Hardly anyone uses this surprisingly simple way to lower blood pressure"
+   },
    {
     "id": "wellbeing-1798169246000-0",
     "headline": "Breakdown product of a common dietary fat linked to chronic itch in mouse study",
