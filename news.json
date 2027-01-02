@@ -1,7 +1,33 @@
 {
- "updated": "2027-01-01T18:03:06.856Z",
+ "updated": "2027-01-02T16:51:19.468Z",
  "categories": {
   "science": [
+   {
+    "id": "science-1798904401000-0",
+    "headline": "Atom-by-atom maps show how electrons pair up in an iron-based superconductor",
+    "summary": [
+     "Superconductors carry electricity without losing any of it as heat, because their electrons travel in pairs. Most only work when kept very cold. Some work at higher temperatures, but physicists still argue about how the electrons in those materials pair up. A new study in Science has mapped these pairs in an iron-based film just one crystal layer thick, at close to atomic detail.",
+     "The team was led by Professor Wang Jian of Peking University, working with Wang Ziqiang of Boston College and Liu Yanzhao at the Quantum Science Center of the Guangdong–Hong Kong–Macao Greater Bay Area in Shenzhen. They used a method called scanning Josephson tunneling microscopy. A very fine needle hovers just above the film, and electron pairs can jump across the gap to create a tiny current. A stronger current means more pairs are jumping at that spot. Moving the needle across the film turned those currents into a map."
+    ],
+    "bigPicture": "How electrons pair up is an important clue to why some materials superconduct at higher temperatures. Earlier tests needed larger devices that are hard to make from such thin films, and they could not show changes from one atom to the next. Physicists could now use this technique on other superconductors whose pairing is still a puzzle. Over time, what they learn might help the search for materials that carry electricity without loss and need far less cooling.",
+    "source": "Phys.org",
+    "date": "2027-01-02T15:40:01.000Z",
+    "link": "https://phys.org/news/2026-12-atom-scale-reveal-electrons-pair.html",
+    "originalTitle": "Atom-scale maps reveal how electrons pair up in a superconductor"
+   },
+   {
+    "id": "science-1798904239000-1",
+    "headline": "Tiny Plastic Particles May Explain Where the Ocean's 'Missing' Plastic Went",
+    "summary": [
+     "For years, scientists have been puzzled that far more plastic is thought to enter the oceans than they can actually find. A study published in Nature in July 2025 suggests part of the answer is that the plastic broke into pieces too small to see. Researchers from the Royal Netherlands Institute for Sea Research (NIOZ) and Utrecht University estimated that about 27 million metric tons of these nanoplastics are suspended in the upper waters of the temperate and subtropical North Atlantic. That may be more plastic by mass than the larger micro- and macroplastics floating in the Atlantic, or even in all the world's oceans.",
+     "The estimate rests on seawater samples gathered at 12 locations between the Azores and the European continental shelf, during a 2020 expedition on the research vessel RV Pelagia. Master's student Sophie ten Hietbrink filtered out larger particles, then dried and heated what remained so that mass spectrometry could identify the plastics. The team found three types: PET (used in bottles and synthetic clothing), polystyrene (packaging and foam) and PVC (pipes and construction). The particles appeared near the surface, at about 3,300 feet deep and close to the seafloor, with the highest levels near the surface and along the European shelf."
+    ],
+    "bigPicture": "This work offers a possible explanation for a long-standing puzzle about where ocean plastic goes, and it shows that current monitoring methods can miss most of it. The particles are very hard to detect and there is no practical way to remove them from open water, so the study may encourage more research on how they move and where else they collect. Their effects on living things and food chains are still largely unknown, so it is too early to say what the consequences will be. Further measurements in other oceans could show how widespread the problem really is.",
+    "source": "ScienceDaily",
+    "date": "2027-01-02T15:37:19.000Z",
+    "link": "https://www.sciencedaily.com/releases/2026/12/261221234548.htm",
+    "originalTitle": "Scientists finally found the ocean’s missing plastic, and it’s worse than we thought"
+   },
    {
     "id": "science-1798815601000-1",
     "headline": "Early Spanish Farmers Heated Stone to Make Better Blades 7,400 Years Ago",
@@ -144,22 +170,35 @@
     "date": "2026-12-27T15:00:01.000Z",
     "link": "https://phys.org/news/2026-12-beavers-ancestral-language-finnish-hungarian.html",
     "originalTitle": "Vanishing beavers may have helped spread the ancestral language of Finnish and Hungarian"
-   },
-   {
-    "id": "science-1798259316000-18",
-    "headline": "Tiny 100-million-year-old flower found by chance inside a museum rock",
-    "summary": [
-     "Researchers have identified a flower from about 100 million years ago, during the mid-Cretaceous period, inside a rock that was collected more than 130 years ago. The fossil, named Tomlinsoniella pedicellata, is smaller than a grain of rice. It measures no more than 1.5 millimeters tall and 1.2 millimeters across. The rock came from the Dakota Formation in Kansas and is now kept at the Smithsonian National Museum of Natural History.",
-     "The find was an accident. Paleobotanist Steven Manchester had borrowed the rock to study a different fossil flower. While scanning it with micro-CT, an X-ray method that images layers inside an object without damaging it, he spotted a flower-shaped structure sealed within the stone. The fossil holds no actual flower tissue. After the flower was buried in clay-rich sand, the sediment hardened and the plant material decayed. That left a tiny cavity that preserved the flower's outer shape in fine detail."
-    ],
-    "bigPicture": "Monocots include cereal crops, bananas, yams, orchids, lilies and tulips, and make up about 20% of flowering plants. Few monocot fossils have been found from the mid-Cretaceous or earlier, so this flower fills a gap in the record. It is the oldest known evidence of the classic monocot flower pattern. If the palm identification holds, it could also shed light on the early history of palms. The researchers say more work is needed to pin down where it fits on the family tree, and it may help answer questions about when flowering plants first appeared. The find also shows that old museum collections can still hold surprises when examined with modern tools.",
-    "source": "ScienceDaily",
-    "date": "2026-12-26T04:28:36.000Z",
-    "link": "https://www.sciencedaily.com/releases/2026/12/261216074035.htm",
-    "originalTitle": "Scientists accidentally discover a 100-million-year-old flower hidden inside a rock"
    }
   ],
   "medical": [
+   {
+    "id": "medical-1798884790000-2",
+    "headline": "Experimental Alzheimer's drug FLAV-27 improves memory in animal studies by adjusting gene activity",
+    "summary": [
+     "Researchers at the University of Barcelona have developed an experimental drug called FLAV-27. It takes a different approach from current Alzheimer's treatments. Rather than clearing protein deposits, it targets an enzyme called G9a, which helps control gene activity in the brain. The drug keeps G9a from reaching a molecule it needs to mark DNA-associated proteins, which helps correct abnormal gene regulation linked to the disease.",
+     "The work, published in Molecular Therapy, used lab experiments, C. elegans worms and mouse models of early-onset and late-onset Alzheimer's. In these models, FLAV-27 lowered beta-amyloid and phosphorylated tau, and it improved memory, sociability and the structure of synapses. In worms, it also improved mobility and lifespan. The team also found blood and brain markers that returned to normal levels as cognition recovered. These could help track whether the drug is working in future trials."
+    ],
+    "bigPicture": "Approved drugs such as lecanemab and donanemab clear beta-amyloid, but the researchers say they slow decline by only 27% to 35% and can cause side effects. This study suggests that disrupted gene regulation may actively drive Alzheimer's, which could open the door to a new category of treatments. Such therapies might one day complement or even replace current approaches, though that is only a possibility. Results in animals do not guarantee the same benefit in people, and human trials are still some way off.",
+    "source": "ScienceDaily",
+    "date": "2027-01-02T10:13:10.000Z",
+    "link": "https://www.sciencedaily.com/releases/2026/12/261215225747.htm",
+    "originalTitle": "A radical new Alzheimer’s drug could restore memory by reprogramming brain cells"
+   },
+   {
+    "id": "medical-1798851777000-3",
+    "headline": "Newly found natural peptide BRP3 cut appetite and weight in mice",
+    "summary": [
+     "Researchers at the University of Copenhagen and Stanford University have identified a small protein fragment, called BRP3, that occurs naturally in humans and mice. When given to mice, it made them eat less. Mice with obesity lost about 10 percent of their body weight after two weeks of treatment. The findings were published in the journal Cell.",
+     "The team says BRP3 appears to work through a different appetite-control system from semaglutide, the ingredient in Ozempic and Wegovy. It does not act through the same brain cells. The mice also showed no sign that they found food less rewarding, which matters because some people on current drugs report nausea, constipation and less enjoyment of food. Genetic clues point the same way: the gene behind BRP3 is linked to BMI in large human studies, and mice without it ate more and gained more weight on a high-calorie diet."
+    ],
+    "bigPicture": "This is early laboratory work. BRP3 has only been tested in mice, and the researchers do not yet know which receptor it acts on, which they say is essential before it could become a medicine. If the effects hold up in humans, it could eventually lead to new weight-loss treatments with fewer unwanted effects, though that is only a possibility. Moving from the lab to patients is a long process that requires extensive animal testing and then human clinical trials. The discovery has been patented, and the team is continuing to study how BRP3 works.",
+    "source": "ScienceDaily",
+    "date": "2027-01-02T01:02:57.000Z",
+    "link": "https://www.sciencedaily.com/releases/2026/12/261218221253.htm",
+    "originalTitle": "A natural molecule could help you lose weight without losing the joy of eating"
+   },
    {
     "id": "medical-1798814083000-1",
     "headline": "Healthy blood pressure, no diabetes and no smoking linked to 13 more dementia-free years",
@@ -289,19 +328,6 @@
     "date": "2026-12-27T01:41:20.000Z",
     "link": "https://www.sciencedaily.com/releases/2026/12/261222011858.htm",
     "originalTitle": "Blocking just one protein supercharges the immune system against cancer"
-   },
-   {
-    "id": "medical-1798286782000-10",
-    "headline": "Tel Aviv researchers develop low-cost blood test that can spot lung cancer without DNA sequencing",
-    "summary": [
-     "Researchers at Tel Aviv University have created a blood test that looks for a chemical pattern, or fingerprint, in DNA fragments that cancer cells release into the blood. Instead of reading the DNA through sequencing, the method attaches a fluorescent marker to the fragments and places them on a specially designed DNA chip. An optical scanner then records the light patterns, which are analyzed for the signature linked to lung cancer. The test takes two to three days and costs about $60 per sample.",
-     "In people with stage 2 through 4 lung cancer, the test correctly identified 93.1% of those with the disease and 90.3% of healthy people. The study included 103 participants, 51 with lung cancer and 52 healthy, and the signature covered 170 regions of the genome. The method was then checked in a separate group using blinded analysis. It could also tell apart the two main lung cancer subtypes, adenocarcinoma and squamous cell carcinoma, and early results suggested it might help track how patients respond to treatment. The team stresses that the treatment findings are preliminary and need larger studies. The work was published in Nature Precision Oncology."
-    ],
-    "bigPicture": "Lung cancer is the leading cause of cancer-related deaths worldwide, and CT scans, the main early detection tool, often flag harmless abnormalities that can lead to unnecessary biopsies or surgery. A cheaper, simpler blood test that works in standard clinical laboratories could one day be used alongside imaging to support earlier detection. It might also help doctors judge whether a treatment is working. These are possibilities rather than certainties, since the study was fairly small and larger studies are still needed.",
-    "source": "ScienceDaily",
-    "date": "2026-12-26T12:06:22.000Z",
-    "link": "https://www.sciencedaily.com/releases/2026/12/261213035452.htm",
-    "originalTitle": "Scientists develop $60 blood test that detects lung cancer with remarkable accuracy"
    }
   ],
   "technology": [
@@ -544,6 +570,32 @@
   ],
   "ourworld": [
    {
+    "id": "ourworld-1798900900000-0",
+    "headline": "Ancient Sahara Meteorite Hints Early Mars Was Warmer and Wetter Than Today",
+    "summary": [
+     "Scientists have studied a rare Martian meteorite, called Teghaza 001, that formed at least 4.1 billion years ago. It was part of a group of meteorites recovered from the Sahara Desert. Carl Agee of the University of New Mexico noticed that it had unusual textures, minerals and chemistry. Colleagues at several other institutions then joined the investigation, and the results appeared in the journal Science.",
+     "Tiny zircon crystals inside the rock allowed researchers to measure its age using uranium and lead isotopes. According to Agee, this makes it the oldest known Martian lava rock. Most Martian meteorites are far younger, at roughly 200 million years old, and come from a time when Mars was already a dry desert."
+    ],
+    "bigPicture": "The meteorite does not show that life ever existed on Mars, but it offers evidence about conditions from the planet's earliest period, when life might have been possible. Agee describes that era, the Pre-Noachian, as the most likely time for abundant surface life, if it ever occurred. The researchers also compared the rock's chemistry with orbital data and found possible matches in Mars' ancient southern highlands. That could help guide where future missions choose to explore.",
+    "source": "ScienceDaily",
+    "date": "2027-01-02T14:41:40.000Z",
+    "link": "https://www.sciencedaily.com/releases/2026/12/261215225726.htm",
+    "originalTitle": "A 4.1-billion-year-old meteorite reveals a time when Mars was more like Earth"
+   },
+   {
+    "id": "ourworld-1798890754000-1",
+    "headline": "New computer models offer an explanation for how the Pacific's giant undersea plateau formed",
+    "summary": [
+     "The Ontong Java Plateau lies beneath the western Pacific Ocean and is the largest oceanic plateau on Earth. How it came to exist has long puzzled scientists. Researchers at the South China Sea Institute of Oceanology, part of the Chinese Academy of Sciences, have now used computer models to compare the main ideas and propose a new answer. Their study appears in Nature Geoscience.",
+     "Two explanations have dominated the debate: a mantle plume, which is a huge mass of hot rock rising from deep inside Earth, and unusually fast seafloor spreading. A plume driven by heat alone should have pushed the plateau above sea level, yet the evidence shows most of it formed underwater. Fast spreading also struggles, because dating of drilled rock samples does not match nearby magnetic patterns in the ocean floor, which suggests the plateau formed inside a tectonic plate rather than near a ridge."
+    ],
+    "bigPicture": "The study suggests that plumes shaped by both heat and rock chemistry may have played a bigger part in building oceanic plateaus than scientists once thought. The lead author notes that other plateaus also have mixed mantle sources, so the same process could be involved elsewhere. If further work supports this, it could change how researchers explain the origins of other large volcanic formations. For now, it is a model-based proposal that other scientists can test.",
+    "source": "ScienceDaily",
+    "date": "2027-01-02T11:52:34.000Z",
+    "link": "https://www.sciencedaily.com/releases/2026/12/261215225741.htm",
+    "originalTitle": "Scientists may have cracked the mystery of a volcanic giant beneath the Pacific"
+   },
+   {
     "id": "ourworld-1798736405000-5",
     "headline": "NASA's January Skywatching Guide: Venus, Meteors, a Supermoon and a Comet",
     "summary": [
@@ -672,32 +724,6 @@
     "date": "2026-12-27T15:12:28.000Z",
     "link": "https://www.sciencedaily.com/releases/2026/12/261213035446.htm",
     "originalTitle": "The Moon may be hiding 100 million years of exploding stars"
-   },
-   {
-    "id": "ourworld-1798279707000-5",
-    "headline": "Webb confirms the most distant quasar ever found, from 630 million years after the Big Bang",
-    "summary": [
-     "Astronomers have identified the most distant quasar seen so far. Its light left it just 630 million years after the Big Bang. A quasar is the bright glow around a supermassive black hole as it pulls in gas, and this one is powered by a black hole with several hundred million times the Sun's mass. The team, led by Julien Wolf, calls the object Dún Aonghasa. Its formal name is J1504+6252.",
-     "The object was first spotted in the Euclid Wide Survey. Keck Observatory and Hubble data gave early hints about what it was, and the Large Binocular Telescope and the James Webb Space Telescope then confirmed its redshift of 8.13. It dates from 40 million years earlier than the previous record holder and is the first known quasar with a redshift above eight."
-    ],
-    "bigPicture": "Each new, more distant quasar narrows down the possible explanations for how giant black holes appeared so early in the universe. The current findings appear compatible with direct collapse, in which a huge gas cloud collapses straight into a massive black hole. If quasars turn up even closer to the Big Bang, that explanation could become harder to support, and researchers might consider primordial black holes. These are hypothetical objects that may have formed shortly after the Big Bang. More observations will be needed to tell which explanation is right.",
-    "source": "ScienceDaily",
-    "date": "2026-12-26T10:08:27.000Z",
-    "link": "https://www.sciencedaily.com/releases/2026/12/261214215237.htm",
-    "originalTitle": "James Webb spots a monster black hole from the dawn of time"
-   },
-   {
-    "id": "ourworld-1798266557000-6",
-    "headline": "Under Arctic Sea Ice, Small Animals Survive the Dark Winter in Surprising Numbers",
-    "summary": [
-     "A study led by the Alfred Wegener Institute and published in Nature Ecology and Evolution has taken the first detailed look at how small animals live beneath Arctic sea ice through winter. The ice can seem lifeless during the long polar night, but the water just below it holds a varied community of zooplankton. These are tiny drifting animals such as crustaceans, krill and jellyfish. The researchers say this zone, down to 50 meters, supports many species all year round.",
-     "The team used samples from the MOSAiC expedition, which began in 2019. A remotely operated underwater vehicle pulled a fine net with 0.15-millimeter openings through the top layer of water, so it could catch animals smaller than those found in many earlier surveys. The result is an eight-month record of this habitat. The scientists found three distinct seasonal states: a nursery in spring, a feeding zone in autumn where animals build up reserves, and a refuge in winter."
-    ],
-    "bigPicture": "Zooplankton are part of the food webs that support fish, seals and whales, and they help move carbon toward the seafloor. Because the under-ice habitat has often been overlooked, this new record could help researchers judge how changes in sea ice might affect biodiversity, carbon storage and future fishery resources in the central Arctic Ocean. The authors also say the work is relevant to the Central Arctic Ocean Fisheries Agreement, which aims to prevent unregulated fishing there, and it may add to the science behind that agreement.",
-    "source": "ScienceDaily",
-    "date": "2026-12-26T06:29:17.000Z",
-    "link": "https://www.sciencedaily.com/releases/2026/12/261216074043.htm",
-    "originalTitle": "Arctic sea ice is hiding far more life than scientists expected"
    }
   ],
   "wellbeing": [
